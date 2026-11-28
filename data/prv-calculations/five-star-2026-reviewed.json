@@ -1,0 +1,869 @@
+{
+  "schema_version": 3,
+  "code": "2026_topps_five_star_baseball",
+  "meta": {
+    "code": "2026_topps_five_star_baseball",
+    "displayName": "2026 Topps Five Star Baseball",
+    "keywords": "2026 Topps Five Star Baseball, 2026 Topps Five Star Baseball checklist, 2026 Topps Five Star Baseball cards, 2026 Topps Five Star Baseball parallels, 2026 Topps Five Star Baseball autographs, Topps Five Star baseball, Five Star baseball checklist",
+    "source_key": "2026",
+    "year": "2026",
+    "manufacturer": "Topps",
+    "product": "Five Star",
+    "sport": "baseball",
+    "content_sha256": "a02ee663b3d77c7280b537f4f6d88266e057783ab2f09786bb18aad556e25054",
+    "release_id": "b8e95037-02c5-4d33-a350-9bc1d0985bdf"
+  },
+  "sources": {
+    "odds_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026-10-06_2026-Five-Star-Baseball_Odds.pdf?v=1792679903",
+    "checklist_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/CheckList_26FSBB_VERSION1.pdf?v=1792679895",
+    "serial_reference_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/CheckList_26FSBB_VERSION1.pdf?v=1792679895",
+    "reviewed_date": "2026-11-28",
+    "odds_sha256": "ed18b3275e54c7e0b9c5e3858838eaa034f74c54972a65f394621f733ce9553f",
+    "checklist_sha256": "3403efa60049e53c934bb10876372ed188185ea5b5c3b97836c48ea692bc4546"
+  },
+  "method": {
+    "name": "reviewed_serial_limits_v1",
+    "assumptions": "Nominal official or existing verified parallel serial limits only. Topps pack odds are attached when the row is uniquely matched. No estimate of packs, format mix or packed copies."
+  },
+  "formats": [
+    "Hobby"
+  ],
+  "records": [
+    {
+      "id": "apex-auto-emerald",
+      "name": "Apex Auto — Emerald",
+      "subjects": 34,
+      "category": "Autographs",
+      "serial_limit": 15,
+      "odds_label": "APEX AUTOGRAPHS EMERALD",
+      "odds_denominator": 110,
+      "odds_by_format": [
+        110
+      ],
+      "page": 1
+    },
+    {
+      "id": "apex-auto-onyx",
+      "name": "Apex Auto — Onyx",
+      "subjects": 34,
+      "category": "Autographs",
+      "serial_limit": 10,
+      "odds_label": "APEX AUTOGRAPHS ONYX",
+      "odds_denominator": 163,
+      "odds_by_format": [
+        163
+      ],
+      "page": 1
+    },
+    {
+      "id": "apex-auto-ruby",
+      "name": "Apex Auto — Ruby",
+      "subjects": 34,
+      "category": "Autographs",
+      "serial_limit": 5,
+      "odds_label": "APEX AUTOGRAPHS RUBY",
+      "odds_denominator": 324,
+      "odds_by_format": [
+        324
+      ],
+      "page": 1
+    },
+    {
+      "id": "apex-auto-foilfractor",
+      "name": "Apex Auto — FoilFractor",
+      "subjects": 34,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "APEX AUTOGRAPHS FOILFRACTOR",
+      "odds_denominator": 1579,
+      "odds_by_format": [
+        1579
+      ],
+      "page": 1
+    },
+    {
+      "id": "award-winner-auto-relics-image-variation",
+      "name": "Award Winner Auto Relics — Image Variation",
+      "subjects": 6,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "baseball-royalty-auto-emerald",
+      "name": "Baseball Royalty Auto — Emerald",
+      "subjects": 17,
+      "category": "Autographs",
+      "serial_limit": 15,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "baseball-royalty-auto-onyx",
+      "name": "Baseball Royalty Auto — Onyx",
+      "subjects": 17,
+      "category": "Autographs",
+      "serial_limit": 10,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "baseball-royalty-auto-ruby",
+      "name": "Baseball Royalty Auto — Ruby",
+      "subjects": 17,
+      "category": "Autographs",
+      "serial_limit": 5,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "baseball-royalty-auto-foilfractor",
+      "name": "Baseball Royalty Auto — FoilFractor",
+      "subjects": 17,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "dual-auto-patch-ruby",
+      "name": "Dual Auto Patch — Ruby",
+      "subjects": 10,
+      "category": "Autographs",
+      "serial_limit": 5,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "dual-auto-patch-foilfractor",
+      "name": "Dual Auto Patch — FoilFractor",
+      "subjects": 10,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "five-star-active-auto-amethyst",
+      "name": "Five Star Active Auto — Amethyst",
+      "subjects": 68,
+      "category": "Autographs",
+      "serial_limit": 75,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "five-star-active-auto-gold",
+      "name": "Five Star Active Auto — Gold",
+      "subjects": 68,
+      "category": "Autographs",
+      "serial_limit": 50,
+      "odds_label": "FIVE STAR ACTIVE AUTOGRAPHS GOLD",
+      "odds_denominator": 23,
+      "odds_by_format": [
+        23
+      ],
+      "page": 1
+    },
+    {
+      "id": "five-star-active-auto-amber",
+      "name": "Five Star Active Auto — Amber",
+      "subjects": 68,
+      "category": "Autographs",
+      "serial_limit": 25,
+      "odds_label": "FIVE STAR ACTIVE AUTOGRAPHS AMBER",
+      "odds_denominator": 36,
+      "odds_by_format": [
+        36
+      ],
+      "page": 1
+    },
+    {
+      "id": "five-star-active-auto-emerald",
+      "name": "Five Star Active Auto — Emerald",
+      "subjects": 68,
+      "category": "Autographs",
+      "serial_limit": 15,
+      "odds_label": "FIVE STAR ACTIVE AUTOGRAPHS EMERALD",
+      "odds_denominator": 57,
+      "odds_by_format": [
+        57
+      ],
+      "page": 1
+    },
+    {
+      "id": "five-star-active-auto-onyx",
+      "name": "Five Star Active Auto — Onyx",
+      "subjects": 68,
+      "category": "Autographs",
+      "serial_limit": 10,
+      "odds_label": "FIVE STAR ACTIVE AUTOGRAPHS ONYX",
+      "odds_denominator": 86,
+      "odds_by_format": [
+        86
+      ],
+      "page": 1
+    },
+    {
+      "id": "five-star-active-auto-ruby",
+      "name": "Five Star Active Auto — Ruby",
+      "subjects": 68,
+      "category": "Autographs",
+      "serial_limit": 5,
+      "odds_label": "FIVE STAR ACTIVE AUTOGRAPHS RUBY",
+      "odds_denominator": 172,
+      "odds_by_format": [
+        172
+      ],
+      "page": 1
+    },
+    {
+      "id": "five-star-active-auto-foilfractor",
+      "name": "Five Star Active Auto — FoilFractor",
+      "subjects": 68,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "FIVE STAR ACTIVE AUTOGRAPHS FOILFRACTOR",
+      "odds_denominator": 801,
+      "odds_by_format": [
+        801
+      ],
+      "page": 1
+    },
+    {
+      "id": "five-star-fabric-auto-amber",
+      "name": "Five Star Fabric Auto — Amber",
+      "subjects": 37,
+      "category": "Autographs",
+      "serial_limit": 25,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "five-star-fabric-auto-emerald",
+      "name": "Five Star Fabric Auto — Emerald",
+      "subjects": 37,
+      "category": "Autographs",
+      "serial_limit": 15,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "five-star-fabric-auto-onyx",
+      "name": "Five Star Fabric Auto — Onyx",
+      "subjects": 37,
+      "category": "Autographs",
+      "serial_limit": 10,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "five-star-fabric-auto-ruby",
+      "name": "Five Star Fabric Auto — Ruby",
+      "subjects": 37,
+      "category": "Autographs",
+      "serial_limit": 5,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "five-star-fabric-auto-foilfractor",
+      "name": "Five Star Fabric Auto — FoilFractor",
+      "subjects": 37,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "five-star-retired-auto-amethyst",
+      "name": "Five Star Retired Auto — Amethyst",
+      "subjects": 78,
+      "category": "Autographs",
+      "serial_limit": 75,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "five-star-retired-auto-gold",
+      "name": "Five Star Retired Auto — Gold",
+      "subjects": 78,
+      "category": "Autographs",
+      "serial_limit": 50,
+      "odds_label": "FIVE STAR RETIRED AUTOGRAPHS GOLD",
+      "odds_denominator": 18,
+      "odds_by_format": [
+        18
+      ],
+      "page": 2
+    },
+    {
+      "id": "five-star-retired-auto-amber",
+      "name": "Five Star Retired Auto — Amber",
+      "subjects": 78,
+      "category": "Autographs",
+      "serial_limit": 25,
+      "odds_label": "FIVE STAR RETIRED AUTOGRAPHS AMBER",
+      "odds_denominator": 30,
+      "odds_by_format": [
+        30
+      ],
+      "page": 2
+    },
+    {
+      "id": "five-star-retired-auto-emerald",
+      "name": "Five Star Retired Auto — Emerald",
+      "subjects": 78,
+      "category": "Autographs",
+      "serial_limit": 15,
+      "odds_label": "FIVE STAR RETIRED AUTOGRAPHS EMERALD",
+      "odds_denominator": 47,
+      "odds_by_format": [
+        47
+      ],
+      "page": 2
+    },
+    {
+      "id": "five-star-retired-auto-onyx",
+      "name": "Five Star Retired Auto — Onyx",
+      "subjects": 78,
+      "category": "Autographs",
+      "serial_limit": 10,
+      "odds_label": "FIVE STAR RETIRED AUTOGRAPHS ONYX",
+      "odds_denominator": 70,
+      "odds_by_format": [
+        70
+      ],
+      "page": 2
+    },
+    {
+      "id": "five-star-retired-auto-ruby",
+      "name": "Five Star Retired Auto — Ruby",
+      "subjects": 78,
+      "category": "Autographs",
+      "serial_limit": 5,
+      "odds_label": "FIVE STAR RETIRED AUTOGRAPHS RUBY",
+      "odds_denominator": 140,
+      "odds_by_format": [
+        140
+      ],
+      "page": 2
+    },
+    {
+      "id": "five-star-retired-auto-foilfractor",
+      "name": "Five Star Retired Auto — FoilFractor",
+      "subjects": 78,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "FIVE STAR RETIRED AUTOGRAPHS FOILFRACTOR",
+      "odds_denominator": 688,
+      "odds_by_format": [
+        688
+      ],
+      "page": 2
+    },
+    {
+      "id": "five-tool-phenom-auto-foilfractor",
+      "name": "Five Tool Phenom Auto — FoilFractor",
+      "subjects": 34,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "jumbo-prime-auto-amber",
+      "name": "Jumbo Prime Auto — Amber",
+      "subjects": 73,
+      "category": "Autographs",
+      "serial_limit": 25,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "jumbo-prime-auto-emerald",
+      "name": "Jumbo Prime Auto — Emerald",
+      "subjects": 73,
+      "category": "Autographs",
+      "serial_limit": 15,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "jumbo-prime-auto-onyx",
+      "name": "Jumbo Prime Auto — Onyx",
+      "subjects": 73,
+      "category": "Autographs",
+      "serial_limit": 10,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "jumbo-prime-auto-ruby",
+      "name": "Jumbo Prime Auto — Ruby",
+      "subjects": 73,
+      "category": "Autographs",
+      "serial_limit": 5,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "jumbo-prime-auto-ruby-button",
+      "name": "Jumbo Prime Auto — Ruby Button",
+      "subjects": 73,
+      "category": "Autographs",
+      "serial_limit": 5,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "jumbo-prime-auto-foilfractor-mlb-logo",
+      "name": "Jumbo Prime Auto — FoilFractor MLB Logo",
+      "subjects": 73,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "jumbo-prime-auto-foilfractor-laundry-tag",
+      "name": "Jumbo Prime Auto — FoilFractor Laundry Tag",
+      "subjects": 73,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "jumbo-prime-auto-foilfractor-manufacturer-s-patch",
+      "name": "Jumbo Prime Auto — FoilFractor Manufacturer's Patch",
+      "subjects": 73,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "jumbo-prime-auto-foilfractor-team-patch",
+      "name": "Jumbo Prime Auto — FoilFractor Team Patch",
+      "subjects": 73,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "leaderboard-legend-auto-foilfractor",
+      "name": "Leaderboard Legend Auto — FoilFractor",
+      "subjects": 38,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "LEADERBOARD LEGEND AUTOGRAPHS FOILFRACTOR",
+      "odds_denominator": 1451,
+      "odds_by_format": [
+        1451
+      ],
+      "page": 2
+    },
+    {
+      "id": "quintuple-relic-auto-ruby",
+      "name": "Quintuple Relic Auto — Ruby",
+      "subjects": 15,
+      "category": "Autographs",
+      "serial_limit": 5,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "quintuple-relic-auto-foilfractor",
+      "name": "Quintuple Relic Auto — FoilFractor",
+      "subjects": 15,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "rookie-cap-patch-auto-side-logo-armed-forces-weekend",
+      "name": "Rookie Cap Patch Auto Side Logo — Armed Forces Weekend",
+      "subjects": 17,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "rookie-cap-patch-auto-side-logo-jackie-robinson-day",
+      "name": "Rookie Cap Patch Auto Side Logo — Jackie Robinson Day",
+      "subjects": 17,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "ROOKIE CAP PATCH AUTOGRAPH SIDE LOGO JACKIE ROBINSON DAY",
+      "odds_denominator": 3207,
+      "odds_by_format": [
+        3207
+      ],
+      "page": 2
+    },
+    {
+      "id": "rookie-cap-patch-auto-side-logo-independence-day",
+      "name": "Rookie Cap Patch Auto Side Logo — Independence Day",
+      "subjects": 17,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "ROOKIE CAP PATCH AUTOGRAPH SIDE LOGO INDEPENDENCE DAY",
+      "odds_denominator": 3207,
+      "odds_by_format": [
+        3207
+      ],
+      "page": 2
+    },
+    {
+      "id": "rookie-cap-patch-auto-side-logo-players-weekend",
+      "name": "Rookie Cap Patch Auto Side Logo — Players Weekend",
+      "subjects": 17,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "ROOKIE CAP PATCH AUTOGRAPH SIDE LOGO PLAYERS WEEKEND",
+      "odds_denominator": 3207,
+      "odds_by_format": [
+        3207
+      ],
+      "page": 2
+    },
+    {
+      "id": "rookie-cap-patch-auto-side-logo-play-ball-weekend",
+      "name": "Rookie Cap Patch Auto Side Logo — Play Ball Weekend",
+      "subjects": 17,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "ROOKIE CAP PATCH AUTOGRAPH SIDE LOGO PLAY BALL WEEKEND",
+      "odds_denominator": 3207,
+      "odds_by_format": [
+        3207
+      ],
+      "page": 2
+    },
+    {
+      "id": "rookie-cap-patch-auto-mlb-logo-armed-forces-weekend",
+      "name": "Rookie Cap Patch Auto MLB Logo — Armed Forces Weekend",
+      "subjects": 17,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "rookie-cap-patch-auto-mlb-logo-jackie-robinson-day",
+      "name": "Rookie Cap Patch Auto MLB Logo — Jackie Robinson Day",
+      "subjects": 17,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "ROOKIE CAP PATCH AUTOGRAPH MLB LOGO JACKIE ROBINSON DAY",
+      "odds_denominator": 3207,
+      "odds_by_format": [
+        3207
+      ],
+      "page": 2
+    },
+    {
+      "id": "rookie-cap-patch-auto-mlb-logo-independence-day",
+      "name": "Rookie Cap Patch Auto MLB Logo — Independence Day",
+      "subjects": 17,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "ROOKIE CAP PATCH AUTOGRAPH MLB LOGO INDEPENDENCE DAY",
+      "odds_denominator": 3207,
+      "odds_by_format": [
+        3207
+      ],
+      "page": 2
+    },
+    {
+      "id": "rookie-cap-patch-auto-mlb-logo-players-weekend",
+      "name": "Rookie Cap Patch Auto MLB Logo — Players Weekend",
+      "subjects": 17,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "ROOKIE CAP PATCH AUTOGRAPH MLB LOGO PLAYERS WEEKEND",
+      "odds_denominator": 3207,
+      "odds_by_format": [
+        3207
+      ],
+      "page": 2
+    },
+    {
+      "id": "rookie-cap-patch-auto-mlb-logo-play-ball-weekend",
+      "name": "Rookie Cap Patch Auto MLB Logo — Play Ball Weekend",
+      "subjects": 17,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "ROOKIE CAP PATCH AUTOGRAPH MLB LOGO PLAY BALL WEEKEND",
+      "odds_denominator": 3207,
+      "odds_by_format": [
+        3207
+      ],
+      "page": 2
+    },
+    {
+      "id": "silver-signatures-amber",
+      "name": "Silver Signatures — Amber",
+      "subjects": 31,
+      "category": "Autographs",
+      "serial_limit": 25,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "silver-signatures-emerald",
+      "name": "Silver Signatures — Emerald",
+      "subjects": 31,
+      "category": "Autographs",
+      "serial_limit": 15,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "silver-signatures-onyx",
+      "name": "Silver Signatures — Onyx",
+      "subjects": 31,
+      "category": "Autographs",
+      "serial_limit": 10,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "silver-signatures-ruby",
+      "name": "Silver Signatures — Ruby",
+      "subjects": 31,
+      "category": "Autographs",
+      "serial_limit": 5,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "silver-signatures-foilfractor",
+      "name": "Silver Signatures — FoilFractor",
+      "subjects": 31,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "stars-stitches-auto-emerald",
+      "name": "Stars & Stitches Auto — Emerald",
+      "subjects": 26,
+      "category": "Autographs",
+      "serial_limit": 15,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "stars-stitches-auto-onyx",
+      "name": "Stars & Stitches Auto — Onyx",
+      "subjects": 26,
+      "category": "Autographs",
+      "serial_limit": 10,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "stars-stitches-auto-ruby",
+      "name": "Stars & Stitches Auto — Ruby",
+      "subjects": 26,
+      "category": "Autographs",
+      "serial_limit": 5,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    },
+    {
+      "id": "stars-stitches-auto-foilfractor",
+      "name": "Stars & Stitches Auto — FoilFractor",
+      "subjects": 26,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": null,
+      "odds_denominator": null,
+      "odds_by_format": [
+        null
+      ],
+      "page": null
+    }
+  ],
+  "checklist_counts": {
+    "Base / Base": 100,
+    "Autograph / Apex Auto": 34,
+    "Autograph / Award Winner Auto Relics": 6,
+    "Autograph / Baseball Royalty Auto": 17,
+    "Autograph / Cut Signatures": 48,
+    "Autograph / Dual Auto": 16,
+    "Autograph / Dual Auto Patch": 10,
+    "Autograph / Five Star Active Auto": 68,
+    "Autograph / Five Star Fabric Auto": 37,
+    "Autograph / Five Star Retired Auto": 78,
+    "Autograph / Five Tool Phenom Auto": 34,
+    "Insert / Golden Graphs": 33,
+    "Autograph / Jumbo Prime Auto": 73,
+    "Autograph / Leaderboard Legend Auto": 38,
+    "Autograph / Quintuple Relic Auto": 15,
+    "Autograph / Quotable Auto": 25,
+    "Autograph / Rookie Cap Patch Auto Side Logo": 17,
+    "Autograph / Rookie Cap Patch Auto MLB Logo": 17,
+    "Autograph / Silver Signatures": 31,
+    "Autograph / Stars & Stitches Auto": 26,
+    "Autograph / Triple Auto": 11,
+    "Autograph / Welcome to the Club Auto": 1
+  },
+  "withheld": [
+    {
+      "group": "Aggregate and unnumbered print runs",
+      "reason": "Official pack odds are available, but an independently reviewed pack-volume or format estimate is still needed."
+    }
+  ]
+}

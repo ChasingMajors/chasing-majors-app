@@ -1,0 +1,276 @@
+{
+  "schema_version": 3,
+  "code": "2026_bowman_chrome_mega_box_baseball",
+  "meta": {
+    "code": "2026_bowman_chrome_mega_box_baseball",
+    "displayName": "2026 Bowman Chrome Mega Box Baseball",
+    "keywords": "2026 Bowman Chrome Mega Box Baseball, 2026 Bowman Chrome Mega Box Baseball checklist, 2026 Bowman Chrome Mega Box Baseball cards, 2026 Bowman Chrome Mega Box Baseball parallels, 2026 Bowman Chrome Mega Box Baseball autographs, Bowman Chrome Mega Box baseball, Chrome Mega Box baseball checklist",
+    "source_key": "2026",
+    "year": "2026",
+    "manufacturer": "Bowman",
+    "product": "Chrome Mega Box",
+    "sport": "baseball"
+  },
+  "sources": {
+    "odds_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Bowman_Chrome_Baseball_Odds.pdf?v=1788965766",
+    "checklist_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Bowman_Chrome_Baseball_Mega_Box_Checklist_1.pdf",
+    "serial_reference_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Bowman_Chrome_Baseball_Mega_Box_Checklist_1.pdf",
+    "reviewed_date": "2026-11-28",
+    "odds_sha256": "1b6a354462ed7f42c84a6f3ec06dea294667a09115d89fbb5b547d5c8cbd1eb4",
+    "checklist_sha256": "bf23ee12196c0190c0868da37e300757e7fd3aac098b7f62e01b0fcdabd285c6"
+  },
+  "method": {
+    "name": "reviewed_serial_limits_v1",
+    "assumptions": "Nominal official or existing verified parallel serial limits only. Topps pack odds are attached when the row is uniquely matched. No estimate of packs, format mix or packed copies."
+  },
+  "formats": [
+    "Mega Box SE",
+    "Mega Box EA"
+  ],
+  "records": [
+    {
+      "id": "prospects-mega-auto-purple-mojo",
+      "name": "Prospects Mega Auto — Purple Mojo",
+      "subjects": 59,
+      "category": "Autographs",
+      "serial_limit": 249,
+      "odds_label": "Bowman Chrome Prospect Autographs Mega Box Purple Mojo Refractor",
+      "odds_denominator": null,
+      "odds_by_format": [
+        207,
+        207
+      ],
+      "page": 4
+    },
+    {
+      "id": "prospects-mega-auto-blue-mojo",
+      "name": "Prospects Mega Auto — Blue Mojo",
+      "subjects": 59,
+      "category": "Autographs",
+      "serial_limit": 150,
+      "odds_label": "Bowman Chrome Prospect Autographs Mega Box Blue Mojo Refractor",
+      "odds_denominator": null,
+      "odds_by_format": [
+        282,
+        282
+      ],
+      "page": 4
+    },
+    {
+      "id": "prospects-mega-auto-aqua-mojo",
+      "name": "Prospects Mega Auto — Aqua Mojo",
+      "subjects": 59,
+      "category": "Autographs",
+      "serial_limit": 125,
+      "odds_label": "Bowman Chrome Prospect Autographs Mega Box Aqua Mojo Refractor",
+      "odds_denominator": null,
+      "odds_by_format": [
+        325,
+        325
+      ],
+      "page": 4
+    },
+    {
+      "id": "prospects-mega-auto-green-mojo",
+      "name": "Prospects Mega Auto — Green Mojo",
+      "subjects": 59,
+      "category": "Autographs",
+      "serial_limit": 99,
+      "odds_label": "Bowman Chrome Prospect Autographs Mega Box Green Mojo Refractor",
+      "odds_denominator": null,
+      "odds_by_format": [
+        415,
+        415
+      ],
+      "page": 4
+    },
+    {
+      "id": "prospects-mega-auto-gold-mojo",
+      "name": "Prospects Mega Auto — Gold Mojo",
+      "subjects": 59,
+      "category": "Autographs",
+      "serial_limit": 50,
+      "odds_label": "Bowman Chrome Prospect Autographs Mega Box Gold Mojo Refractor",
+      "odds_denominator": null,
+      "odds_by_format": [
+        805,
+        805
+      ],
+      "page": 4
+    },
+    {
+      "id": "prospects-mega-auto-orange-mojo",
+      "name": "Prospects Mega Auto — Orange Mojo",
+      "subjects": 59,
+      "category": "Autographs",
+      "serial_limit": 25,
+      "odds_label": "Bowman Chrome Prospect Autographs Mega Box Orange Mojo Refractor",
+      "odds_denominator": null,
+      "odds_by_format": [
+        1582,
+        1582
+      ],
+      "page": 4
+    },
+    {
+      "id": "prospects-mega-auto-black-white-mojo",
+      "name": "Prospects Mega Auto — Black & White Mojo",
+      "subjects": 59,
+      "category": "Autographs",
+      "serial_limit": 15,
+      "odds_label": "Bowman Chrome Prospect Autographs Mega Box Black & White Mojo Refractor",
+      "odds_denominator": null,
+      "odds_by_format": [
+        2569,
+        2569
+      ],
+      "page": 4
+    },
+    {
+      "id": "prospects-mega-auto-black-mojo",
+      "name": "Prospects Mega Auto — Black Mojo",
+      "subjects": 59,
+      "category": "Autographs",
+      "serial_limit": 10,
+      "odds_label": "Bowman Chrome Prospect Autographs Mega Box Black Mojo Refractor",
+      "odds_denominator": null,
+      "odds_by_format": [
+        3817,
+        3817
+      ],
+      "page": 4
+    },
+    {
+      "id": "prospects-mega-auto-red-mojo",
+      "name": "Prospects Mega Auto — Red Mojo",
+      "subjects": 59,
+      "category": "Autographs",
+      "serial_limit": 5,
+      "odds_label": "Bowman Chrome Prospect Autographs Mega Box Red Mojo Refractor",
+      "odds_denominator": null,
+      "odds_by_format": [
+        7965,
+        7965
+      ],
+      "page": 4
+    },
+    {
+      "id": "prospects-mega-auto-rose-gold-mojo",
+      "name": "Prospects Mega Auto — Rose Gold Mojo",
+      "subjects": 59,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "Bowman Chrome Prospect Autographs Mega Box Rose Gold Mojo Refractor",
+      "odds_denominator": null,
+      "odds_by_format": [
+        39397,
+        39397
+      ],
+      "page": 4
+    },
+    {
+      "id": "rookies-mega-auto-gold-mojo",
+      "name": "Rookies Mega Auto — Gold Mojo",
+      "subjects": 27,
+      "category": "Autographs",
+      "serial_limit": 50,
+      "odds_label": "Bowman Rookies Mega Autographs Gold Mojo Refractor",
+      "odds_denominator": null,
+      "odds_by_format": [
+        1765,
+        1765
+      ],
+      "page": 6
+    },
+    {
+      "id": "rookies-mega-auto-orange-mojo",
+      "name": "Rookies Mega Auto — Orange Mojo",
+      "subjects": 27,
+      "category": "Autographs",
+      "serial_limit": 25,
+      "odds_label": "Bowman Rookies Mega Autographs Orange Mojo Refractor",
+      "odds_denominator": null,
+      "odds_by_format": [
+        3269,
+        3269
+      ],
+      "page": 6
+    },
+    {
+      "id": "rookies-mega-auto-black-white-mojo",
+      "name": "Rookies Mega Auto — Black & White Mojo",
+      "subjects": 27,
+      "category": "Autographs",
+      "serial_limit": 15,
+      "odds_label": "Bowman Rookies Mega Autographs Black & White Mojo Refractor",
+      "odds_denominator": null,
+      "odds_by_format": [
+        5448,
+        5448
+      ],
+      "page": 6
+    },
+    {
+      "id": "rookies-mega-auto-black-mojo",
+      "name": "Rookies Mega Auto — Black Mojo",
+      "subjects": 27,
+      "category": "Autographs",
+      "serial_limit": 10,
+      "odds_label": "Bowman Rookies Mega Autographs Black Mojo Refractor",
+      "odds_denominator": null,
+      "odds_by_format": [
+        8172,
+        8172
+      ],
+      "page": 6
+    },
+    {
+      "id": "rookies-mega-auto-red-mojo",
+      "name": "Rookies Mega Auto — Red Mojo",
+      "subjects": 27,
+      "category": "Autographs",
+      "serial_limit": 5,
+      "odds_label": "Bowman Rookies Mega Autographs Red Mojo Refractor",
+      "odds_denominator": null,
+      "odds_by_format": [
+        16343,
+        16343
+      ],
+      "page": 6
+    },
+    {
+      "id": "rookies-mega-auto-rose-gold-mojo",
+      "name": "Rookies Mega Auto — Rose Gold Mojo",
+      "subjects": 27,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "Bowman Rookies Mega Autographs Rose Gold Mojo Refractor",
+      "odds_denominator": null,
+      "odds_by_format": [
+        81712,
+        81712
+      ],
+      "page": 6
+    }
+  ],
+  "checklist_counts": {
+    "Base / Base/Prospect Mega Mojo": 100,
+    "Variation / Base/Prospect Mega Image Variation": 20,
+    "Variation / Base Rookie Red RC Logo Variation": 33,
+    "Autograph / Prospects Mega Auto": 59,
+    "Autograph / Rookies Mega Auto": 27,
+    "Autograph / Base/Prospects Mega Image Variation Auto": 14,
+    "Insert / MLB Spring Breakout Mega Mojo": 25,
+    "Insert / GPK": 50,
+    "Insert / Spotlights": 15,
+    "Insert / Crystallized": 20,
+    "Insert / Final Draft": 20,
+    "Insert / It Came to the League Mega Mojo": 20
+  },
+  "withheld": [
+    {
+      "group": "Aggregate and unnumbered print runs",
+      "reason": "Official pack odds are available, but an independently reviewed pack-volume or format estimate is still needed."
+    }
+  ]
+}

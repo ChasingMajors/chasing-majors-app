@@ -1,0 +1,250 @@
+{
+  "schema_version": 3,
+  "code": "2026_topps_pro_debut_baseball",
+  "meta": {
+    "code": "2026_topps_pro_debut_baseball",
+    "displayName": "2026 Topps Pro Debut Baseball",
+    "year": "2026",
+    "sport": "baseball",
+    "manufacturer": "Topps",
+    "product": "Pro Debut",
+    "keywords": "2026 Topps Pro Debut Baseball, 2026 Topps Pro Debut Baseball checklist, 2026 Topps Pro Debut Baseball cards, 2026 Topps Pro Debut Baseball autographs",
+    "source_key": "2026"
+  },
+  "sources": {
+    "odds_url": "https://cdn.sanity.io/files/hj34sz77/production/02c5b4925ab2ae96ffc6a0b52caf43a14bc4dcc0.pdf",
+    "checklist_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Topps_Pro_Debut_Checklist.pdf?v=1792417707",
+    "serial_reference_url": "https://ripped.topps.com/2026-pro-debut-baseball-collector-guide-top-cards/",
+    "reviewed_date": "2026-11-28",
+    "odds_sha256": "8a0a9943d446e58fa25543662312bffa7b3eb81a1349f8dba8cc9b56a18655bb",
+    "checklist_sha256": "3f98609d8e9ac0eaecbc5edaf4a3bf0de370c865d08622b5dec4954a60ffc597"
+  },
+  "method": {
+    "name": "reviewed_serial_limits_v1",
+    "assumptions": "Nominal official or existing verified parallel serial limits only. Topps pack odds are attached when the row is uniquely matched. No estimate of packs, format mix or packed copies."
+  },
+  "formats": [
+    "Jumbo"
+  ],
+  "records": [
+    {
+      "id": "future-cornerstones",
+      "name": "Future Cornerstones",
+      "subjects": 26,
+      "category": "Autographs",
+      "serial_limit": 99,
+      "odds_label": "FUTURE CORNERSTONES AUTOGRAPHS",
+      "odds_denominator": 308,
+      "odds_by_format": [
+        308
+      ],
+      "page": 2
+    },
+    {
+      "id": "future-cornerstones-foilfractor",
+      "name": "Future Cornerstones — FoilFractor",
+      "subjects": 26,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "FUTURE CORNERSTONES AUTOGRAPHS FOILFRACTOR PARALLEL",
+      "odds_denominator": 18786,
+      "odds_by_format": [
+        18786
+      ],
+      "page": 2
+    },
+    {
+      "id": "pro-debut-dual-autographs",
+      "name": "Pro Debut Dual Autographs",
+      "subjects": 15,
+      "category": "Autographs",
+      "serial_limit": 25,
+      "odds_label": "PRO DEBUT DUAL AUTOGRAPHS",
+      "odds_denominator": 1396,
+      "odds_by_format": [
+        1396
+      ],
+      "page": 2
+    },
+    {
+      "id": "pro-debut-dual-autographs-red-foil",
+      "name": "Pro Debut Dual Autographs — Red Foil",
+      "subjects": 15,
+      "category": "Autographs",
+      "serial_limit": 10,
+      "odds_label": "PRO DEBUT DUAL AUTOGRAPHS RED FOIL PARALLEL",
+      "odds_denominator": 3256,
+      "odds_by_format": [
+        3256
+      ],
+      "page": 2
+    },
+    {
+      "id": "pro-debut-dual-autographs-foilfractor",
+      "name": "Pro Debut Dual Autographs — FoilFractor",
+      "subjects": 15,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "PRO DEBUT DUAL AUTOGRAPHS FOILFRACTOR PARALLEL",
+      "odds_denominator": 32562,
+      "odds_by_format": [
+        32562
+      ],
+      "page": 2
+    },
+    {
+      "id": "pro-debut-triple-autographs",
+      "name": "Pro Debut Triple Autographs",
+      "subjects": 14,
+      "category": "Autographs",
+      "serial_limit": 25,
+      "odds_label": "PRO DEBUT TRIPLE AUTOGRAPHS",
+      "odds_denominator": 1628,
+      "odds_by_format": [
+        1628
+      ],
+      "page": 2
+    },
+    {
+      "id": "pro-debut-triple-autographs-red-foil",
+      "name": "Pro Debut Triple Autographs — Red Foil",
+      "subjects": 14,
+      "category": "Autographs",
+      "serial_limit": 10,
+      "odds_label": "PRO DEBUT TRIPLE AUTOGRAPHS RED FOIL PARALLEL",
+      "odds_denominator": 3489,
+      "odds_by_format": [
+        3489
+      ],
+      "page": 2
+    },
+    {
+      "id": "pro-debut-triple-autographs-foilfractor",
+      "name": "Pro Debut Triple Autographs — FoilFractor",
+      "subjects": 14,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "PRO DEBUT TRIPLE AUTOGRAPHS FOILFRACTOR PARALLEL",
+      "odds_denominator": 34888,
+      "odds_by_format": [
+        34888
+      ],
+      "page": 2
+    },
+    {
+      "id": "pro-debut-jumbo-autograph-relic-blue",
+      "name": "Pro Debut Jumbo Autograph Relic — Blue",
+      "subjects": 21,
+      "category": "Autographs",
+      "serial_limit": 150,
+      "odds_label": "PRO DEBUT JUMBO AUTOGRAPH RELIC BLUE PARALLEL",
+      "odds_denominator": 208,
+      "odds_by_format": [
+        208
+      ],
+      "page": 2
+    },
+    {
+      "id": "pro-debut-jumbo-autograph-relic-green",
+      "name": "Pro Debut Jumbo Autograph Relic — Green",
+      "subjects": 21,
+      "category": "Autographs",
+      "serial_limit": 99,
+      "odds_label": "PRO DEBUT JUMBO AUTOGRAPH RELIC GREEN PARALLEL",
+      "odds_denominator": 314,
+      "odds_by_format": [
+        314
+      ],
+      "page": 2
+    },
+    {
+      "id": "pro-debut-jumbo-autograph-relic-gold",
+      "name": "Pro Debut Jumbo Autograph Relic — Gold",
+      "subjects": 21,
+      "category": "Autographs",
+      "serial_limit": 50,
+      "odds_label": "PRO DEBUT JUMBO AUTOGRAPH RELIC GOLD PARALLEL",
+      "odds_denominator": 468,
+      "odds_by_format": [
+        468
+      ],
+      "page": 2
+    },
+    {
+      "id": "pro-debut-jumbo-autograph-relic-orange",
+      "name": "Pro Debut Jumbo Autograph Relic — Orange",
+      "subjects": 21,
+      "category": "Autographs",
+      "serial_limit": 25,
+      "odds_label": "PRO DEBUT JUMBO AUTOGRAPH RELIC ORANGE PARALLEL",
+      "odds_denominator": 969,
+      "odds_by_format": [
+        969
+      ],
+      "page": 2
+    },
+    {
+      "id": "pro-debut-jumbo-autograph-relic-black",
+      "name": "Pro Debut Jumbo Autograph Relic — Black",
+      "subjects": 21,
+      "category": "Autographs",
+      "serial_limit": 10,
+      "odds_label": "PRO DEBUT JUMBO AUTOGRAPH RELIC BLACK PARALLEL",
+      "odds_denominator": 2394,
+      "odds_by_format": [
+        2394
+      ],
+      "page": 2
+    },
+    {
+      "id": "pro-debut-jumbo-autograph-relic-red",
+      "name": "Pro Debut Jumbo Autograph Relic — Red",
+      "subjects": 21,
+      "category": "Autographs",
+      "serial_limit": 5,
+      "odds_label": "PRO DEBUT JUMBO AUTOGRAPH RELIC RED PARALLEL",
+      "odds_denominator": 4836,
+      "odds_by_format": [
+        4836
+      ],
+      "page": 2
+    },
+    {
+      "id": "pro-debut-jumbo-autograph-relic-superfractor",
+      "name": "Pro Debut Jumbo Autograph Relic — SuperFractor",
+      "subjects": 21,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "PRO DEBUT JUMBO AUTOGRAPH RELIC SUPERFRACTOR PARALLEL",
+      "odds_denominator": 23259,
+      "odds_by_format": [
+        23259
+      ],
+      "page": 2
+    }
+  ],
+  "checklist_counts": {
+    "Base / Base": 200,
+    "Insert / Base Cards Chrome Variation": 200,
+    "Insert / 2025 Arizona Fall League Stars": 20,
+    "Insert / Pipeline Pairings": 24,
+    "Insert / Pro Debut Gamers": 24,
+    "Insert / Ballpark Promos": 22,
+    "Insert / Stars of MiLB": 24,
+    "Autograph / Base Cards Autograph Parallel": 172,
+    "Autograph / 2025 Arizona Fall League Stars Autograph Parallel": 17,
+    "Autograph / Pro Debut Gamers Autograph Parallel": 20,
+    "Autograph / Base Cards Chrome Autographs": 159,
+    "Autograph / Future Cornerstones": 26,
+    "Autograph / Pro Debut Dual Autographs": 15,
+    "Autograph / Pro Debut Triple Autographs": 14,
+    "Autograph / Stars of MiLB Autograph Parallel": 19,
+    "Autograph / Pro Debut Jumbo Autograph Relic": 21
+  },
+  "withheld": [
+    {
+      "group": "Aggregate and unnumbered print runs",
+      "reason": "Official pack odds are available, but an independently reviewed pack-volume or format estimate is still needed."
+    }
+  ]
+}

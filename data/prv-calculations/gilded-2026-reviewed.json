@@ -1,0 +1,311 @@
+{
+  "schema_version": 3,
+  "code": "2026_topps_gilded_collection_baseball",
+  "meta": {
+    "code": "2026_topps_gilded_collection_baseball",
+    "displayName": "2026 Topps Gilded Collection Baseball",
+    "year": "2026",
+    "sport": "baseball",
+    "manufacturer": "Topps",
+    "product": "Gilded Collection",
+    "keywords": "2026 Topps Gilded Collection Baseball, 2026 Topps Gilded Collection Baseball checklist, 2026 Topps Gilded Collection Baseball cards, 2026 Topps Gilded Collection Baseball autographs",
+    "source_key": "2026"
+  },
+  "sources": {
+    "odds_url": "https://cdn.sanity.io/files/hj34sz77/production/027e8f7139323158c9cbbc18c475ca6dd771ff63.pdf",
+    "checklist_url": "https://assets.contentstack.io/v3/assets/bltc7206971cb4b2bfc/blt65da9011233df00c/6afb19a4506dd7334571b8bb/2026_Topps_Gilded_Collection_Baseball_Checklist.pdf",
+    "serial_reference_url": "https://ripped.topps.com/2026-topps-gilded-collection-baseball-top-cards-collectors-guide/",
+    "reviewed_date": "2026-11-28",
+    "odds_sha256": "9fa9bf4dab883e44d56dbe5cab549d45c4ab2e88936a5a6e4e9ef72a74e1a3ff",
+    "checklist_sha256": "ad260c4db75c0e26ef987ab08d80d634327cb85abd5b42efc9001a87634b8899"
+  },
+  "method": {
+    "name": "reviewed_serial_limits_v1",
+    "assumptions": "Nominal official or existing verified parallel serial limits only. Topps pack odds are attached when the row is uniquely matched. No estimate of packs, format mix or packed copies."
+  },
+  "formats": [
+    "Hobby"
+  ],
+  "records": [
+    {
+      "id": "gilded-champions",
+      "name": "Gilded Champions",
+      "subjects": 27,
+      "category": "Autographs",
+      "serial_limit": 99,
+      "odds_label": "GILDED CHAMPIONS",
+      "odds_denominator": 18,
+      "odds_by_format": [
+        18
+      ],
+      "page": 1
+    },
+    {
+      "id": "gilded-champions-canasite",
+      "name": "Gilded Champions — Canasite",
+      "subjects": 27,
+      "category": "Autographs",
+      "serial_limit": 75,
+      "odds_label": "GILDED CHAMPIONS CANASITE",
+      "odds_denominator": 54,
+      "odds_by_format": [
+        54
+      ],
+      "page": 1
+    },
+    {
+      "id": "gilded-champions-rose-gold",
+      "name": "Gilded Champions — Rose Gold",
+      "subjects": 27,
+      "category": "Autographs",
+      "serial_limit": 50,
+      "odds_label": "GILDED CHAMPIONS ROSE GOLD",
+      "odds_denominator": 27,
+      "odds_by_format": [
+        27
+      ],
+      "page": 1
+    },
+    {
+      "id": "gilded-champions-emerald",
+      "name": "Gilded Champions — Emerald",
+      "subjects": 27,
+      "category": "Autographs",
+      "serial_limit": 25,
+      "odds_label": "GILDED CHAMPIONS EMERALD",
+      "odds_denominator": 48,
+      "odds_by_format": [
+        48
+      ],
+      "page": 1
+    },
+    {
+      "id": "gilded-champions-onyx",
+      "name": "Gilded Champions — Onyx",
+      "subjects": 27,
+      "category": "Autographs",
+      "serial_limit": 10,
+      "odds_label": "GILDED CHAMPIONS ONYX",
+      "odds_denominator": 119,
+      "odds_by_format": [
+        119
+      ],
+      "page": 1
+    },
+    {
+      "id": "gilded-champions-ruby",
+      "name": "Gilded Champions — Ruby",
+      "subjects": 27,
+      "category": "Autographs",
+      "serial_limit": 5,
+      "odds_label": "GILDED CHAMPIONS RUBY",
+      "odds_denominator": 238,
+      "odds_by_format": [
+        238
+      ],
+      "page": 1
+    },
+    {
+      "id": "gilded-champions-platinum",
+      "name": "Gilded Champions — Platinum",
+      "subjects": 27,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "GILDED CHAMPIONS PLATINUM",
+      "odds_denominator": 1199,
+      "odds_by_format": [
+        1199
+      ],
+      "page": 1
+    },
+    {
+      "id": "gilded-ink",
+      "name": "Gilded Ink",
+      "subjects": 34,
+      "category": "Autographs",
+      "serial_limit": 99,
+      "odds_label": "GILDED INK",
+      "odds_denominator": 19,
+      "odds_by_format": [
+        19
+      ],
+      "page": 1
+    },
+    {
+      "id": "gilded-ink-canasite",
+      "name": "Gilded Ink — Canasite",
+      "subjects": 34,
+      "category": "Autographs",
+      "serial_limit": 75,
+      "odds_label": "GILDED INK CANASITE",
+      "odds_denominator": 73,
+      "odds_by_format": [
+        73
+      ],
+      "page": 1
+    },
+    {
+      "id": "gilded-ink-rose-gold",
+      "name": "Gilded Ink — Rose Gold",
+      "subjects": 34,
+      "category": "Autographs",
+      "serial_limit": 50,
+      "odds_label": "GILDED INK ROSE GOLD",
+      "odds_denominator": 28,
+      "odds_by_format": [
+        28
+      ],
+      "page": 1
+    },
+    {
+      "id": "gilded-ink-emerald",
+      "name": "Gilded Ink — Emerald",
+      "subjects": 34,
+      "category": "Autographs",
+      "serial_limit": 25,
+      "odds_label": "GILDED INK EMERALD",
+      "odds_denominator": 41,
+      "odds_by_format": [
+        41
+      ],
+      "page": 1
+    },
+    {
+      "id": "gilded-ink-onyx",
+      "name": "Gilded Ink — Onyx",
+      "subjects": 34,
+      "category": "Autographs",
+      "serial_limit": 10,
+      "odds_label": "GILDED INK ONYX",
+      "odds_denominator": 100,
+      "odds_by_format": [
+        100
+      ],
+      "page": 1
+    },
+    {
+      "id": "gilded-ink-ruby",
+      "name": "Gilded Ink — Ruby",
+      "subjects": 34,
+      "category": "Autographs",
+      "serial_limit": 5,
+      "odds_label": "GILDED INK RUBY",
+      "odds_denominator": 191,
+      "odds_by_format": [
+        191
+      ],
+      "page": 1
+    },
+    {
+      "id": "gilded-ink-platinum",
+      "name": "Gilded Ink — Platinum",
+      "subjects": 34,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "GILDED INK PLATINUM",
+      "odds_denominator": 945,
+      "odds_by_format": [
+        945
+      ],
+      "page": 1
+    },
+    {
+      "id": "gold-framed-hall-of-famers-plaque-autographs",
+      "name": "Gold Framed Hall of Famers Plaque Autographs",
+      "subjects": 4,
+      "category": "Autographs",
+      "serial_limit": 25,
+      "odds_label": "GOLD FRAMED HALL OF FAMERS PLAQUE AUTOGRAPHS",
+      "odds_denominator": 325,
+      "odds_by_format": [
+        325
+      ],
+      "page": 1
+    },
+    {
+      "id": "gold-framed-hall-of-famers-plaque-autographs-onyx",
+      "name": "Gold Framed Hall of Famers Plaque Autographs — Onyx",
+      "subjects": 4,
+      "category": "Autographs",
+      "serial_limit": 10,
+      "odds_label": "GOLD FRAMED HALL OF FAMERS PLAQUE AUTOGRAPHS ONYX",
+      "odds_denominator": 843,
+      "odds_by_format": [
+        843
+      ],
+      "page": 1
+    },
+    {
+      "id": "gold-framed-hall-of-famers-plaque-autographs-ruby",
+      "name": "Gold Framed Hall of Famers Plaque Autographs — Ruby",
+      "subjects": 4,
+      "category": "Autographs",
+      "serial_limit": 5,
+      "odds_label": "GOLD FRAMED HALL OF FAMERS PLAQUE AUTOGRAPHS RUBY",
+      "odds_denominator": 1559,
+      "odds_by_format": [
+        1559
+      ],
+      "page": 1
+    },
+    {
+      "id": "gold-framed-hall-of-famers-plaque-autographs-platinum",
+      "name": "Gold Framed Hall of Famers Plaque Autographs — Platinum",
+      "subjects": 4,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "GOLD FRAMED HALL OF FAMERS PLAQUE AUTOGRAPHS PLATINUM",
+      "odds_denominator": 7796,
+      "odds_by_format": [
+        7796
+      ],
+      "page": 1
+    },
+    {
+      "id": "topps-chrome-gold-autographs",
+      "name": "Topps Chrome Gold Autographs",
+      "subjects": 67,
+      "category": "Autographs",
+      "serial_limit": 99,
+      "odds_label": "TOPPS CHROME GOLD AUTOGRAPHS",
+      "odds_denominator": 6,
+      "odds_by_format": [
+        6
+      ],
+      "page": 1
+    },
+    {
+      "id": "topps-chrome-gold-autographs-superfractor",
+      "name": "Topps Chrome Gold Autographs — SuperFractor",
+      "subjects": 67,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "TOPPS CHROME GOLD AUTOGRAPHS SUPERFRACTOR",
+      "odds_denominator": 472,
+      "odds_by_format": [
+        472
+      ],
+      "page": 2
+    }
+  ],
+  "checklist_counts": {
+    "Base / Base": 198,
+    "Insert / Gold Regalia": 100,
+    "Insert / Gold Storm": 25,
+    "Insert / Statuesque": 4,
+    "Insert / 24K": 24,
+    "Autograph / Gold Framed Hall of Famers Autographs": 38,
+    "Autograph / Topps Gallery of Gold Autographs": 31,
+    "Autograph / Gilded Champions": 27,
+    "Autograph / Gilded Ink": 34,
+    "Autograph / Gold Framed Hall of Famers Plaque Autographs": 4,
+    "Autograph / Topps Chrome Gold Autographs": 67,
+    "Autograph / Topps Chrome Cast in Gold Variation Autographs": 6
+  },
+  "withheld": [
+    {
+      "group": "Aggregate and unnumbered print runs",
+      "reason": "Official pack odds are available, but an independently reviewed pack-volume or format estimate is still needed."
+    }
+  ]
+}

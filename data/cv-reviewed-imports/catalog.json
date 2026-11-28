@@ -9387,6 +9387,54 @@
         "AUTOGRAPHED LINEUP CARDS": 15
       },
       "content_sha256": "2895fdfe5296652936dde43813f0b14964d3814f2c96cdc3413b21efec5d868d"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "file": "2026_topps_gilded_collection_baseball.json",
+      "mode": "new",
+      "sport": "baseball",
+      "expected_rows": 558,
+      "expected_subset_counts": {
+        "Base": 198,
+        "Gold Regalia": 100,
+        "Gold Storm": 25,
+        "Statuesque": 4,
+        "24K": 24,
+        "Gold Framed Hall of Famers Autographs": 38,
+        "Topps Gallery of Gold Autographs": 31,
+        "Gilded Champions": 27,
+        "Gilded Ink": 34,
+        "Gold Framed Hall of Famers Plaque Autographs": 4,
+        "Topps Chrome Gold Autographs": 67,
+        "Topps Chrome Cast in Gold Variation Autographs": 6
+      },
+      "content_sha256": "14d670c991285ac8ce1854a43d56a4ba3a2d30de78297e8c735f1cabf98f1f56"
+    },
+    {
+      "code": "2026_topps_pro_debut_baseball",
+      "file": "2026_topps_pro_debut_baseball.json",
+      "mode": "new",
+      "sport": "baseball",
+      "expected_rows": 977,
+      "expected_subset_counts": {
+        "Base": 200,
+        "Base Cards Chrome Variation": 200,
+        "2025 Arizona Fall League Stars": 20,
+        "Pipeline Pairings": 24,
+        "Pro Debut Gamers": 24,
+        "Ballpark Promos": 22,
+        "Stars of MiLB": 24,
+        "Base Cards Autograph Parallel": 172,
+        "2025 Arizona Fall League Stars Autograph Parallel": 17,
+        "Pro Debut Gamers Autograph Parallel": 20,
+        "Base Cards Chrome Autographs": 159,
+        "Future Cornerstones": 26,
+        "Pro Debut Dual Autographs": 15,
+        "Pro Debut Triple Autographs": 14,
+        "Stars of MiLB Autograph Parallel": 19,
+        "Pro Debut Jumbo Autograph Relic": 21
+      },
+      "content_sha256": "ab7100340b8083a581aa8c7b78bbfb6ed2986335f7430427092a502a6c21bca5"
     }
   ],
   "patches": [

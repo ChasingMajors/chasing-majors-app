@@ -1,0 +1,5883 @@
+{
+  "ok": true,
+  "meta": {
+    "code": "2026_topps_gilded_collection_baseball",
+    "displayName": "2026 Topps Gilded Collection Baseball",
+    "year": "2026",
+    "sport": "baseball",
+    "manufacturer": "Topps",
+    "product": "Gilded Collection",
+    "keywords": "2026 Topps Gilded Collection Baseball, 2026 Topps Gilded Collection Baseball checklist, 2026 Topps Gilded Collection Baseball cards, 2026 Topps Gilded Collection Baseball autographs",
+    "source_key": "2026"
+  },
+  "rows": [
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "1",
+      "player": "Mike Trout",
+      "team": "Angels",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "2",
+      "player": "Derek Jeter",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "3",
+      "player": "Babe Ruth",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "4",
+      "player": "Cade Horton",
+      "team": "Chicago Cubs",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "5",
+      "player": "Albert Pujols",
+      "team": "St. Louis Cardinals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "6",
+      "player": "Mark McGwire",
+      "team": "St. Louis Cardinals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "7",
+      "player": "Mickey Mantle",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "8",
+      "player": "Riley Greene",
+      "team": "Detroit Tigers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "9",
+      "player": "Ted Williams",
+      "team": "Boston Red Sox",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "10",
+      "player": "Will Smith",
+      "team": "Los Angeles Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "11",
+      "player": "Xavier Edwards",
+      "team": "Miami Marlins",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "12",
+      "player": "Francisco Lindor",
+      "team": "New York Mets",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "13",
+      "player": "Barry Larkin",
+      "team": "Cincinnati Reds",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "14",
+      "player": "Al Kaline",
+      "team": "Detroit Tigers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "15",
+      "player": "Bryan Woo",
+      "team": "Seattle Mariners",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "16",
+      "player": "Yordan Alvarez",
+      "team": "Houston Astros",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "17",
+      "player": "Shohei Ohtani",
+      "team": "Los Angeles Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "18",
+      "player": "Connelly Early",
+      "team": "Washington Nationals",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "19",
+      "player": "Johan Santana",
+      "team": "Minnesota Twins",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "20",
+      "player": "Alec Burleson",
+      "team": "St. Louis Cardinals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "21",
+      "player": "Roberto Clemente",
+      "team": "Pittsburgh Pirates",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "22",
+      "player": "Clayton Kershaw",
+      "team": "Los Angeles Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "23",
+      "player": "Owen Caissie",
+      "team": "Miami Marlins",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "24",
+      "player": "Willie Mays",
+      "team": "San Francisco Giants",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "25",
+      "player": "Frank Thomas",
+      "team": "Chicago White Sox",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "26",
+      "player": "Kyle Karros",
+      "team": "Colorado Rockies",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "27",
+      "player": "Robin Yount",
+      "team": "Milwaukee Brewers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "28",
+      "player": "Jacob deGrom",
+      "team": "Texas Rangers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "29",
+      "player": "Jakob Marsee",
+      "team": "Miami Marlins",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "30",
+      "player": "Nolan Ryan",
+      "team": "California Angels",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "31",
+      "player": "Tatsuya Imai",
+      "team": "Houston Astros",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "32",
+      "player": "William Contreras",
+      "team": "Milwaukee Brewers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "33",
+      "player": "Carson Benge",
+      "team": "New York Mets",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "34",
+      "player": "David Ortiz",
+      "team": "Boston Red Sox",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "35",
+      "player": "Jackson Chourio",
+      "team": "Milwaukee Brewers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "36",
+      "player": "Cristopher Sánchez",
+      "team": "Philadelphia Phillies",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "37",
+      "player": "Johnny Bench",
+      "team": "Cincinnati Reds",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "38",
+      "player": "Gary Carter",
+      "team": "Montréal Expos",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "39",
+      "player": "Tony Perez",
+      "team": "Cincinnati Reds",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "40",
+      "player": "Garrett Crochet",
+      "team": "Boston Red Sox",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "41",
+      "player": "Zack Wheeler",
+      "team": "Philadelphia Phillies",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "42",
+      "player": "Jackie Robinson",
+      "team": "Brooklyn Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "43",
+      "player": "Fred McGriff",
+      "team": "Tampa Bay Devil Rays",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "44",
+      "player": "Hank Aaron",
+      "team": "Atlanta Braves",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "45",
+      "player": "Pedro Martinez",
+      "team": "Boston Red Sox",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "46",
+      "player": "Don Mattingly",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "47",
+      "player": "Charlie Blackmon",
+      "team": "Colorado Rockies",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "48",
+      "player": "Nolan Arenado",
+      "team": "Arizona Diamondbacks",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "49",
+      "player": "Pete Alonso",
+      "team": "Baltimore Orioles",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "50",
+      "player": "Reggie Jackson",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "51",
+      "player": "Ichiro",
+      "team": "Seattle Mariners",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "52",
+      "player": "Andre Dawson",
+      "team": "Montréal Expos",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "53",
+      "player": "Lawrence Butler",
+      "team": "Athletics",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "54",
+      "player": "Luis Gonzalez",
+      "team": "Arizona Diamondbacks",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "55",
+      "player": "Luis Robert Jr.",
+      "team": "New York Mets",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "56",
+      "player": "Konnor Griffin",
+      "team": "Pittsburgh Pirates",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "57",
+      "player": "Manny Ramirez",
+      "team": "Boston Red Sox",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "58",
+      "player": "Joey Votto",
+      "team": "Cincinnati Reds",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "59",
+      "player": "Sung-Mun Song",
+      "team": "San Diego Padres",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "60",
+      "player": "Bubba Chandler",
+      "team": "Pittsburgh Pirates",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "61",
+      "player": "Parker Messick",
+      "team": "Cleveland Guardians",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "62",
+      "player": "Austin Riley",
+      "team": "Atlanta Braves",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "63",
+      "player": "Payton Tolle",
+      "team": "Boston Red Sox",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "64",
+      "player": "Bryce Eldridge",
+      "team": "San Francisco Giants",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "65",
+      "player": "Ronald Acuña Jr.",
+      "team": "Atlanta Braves",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "66",
+      "player": "Lou Brock",
+      "team": "St. Louis Cardinals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "67",
+      "player": "Jose Altuve",
+      "team": "Houston Astros",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "68",
+      "player": "Byron Buxton",
+      "team": "Minnesota Twins",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "69",
+      "player": "Kyle Tucker",
+      "team": "Los Angeles Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "70",
+      "player": "Robinson Canó",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "71",
+      "player": "Bo Bichette",
+      "team": "New York Mets",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "72",
+      "player": "Hank Greenberg",
+      "team": "Detroit Tigers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "73",
+      "player": "Ty Cobb",
+      "team": "Detroit Tigers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "74",
+      "player": "Matthew Boyd",
+      "team": "Chicago Cubs",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "75",
+      "player": "Sandy Koufax",
+      "team": "Los Angeles Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "76",
+      "player": "Tarik Skubal",
+      "team": "Los Angeles Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "77",
+      "player": "Carlos Beltrán",
+      "team": "Kansas City Royals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "78",
+      "player": "Yoshinobu Yamamoto",
+      "team": "Los Angeles Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "79",
+      "player": "Seiya Suzuki",
+      "team": "Chicago Cubs",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "80",
+      "player": "Hunter Goodman",
+      "team": "Colorado Rockies",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "81",
+      "player": "Manny Machado",
+      "team": "San Diego Padres",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "82",
+      "player": "Andrew Painter",
+      "team": "Philadelphia Phillies",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "83",
+      "player": "Harry Ford",
+      "team": "Washington Nationals",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "84",
+      "player": "Carter Jensen",
+      "team": "Kansas City Royals",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "85",
+      "player": "Tim Raines",
+      "team": "Montréal Expos",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "86",
+      "player": "Rickey Henderson",
+      "team": "Oakland Athletics",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "87",
+      "player": "Julio Rodríguez",
+      "team": "Seattle Mariners",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "88",
+      "player": "Gerrit Cole",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "89",
+      "player": "CC Sabathia",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "90",
+      "player": "Bob Gibson",
+      "team": "St. Louis Cardinals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "91",
+      "player": "Rogers Hornsby",
+      "team": "St. Louis Cardinals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "92",
+      "player": "Jacob Wilson",
+      "team": "Athletics",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "93",
+      "player": "Munetaka Murakami",
+      "team": "Chicago White Sox",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "94",
+      "player": "Travis Bazzana",
+      "team": "Cleveland Guardians",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "95",
+      "player": "Kodai Senga",
+      "team": "New York Mets",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "96",
+      "player": "Hunter Brown",
+      "team": "Houston Astros",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "97",
+      "player": "Ben Rice",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "98",
+      "player": "Cody Bellinger",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "99",
+      "player": "Aaron Judge",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "100",
+      "player": "Giancarlo Stanton",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "101",
+      "player": "George Springer",
+      "team": "Toronto Blue Jays",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "102",
+      "player": "Corbin Carroll",
+      "team": "Arizona Diamondbacks",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "103",
+      "player": "Chipper Jones",
+      "team": "Atlanta Braves",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "104",
+      "player": "Jackson Merrill",
+      "team": "San Diego Padres",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "105",
+      "player": "Jacob Misiorowski",
+      "team": "Milwaukee Brewers",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "106",
+      "player": "Grant Taylor",
+      "team": "Chicago White Sox",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "107",
+      "player": "Bobby Witt Jr.",
+      "team": "Kansas City Royals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "108",
+      "player": "Noah Schultz",
+      "team": "Chicago White Sox",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "109",
+      "player": "Matt Olson",
+      "team": "Atlanta Braves",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "111",
+      "player": "Larry Walker",
+      "team": "Colorado Rockies",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "112",
+      "player": "Taj Bradley",
+      "team": "Minnesota Twins",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "113",
+      "player": "Freddie Freeman",
+      "team": "Los Angeles Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "114",
+      "player": "Ketel Marte",
+      "team": "Arizona Diamondbacks",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "115",
+      "player": "Orel Hershiser",
+      "team": "Los Angeles Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "116",
+      "player": "Pete Crow-Armstrong",
+      "team": "Chicago Cubs",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "117",
+      "player": "Max Fried",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "118",
+      "player": "Jung Hoo Lee",
+      "team": "San Francisco Giants",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "119",
+      "player": "Joe Mack",
+      "team": "Miami Marlins",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "120",
+      "player": "Christian Yelich",
+      "team": "Milwaukee Brewers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "121",
+      "player": "Vladimir Guerero",
+      "team": "Angels",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "122",
+      "player": "Juan Soto",
+      "team": "New York Mets",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "123",
+      "player": "Moisés Ballesteros",
+      "team": "Angels",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "124",
+      "player": "Ken Griffey Jr.",
+      "team": "Seattle Mariners",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "125",
+      "player": "Otto Lopez",
+      "team": "Miami Marlins",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "126",
+      "player": "Corey Seager",
+      "team": "Texas Rangers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "127",
+      "player": "Cam Smith",
+      "team": "Houston Astros",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "128",
+      "player": "Adley Rutschman",
+      "team": "Baltimore Orioles",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "129",
+      "player": "Nolan McLean",
+      "team": "New York Mets",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "130",
+      "player": "Paul Skenes",
+      "team": "Pittsburgh Pirates",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "131",
+      "player": "Kyle Teel",
+      "team": "Chicago White Sox",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "132",
+      "player": "Kyle Schwarber",
+      "team": "Philadelphia Phillies",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "133",
+      "player": "Christian Moore",
+      "team": "Angels",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "134",
+      "player": "Colson Montgomery",
+      "team": "Chicago White Sox",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "135",
+      "player": "Nick Kurtz",
+      "team": "Athletics",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "136",
+      "player": "Yadier Molina",
+      "team": "St. Louis Cardinals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "137",
+      "player": "Jeff Kent",
+      "team": "San Francisco Giants",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "138",
+      "player": "Hao-Yu Lee",
+      "team": "Detroit Tigers",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "139",
+      "player": "Billy Williams",
+      "team": "Chicago Cubs",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "140",
+      "player": "Mookie Betts",
+      "team": "Los Angeles Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "141",
+      "player": "Alex Bregman",
+      "team": "Chicago Cubs",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "142",
+      "player": "Max Scherzer",
+      "team": "Toronto Blue Jays",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "143",
+      "player": "Joe Torre",
+      "team": "St. Louis Cardinals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "144",
+      "player": "Bryce Harper",
+      "team": "Philadelphia Phillies",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "145",
+      "player": "Logan Webb",
+      "team": "San Francisco Giants",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "146",
+      "player": "Vladimir Guerrero Jr.",
+      "team": "Toronto Blue Jays",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "147",
+      "player": "Masyn Winn",
+      "team": "St. Louis Cardinals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "148",
+      "player": "Matt Shaw",
+      "team": "Chicago Cubs",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "149",
+      "player": "Rafael Devers",
+      "team": "San Francisco Giants",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "150",
+      "player": "George Klassen",
+      "team": "Angels",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "151",
+      "player": "Justin Crawford",
+      "team": "Philadelphia Phillies",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "152",
+      "player": "Dave Winfield",
+      "team": "San Diego Padres",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "153",
+      "player": "Mariano Rivera",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "154",
+      "player": "Yandy Díaz",
+      "team": "Tampa Bay Rays",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "155",
+      "player": "Chase DeLauter",
+      "team": "Cleveland Guardians",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "156",
+      "player": "Kazuma Okamoto",
+      "team": "Toronto Blue Jays",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "157",
+      "player": "George Valera",
+      "team": "Cleveland Guardians",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "158",
+      "player": "Adrian Beltré",
+      "team": "Texas Rangers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "159",
+      "player": "Mason Miller",
+      "team": "San Diego Padres",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "160",
+      "player": "Joe Morgan",
+      "team": "Cincinnati Reds",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "161",
+      "player": "Junior Caminero",
+      "team": "Tampa Bay Rays",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "162",
+      "player": "Jonah Tong",
+      "team": "New York Mets",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "163",
+      "player": "Kevin McGonigle",
+      "team": "Detroit Tigers",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "164",
+      "player": "Shota Imanaga",
+      "team": "Chicago Cubs",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "165",
+      "player": "Kyle Stowers",
+      "team": "Miami Marlins",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "166",
+      "player": "Jordan Walker",
+      "team": "St. Louis Cardinals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "167",
+      "player": "Cam Schlittler",
+      "team": "New York Yankees",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "168",
+      "player": "Luis Arraez",
+      "team": "San Francisco Giants",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "169",
+      "player": "Jazz Chisholm Jr.",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "170",
+      "player": "Rod Carew",
+      "team": "Minnesota Twins",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "171",
+      "player": "James Wood",
+      "team": "Washington Nationals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "172",
+      "player": "JJ Wetherholt",
+      "team": "St. Louis Cardinals",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "173",
+      "player": "Stan Musial",
+      "team": "St. Louis Cardinals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "174",
+      "player": "Fernando Tatis Jr.",
+      "team": "San Diego Padres",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "175",
+      "player": "José Ramírez",
+      "team": "Cleveland Guardians",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "176",
+      "player": "Miguel Cabrera",
+      "team": "Detroit Tigers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "177",
+      "player": "Samuel Basallo",
+      "team": "Baltimore Orioles",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "178",
+      "player": "Ernie Banks",
+      "team": "Chicago Cubs",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "179",
+      "player": "Sammy Sosa",
+      "team": "Chicago Cubs",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "180",
+      "player": "T.J. Rumfield",
+      "team": "Colorado Rockies",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "181",
+      "player": "Chase Burns",
+      "team": "Cincinnati Reds",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "182",
+      "player": "Roman Anthony",
+      "team": "Boston Red Sox",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "183",
+      "player": "Gunnar Henderson",
+      "team": "Baltimore Orioles",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "184",
+      "player": "Randy Johnson",
+      "team": "Arizona Diamondbacks",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "185",
+      "player": "Chandler Simpson",
+      "team": "Tampa Bay Rays",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "186",
+      "player": "CJ Abrams",
+      "team": "Washington Nationals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "187",
+      "player": "Wyatt Langford",
+      "team": "Texas Rangers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "188",
+      "player": "Edgar Martinez",
+      "team": "Seattle Mariners",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "189",
+      "player": "Oneil Cruz",
+      "team": "Pittsburgh Pirates",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "190",
+      "player": "Jackson Holliday",
+      "team": "Baltimore Orioles",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "191",
+      "player": "Trea Turner",
+      "team": "Philadelphia Phillies",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "192",
+      "player": "Drake Baldwin",
+      "team": "Atlanta Braves",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "193",
+      "player": "Elly De La Cruz",
+      "team": "Cincinnati Reds",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "194",
+      "player": "Brice Turang",
+      "team": "Milwaukee Brewers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "195",
+      "player": "Agustín Ramírez",
+      "team": "Miami Marlins",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "196",
+      "player": "Cal Raleigh",
+      "team": "Seattle Mariners",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "197",
+      "player": "Trey Yesavage",
+      "team": "Toronto Blue Jays",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "198",
+      "player": "George Brett",
+      "team": "Kansas City Royals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Base",
+      "subset": "Base",
+      "card_no": "200",
+      "player": "Jac Caglianone",
+      "team": "Kansas City Royals",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-1",
+      "player": "Mike Schmidt",
+      "team": "Philadelphia Phillies",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-2",
+      "player": "Yoshinobu Yamamoto",
+      "team": "Los Angeles Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-3",
+      "player": "Kevin McGonigle",
+      "team": "Detroit Tigers",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-4",
+      "player": "George Klassen",
+      "team": "Angels",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-5",
+      "player": "Babe Ruth",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-6",
+      "player": "Alex Freeland",
+      "team": "Los Angeles Dodgers",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-7",
+      "player": "Riley Greene",
+      "team": "Detroit Tigers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-8",
+      "player": "Jonah Tong",
+      "team": "New York Mets",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-9",
+      "player": "Parker Messick",
+      "team": "Cleveland Guardians",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-10",
+      "player": "Cody Bellinger",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-11",
+      "player": "David Ortiz",
+      "team": "Boston Red Sox",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-12",
+      "player": "Robin Yount",
+      "team": "Milwaukee Brewers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-13",
+      "player": "Harry Ford",
+      "team": "Washington Nationals",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-14",
+      "player": "Mickey Mantle",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-15",
+      "player": "Jackie Robinson",
+      "team": "Brooklyn Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-16",
+      "player": "Owen Caissie",
+      "team": "Miami Marlins",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-17",
+      "player": "Kazuma Okamoto",
+      "team": "Toronto Blue Jays",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-18",
+      "player": "Ken Griffey Jr.",
+      "team": "Seattle Mariners",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-19",
+      "player": "Bobby Witt Jr.",
+      "team": "Kansas City Royals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-20",
+      "player": "Lou Gehrig",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-21",
+      "player": "George Valera",
+      "team": "Cleveland Guardians",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-22",
+      "player": "Manny Machado",
+      "team": "San Diego Padres",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-23",
+      "player": "Vladimir Guerrero Jr.",
+      "team": "Toronto Blue Jays",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-24",
+      "player": "Ichiro",
+      "team": "Seattle Mariners",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-25",
+      "player": "Chase Burns",
+      "team": "Cincinnati Reds",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-26",
+      "player": "Chipper Jones",
+      "team": "Atlanta Braves",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-27",
+      "player": "George Brett",
+      "team": "Kansas City Royals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-28",
+      "player": "Colson Montgomery",
+      "team": "Chicago White Sox",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-29",
+      "player": "Ozzie Smith",
+      "team": "St. Louis Cardinals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-30",
+      "player": "Hank Aaron",
+      "team": "Atlanta Braves",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-31",
+      "player": "Jac Caglianone",
+      "team": "Kansas City Royals",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-32",
+      "player": "Bryce Eldridge",
+      "team": "San Francisco Giants",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-33",
+      "player": "Andrew Painter",
+      "team": "Philadelphia Phillies",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-34",
+      "player": "Derek Jeter",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-35",
+      "player": "Noah Schultz",
+      "team": "Chicago White Sox",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-36",
+      "player": "Fernando Tatis Jr.",
+      "team": "San Diego Padres",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-37",
+      "player": "Paul Skenes",
+      "team": "Pittsburgh Pirates",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-38",
+      "player": "Roman Anthony",
+      "team": "Boston Red Sox",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-39",
+      "player": "Shohei Ohtani",
+      "team": "Los Angeles Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-40",
+      "player": "Carter Jensen",
+      "team": "Kansas City Royals",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-41",
+      "player": "Jacob Misiorowski",
+      "team": "Milwaukee Brewers",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-42",
+      "player": "Ernie Banks",
+      "team": "Chicago Cubs",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-43",
+      "player": "Bob Gibson",
+      "team": "St. Louis Cardinals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-44",
+      "player": "Connelly Early",
+      "team": "Washington Nationals",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-45",
+      "player": "Munetaka Murakami",
+      "team": "Chicago White Sox",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-46",
+      "player": "Wade Boggs",
+      "team": "Boston Red Sox",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-47",
+      "player": "Nick Kurtz",
+      "team": "Athletics",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-48",
+      "player": "Elly De La Cruz",
+      "team": "Cincinnati Reds",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-49",
+      "player": "Corbin Carroll",
+      "team": "Arizona Diamondbacks",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-50",
+      "player": "Cal Raleigh",
+      "team": "Seattle Mariners",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-51",
+      "player": "Trey Yesavage",
+      "team": "Toronto Blue Jays",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-52",
+      "player": "Juan Soto",
+      "team": "New York Mets",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-53",
+      "player": "Samuel Basallo",
+      "team": "Baltimore Orioles",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-54",
+      "player": "Grant Taylor",
+      "team": "Chicago White Sox",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-55",
+      "player": "T.J. Rumfield",
+      "team": "Colorado Rockies",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-56",
+      "player": "Carl Yastrzemski",
+      "team": "Boston Red Sox",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-57",
+      "player": "Mariano Rivera",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-58",
+      "player": "Gunnar Henderson",
+      "team": "Baltimore Orioles",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-59",
+      "player": "José Ramírez",
+      "team": "Cleveland Guardians",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-60",
+      "player": "Tatsuya Imai",
+      "team": "Houston Astros",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-61",
+      "player": "Sandy Koufax",
+      "team": "Los Angeles Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-62",
+      "player": "JJ Wetherholt",
+      "team": "St. Louis Cardinals",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-63",
+      "player": "Roy Campanella",
+      "team": "Brooklyn Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-64",
+      "player": "Mookie Betts",
+      "team": "Los Angeles Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-65",
+      "player": "Konnor Griffin",
+      "team": "Pittsburgh Pirates",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-66",
+      "player": "Tarik Skubal",
+      "team": "Los Angeles Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-67",
+      "player": "Yogi Berra",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-68",
+      "player": "Cal Ripken Jr.",
+      "team": "Baltimore Orioles",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-69",
+      "player": "Roberto Clemente",
+      "team": "Pittsburgh Pirates",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-70",
+      "player": "Mason Miller",
+      "team": "San Diego Padres",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-71",
+      "player": "Kyle Teel",
+      "team": "Chicago White Sox",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-72",
+      "player": "Cam Schlittler",
+      "team": "New York Yankees",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-73",
+      "player": "Ty Cobb",
+      "team": "Detroit Tigers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-74",
+      "player": "Yordan Alvarez",
+      "team": "Houston Astros",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-75",
+      "player": "Carson Benge",
+      "team": "New York Mets",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-76",
+      "player": "Jackson Merrill",
+      "team": "San Diego Padres",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-77",
+      "player": "Justin Crawford",
+      "team": "Philadelphia Phillies",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-78",
+      "player": "Aaron Judge",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-79",
+      "player": "Ronald Acuña Jr.",
+      "team": "Atlanta Braves",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-80",
+      "player": "Bryce Harper",
+      "team": "Philadelphia Phillies",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-81",
+      "player": "Travis Bazzana",
+      "team": "Cleveland Guardians",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-82",
+      "player": "Payton Tolle",
+      "team": "Boston Red Sox",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-83",
+      "player": "Nolan Ryan",
+      "team": "Texas Rangers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-84",
+      "player": "Manny Ramirez",
+      "team": "Boston Red Sox",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-85",
+      "player": "Greg Maddux",
+      "team": "Atlanta Braves",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-86",
+      "player": "Junior Caminero",
+      "team": "Tampa Bay Rays",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-87",
+      "player": "Pete Crow-Armstrong",
+      "team": "Chicago Cubs",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-88",
+      "player": "Bubba Chandler",
+      "team": "Pittsburgh Pirates",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-89",
+      "player": "Pete Alonso",
+      "team": "Baltimore Orioles",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-90",
+      "player": "Reggie Jackson",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-91",
+      "player": "Christian Moore",
+      "team": "Angels",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-92",
+      "player": "Stan Musial",
+      "team": "St. Louis Cardinals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-93",
+      "player": "Ted Williams",
+      "team": "Boston Red Sox",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-94",
+      "player": "Willie Mays",
+      "team": "San Francisco Giants",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-95",
+      "player": "Nolan McLean",
+      "team": "New York Mets",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-96",
+      "player": "Julio Rodríguez",
+      "team": "Seattle Mariners",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-97",
+      "player": "Chase DeLauter",
+      "team": "Cleveland Guardians",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-98",
+      "player": "Tony Gwynn",
+      "team": "San Diego Padres",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-99",
+      "player": "Jordan Walker",
+      "team": "St. Louis Cardinals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Regalia",
+      "card_no": "GR-100",
+      "player": "Mike Trout",
+      "team": "Angels",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Storm",
+      "card_no": "GS-1",
+      "player": "Aaron Judge",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Storm",
+      "card_no": "GS-2",
+      "player": "JJ Wetherholt",
+      "team": "St. Louis Cardinals",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Storm",
+      "card_no": "GS-3",
+      "player": "Bryce Harper",
+      "team": "Philadelphia Phillies",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Storm",
+      "card_no": "GS-4",
+      "player": "Jac Caglianone",
+      "team": "Kansas City Royals",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Storm",
+      "card_no": "GS-5",
+      "player": "Albert Pujols",
+      "team": "St. Louis Cardinals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Storm",
+      "card_no": "GS-6",
+      "player": "Konnor Griffin",
+      "team": "Pittsburgh Pirates",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Storm",
+      "card_no": "GS-7",
+      "player": "Sal Stewart",
+      "team": "Cincinnati Reds",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Storm",
+      "card_no": "GS-8",
+      "player": "Samuel Basallo",
+      "team": "Baltimore Orioles",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Storm",
+      "card_no": "GS-9",
+      "player": "Chase DeLauter",
+      "team": "Cleveland Guardians",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Storm",
+      "card_no": "GS-10",
+      "player": "Colson Montgomery",
+      "team": "Chicago White Sox",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Storm",
+      "card_no": "GS-11",
+      "player": "Roman Anthony",
+      "team": "Boston Red Sox",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Storm",
+      "card_no": "GS-12",
+      "player": "Julio Rodríguez",
+      "team": "Seattle Mariners",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Storm",
+      "card_no": "GS-13",
+      "player": "Ronald Acuña Jr.",
+      "team": "Atlanta Braves",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Storm",
+      "card_no": "GS-14",
+      "player": "Bobby Witt Jr.",
+      "team": "Kansas City Royals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Storm",
+      "card_no": "GS-15",
+      "player": "Juan Soto",
+      "team": "New York Mets",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Storm",
+      "card_no": "GS-16",
+      "player": "Paul Skenes",
+      "team": "Pittsburgh Pirates",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Storm",
+      "card_no": "GS-17",
+      "player": "Shohei Ohtani",
+      "team": "Los Angeles Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Storm",
+      "card_no": "GS-18",
+      "player": "Mike Trout",
+      "team": "Angels",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Storm",
+      "card_no": "GS-19",
+      "player": "Nick Kurtz",
+      "team": "Athletics",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Storm",
+      "card_no": "GS-20",
+      "player": "Kevin McGonigle",
+      "team": "Detroit Tigers",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Storm",
+      "card_no": "GS-21",
+      "player": "Elly De La Cruz",
+      "team": "Cincinnati Reds",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Storm",
+      "card_no": "GS-22",
+      "player": "Babe Ruth",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Storm",
+      "card_no": "GS-23",
+      "player": "Hank Aaron",
+      "team": "Atlanta Braves",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Storm",
+      "card_no": "GS-24",
+      "player": "Willie Mays",
+      "team": "San Francisco Giants",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Gold Storm",
+      "card_no": "GS-25",
+      "player": "Munetaka Murakami",
+      "team": "Chicago White Sox",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Statuesque",
+      "card_no": "SQ-1",
+      "player": "Willie Mays",
+      "team": "San Francisco Giants",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Statuesque",
+      "card_no": "SQ-2",
+      "player": "Ichiro",
+      "team": "Seattle Mariners",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Statuesque",
+      "card_no": "SQ-3",
+      "player": "Tony Gwynn",
+      "team": "San Diego Padres",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "Statuesque",
+      "card_no": "SQ-4",
+      "player": "Carl Yastrzemski",
+      "team": "Boston Red Sox",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "24K",
+      "card_no": "24K-BH",
+      "player": "Bryce Harper",
+      "team": "Philadelphia Phillies",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "24K",
+      "card_no": "24K-CC",
+      "player": "Corbin Carroll",
+      "team": "Arizona Diamondbacks",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "24K",
+      "card_no": "24K-CD",
+      "player": "Chase DeLauter",
+      "team": "Cleveland Guardians",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "24K",
+      "card_no": "24K-CJ",
+      "player": "Carter Jensen",
+      "team": "Kansas City Royals",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "24K",
+      "card_no": "24K-CM",
+      "player": "Colson Montgomery",
+      "team": "Chicago White Sox",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "24K",
+      "card_no": "24K-CR",
+      "player": "Cal Ripken Jr.",
+      "team": "Baltimore Orioles",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "24K",
+      "card_no": "24K-CY",
+      "player": "Carl Yastrzemski",
+      "team": "Boston Red Sox",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "24K",
+      "card_no": "24K-DJ",
+      "player": "Derek Jeter",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "24K",
+      "card_no": "24K-JC",
+      "player": "Jac Caglianone",
+      "team": "Kansas City Royals",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "24K",
+      "card_no": "24K-JM",
+      "player": "Jacob Misiorowski",
+      "team": "Milwaukee Brewers",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "24K",
+      "card_no": "24K-JR",
+      "player": "José Ramírez",
+      "team": "Cleveland Guardians",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "24K",
+      "card_no": "24K-JW",
+      "player": "JJ Wetherholt",
+      "team": "St. Louis Cardinals",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "24K",
+      "card_no": "24K-KG",
+      "player": "Konnor Griffin",
+      "team": "Pittsburgh Pirates",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "24K",
+      "card_no": "24K-KM",
+      "player": "Kevin McGonigle",
+      "team": "Detroit Tigers",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "24K",
+      "card_no": "24K-KO",
+      "player": "Kazuma Okamoto",
+      "team": "Toronto Blue Jays",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "24K",
+      "card_no": "24K-MM",
+      "player": "Munetaka Murakami",
+      "team": "Chicago White Sox",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "24K",
+      "card_no": "24K-NM",
+      "player": "Nolan McLean",
+      "team": "New York Mets",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "24K",
+      "card_no": "24K-RA",
+      "player": "Roman Anthony",
+      "team": "Boston Red Sox",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "24K",
+      "card_no": "24K-SB",
+      "player": "Samuel Basallo",
+      "team": "Baltimore Orioles",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "24K",
+      "card_no": "24K-SM",
+      "player": "Stan Musial",
+      "team": "St. Louis Cardinals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "24K",
+      "card_no": "24K-SO",
+      "player": "Shohei Ohtani",
+      "team": "Los Angeles Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "24K",
+      "card_no": "24K-SS",
+      "player": "Sal Stewart",
+      "team": "Cincinnati Reds",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "24K",
+      "card_no": "24K-TB",
+      "player": "Travis Bazzana",
+      "team": "Cleveland Guardians",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Insert",
+      "subset": "24K",
+      "card_no": "24K-TS",
+      "player": "Tarik Skubal",
+      "team": "Detroit Tigers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-AB",
+      "player": "Adrian Beltré",
+      "team": "Texas Rangers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-AJ",
+      "player": "Andruw Jones",
+      "team": "Atlanta Braves",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-AT",
+      "player": "Alan Trammell",
+      "team": "Detroit Tigers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-BB",
+      "player": "Bert Blyleven",
+      "team": "Minnesota Twins",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-BE",
+      "player": "Carlos Beltrán",
+      "team": "New York Mets",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-BW",
+      "player": "Billy Wagner",
+      "team": "Houston Astros",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-CB",
+      "player": "Craig Biggio",
+      "team": "Houston Astros",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-CF",
+      "player": "Carlton Fisk",
+      "team": "Boston Red Sox",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-CJ",
+      "player": "Chipper Jones",
+      "team": "Atlanta Braves",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-CR",
+      "player": "Cal Ripken Jr.",
+      "team": "Baltimore Orioles",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-CS",
+      "player": "CC Sabathia",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-DE",
+      "player": "Dennis Eckersley",
+      "team": "Oakland Athletics",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-DJ",
+      "player": "Derek Jeter",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-DW",
+      "player": "Dave Winfield",
+      "team": "San Diego Padres",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-EM",
+      "player": "Edgar Martinez",
+      "team": "Seattle Mariners",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-FJ",
+      "player": "Fergie Jenkins",
+      "team": "Chicago Cubs",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-FM",
+      "player": "Fred McGriff",
+      "team": "Atlanta Braves",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-FT",
+      "player": "Frank Thomas",
+      "team": "Chicago White Sox",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-GB",
+      "player": "George Brett",
+      "team": "Kansas City Royals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-GG",
+      "player": "Goose Gossage",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-IR",
+      "player": "Ivan Rodriguez",
+      "team": "Texas Rangers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-JB",
+      "player": "Jeff Bagwell",
+      "team": "Houston Astros",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-JK",
+      "player": "Jeff Kent",
+      "team": "San Francisco Giants",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-JR",
+      "player": "Jim Rice",
+      "team": "Boston Red Sox",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-JT",
+      "player": "Jim Thome",
+      "team": "Philadelphia Phillies",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-KG",
+      "player": "Ken Griffey Jr.",
+      "team": "Seattle Mariners",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-LW",
+      "player": "Larry Walker",
+      "team": "Colorado Rockies",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-MP",
+      "player": "Mike Piazza",
+      "team": "New York Mets",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-PM",
+      "player": "Paul Molitor",
+      "team": "Milwaukee Brewers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-RC",
+      "player": "Rod Carew",
+      "team": "Minnesota Twins",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-RJ",
+      "player": "Randy Johnson",
+      "team": "Arizona Diamondbacks",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-RY",
+      "player": "Robin Yount",
+      "team": "Milwaukee Brewers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-SC",
+      "player": "Steve Carlton",
+      "team": "Philadelphia Phillies",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-SK",
+      "player": "Sandy Koufax",
+      "team": "Brooklyn Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-SR",
+      "player": "Scott Rolen",
+      "team": "St. Louis Cardinals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-TH",
+      "player": "Trevor Hoffman",
+      "team": "San Diego Padres",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-VG",
+      "player": "Vladimir Guerrero",
+      "team": "Angels",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Autographs",
+      "card_no": "HAFA-WB",
+      "player": "Wade Boggs",
+      "team": "Boston Red Sox",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-AB",
+      "player": "Adrian Beltré",
+      "team": "Texas Rangers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-AJO",
+      "player": "Andruw Jones",
+      "team": "Atlanta Braves",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-AP",
+      "player": "Albert Pujols",
+      "team": "St. Louis Cardinals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-BB",
+      "player": "Barry Bonds",
+      "team": "San Francisco Giants",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-BC",
+      "player": "Bubba Chandler",
+      "team": "Pittsburgh Pirates",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-BS",
+      "player": "Bret Saberhagen",
+      "team": "Kansas City Royals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-BW",
+      "player": "Bobby Witt Jr.",
+      "team": "Kansas City Royals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-CF",
+      "player": "Carlton Fisk",
+      "team": "Boston Red Sox",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-CMO",
+      "player": "Colson Montgomery",
+      "team": "Chicago White Sox",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-DM",
+      "player": "Don Mattingly",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-ED",
+      "player": "Elly De La Cruz",
+      "team": "Cincinnati Reds",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-FTH",
+      "player": "Frank Thomas",
+      "team": "Chicago White Sox",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-GB",
+      "player": "George Brett",
+      "team": "Kansas City Royals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-JC",
+      "player": "Jac Caglianone",
+      "team": "Kansas City Royals",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-JM",
+      "player": "Jacob Misiorowski",
+      "team": "Milwaukee Brewers",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-JO",
+      "player": "Johan Santana",
+      "team": "Minnesota Twins",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-JPO",
+      "player": "Jorge Posada",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-JR",
+      "player": "Jim Rice",
+      "team": "Boston Red Sox",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-JS",
+      "player": "Juan Soto",
+      "team": "New York Mets",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-JV",
+      "player": "Joey Votto",
+      "team": "Cincinnati Reds",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-KO",
+      "player": "Kazuma Okamoto",
+      "team": "Toronto Blue Jays",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-LW",
+      "player": "Larry Walker",
+      "team": "Montréal Expos",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-MAC",
+      "player": "Mark McGwire",
+      "team": "St. Louis Cardinals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-MM",
+      "player": "Munetaka Murakami",
+      "team": "Chicago White Sox",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-MP",
+      "player": "Mike Piazza",
+      "team": "New York Mets",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-MR",
+      "player": "Mariano Rivera",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-PM",
+      "player": "Paul Molitor",
+      "team": "Minnesota Twins",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-RA",
+      "player": "Roman Anthony",
+      "team": "Boston Red Sox",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-RY",
+      "player": "Robin Yount",
+      "team": "Milwaukee Brewers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-SB",
+      "player": "Samuel Basallo",
+      "team": "Baltimore Orioles",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Gallery of Gold Autographs",
+      "card_no": "GOG-WB",
+      "player": "Wade Boggs",
+      "team": "Boston Red Sox",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Champions",
+      "card_no": "GCH-AP",
+      "player": "Andy Pettitte",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Champions",
+      "card_no": "GCH-AT",
+      "player": "Alan Trammell",
+      "team": "Detroit Tigers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Champions",
+      "card_no": "GCH-BB",
+      "player": "Bert Blyleven",
+      "team": "Pittsburgh Pirates",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Champions",
+      "card_no": "GCH-BS",
+      "player": "Bret Saberhagen",
+      "team": "Kansas City Royals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Champions",
+      "card_no": "GCH-CJ",
+      "player": "Chipper Jones",
+      "team": "Atlanta Braves",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Champions",
+      "card_no": "GCH-CS",
+      "player": "CC Sabathia",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Champions",
+      "card_no": "GCH-DE",
+      "player": "Dennis Eckersley",
+      "team": "Oakland Athletics",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Champions",
+      "card_no": "GCH-DJ",
+      "player": "Derek Jeter",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Champions",
+      "card_no": "GCH-DO",
+      "player": "David Ortiz",
+      "team": "Boston Red Sox",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Champions",
+      "card_no": "GCH-DS",
+      "player": "Darryl Strawberry",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Champions",
+      "card_no": "GCH-DW",
+      "player": "Dontrelle Willis",
+      "team": "Florida Marlins",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Champions",
+      "card_no": "GCH-DWI",
+      "player": "Dave Winfield",
+      "team": "Toronto Blue Jays",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Champions",
+      "card_no": "GCH-GF",
+      "player": "George Foster",
+      "team": "Cincinnati Reds",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Champions",
+      "card_no": "GCH-GS",
+      "player": "Gary Sheffield",
+      "team": "Florida Marlins",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Champions",
+      "card_no": "GCH-HP",
+      "player": "Hunter Pence",
+      "team": "San Francisco Giants",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Champions",
+      "card_no": "GCH-IR",
+      "player": "Ivan Rodriguez",
+      "team": "Florida Marlins",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Champions",
+      "card_no": "GCH-JE",
+      "player": "Jim Edmonds",
+      "team": "St. Louis Cardinals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Champions",
+      "card_no": "GCH-KGI",
+      "player": "Kirk Gibson",
+      "team": "Los Angeles Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Champions",
+      "card_no": "GCH-KH",
+      "player": "Keith Hernandez",
+      "team": "New York Mets",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Champions",
+      "card_no": "GCH-MB",
+      "player": "Mark Buehrle",
+      "team": "Chicago White Sox",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Champions",
+      "card_no": "GCH-MBE",
+      "player": "Mookie Betts",
+      "team": "Los Angeles Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Champions",
+      "card_no": "GCH-MG",
+      "player": "Mark Grace",
+      "team": "Arizona Diamondbacks",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Champions",
+      "card_no": "GCH-PO",
+      "player": "Paul O'Neill",
+      "team": "Cincinnati Reds",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Champions",
+      "card_no": "GCH-RG",
+      "player": "Ron Guidry",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Champions",
+      "card_no": "GCH-SC",
+      "player": "Steve Carlton",
+      "team": "Philadelphia Phillies",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Champions",
+      "card_no": "GCH-WB",
+      "player": "Wade Boggs",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Champions",
+      "card_no": "GCH-WH",
+      "player": "Willie Horton",
+      "team": "Detroit Tigers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-AJ",
+      "player": "Aaron Judge",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-AJO",
+      "player": "Andruw Jones",
+      "team": "Atlanta Braves",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-BB",
+      "player": "Barry Bonds",
+      "team": "Pittsburgh Pirates",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-CAL",
+      "player": "Cal Ripken Jr.",
+      "team": "Baltimore Orioles",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-CB",
+      "player": "Craig Biggio",
+      "team": "Houston Astros",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-CBU",
+      "player": "Chase Burns",
+      "team": "Cincinnati Reds",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-CC",
+      "player": "Corbin Carroll",
+      "team": "Arizona Diamondbacks",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-CK",
+      "player": "Clayton Kershaw",
+      "team": "Los Angeles Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-CO",
+      "player": "Corbin Burnes",
+      "team": "Arizona Diamondbacks",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-CY",
+      "player": "Christian Yelich",
+      "team": "Milwaukee Brewers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-DR",
+      "player": "Dalton Rushing",
+      "team": "Los Angeles Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-FH",
+      "player": "Félix Hernández",
+      "team": "Seattle Mariners",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-FT",
+      "player": "Fernando Tatis Jr.",
+      "team": "San Diego Padres",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-JD",
+      "player": "Johnny Damon",
+      "team": "Boston Red Sox",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-JDZ",
+      "player": "Jasson Domínguez",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-JP",
+      "player": "Jeremy Peña",
+      "team": "Houston Astros",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-JR",
+      "player": "Julio Rodríguez",
+      "team": "Seattle Mariners",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-JRS",
+      "player": "Jimmy Rollins",
+      "team": "Philadelphia Phillies",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-JV",
+      "player": "Joey Votto",
+      "team": "Cincinnati Reds",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-KG",
+      "player": "Ken Griffey Jr.",
+      "team": "Seattle Mariners",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-MM",
+      "player": "Mark McGwire",
+      "team": "St. Louis Cardinals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-MR",
+      "player": "Mariano Rivera",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-MT",
+      "player": "Mike Trout",
+      "team": "Angels",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-NG",
+      "player": "Nomar Garciaparra",
+      "team": "Boston Red Sox",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-OH",
+      "player": "Orel Hershiser",
+      "team": "Los Angeles Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-PF",
+      "player": "Prince Fielder",
+      "team": "Milwaukee Brewers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-PO",
+      "player": "Paul O'Neill",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-PS",
+      "player": "Paul Skenes",
+      "team": "Pittsburgh Pirates",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-RC",
+      "player": "Rod Carew",
+      "team": "California Angels",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-RH",
+      "player": "Ryan Howard",
+      "team": "Philadelphia Phillies",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-RJ",
+      "player": "Randy Johnson",
+      "team": "Seattle Mariners",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-THF",
+      "player": "Trevor Hoffman",
+      "team": "San Diego Padres",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-WC",
+      "player": "Will Clark",
+      "team": "San Francisco Giants",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gilded Ink",
+      "card_no": "GI-YY",
+      "player": "Yoshinobu Yamamoto",
+      "team": "Los Angeles Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Plaque Autographs",
+      "card_no": "HOFPA-BW",
+      "player": "Billy Wagner",
+      "team": "Houston Astros",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Plaque Autographs",
+      "card_no": "HOFPA-CC",
+      "player": "CC Sabathia",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Plaque Autographs",
+      "card_no": "HOFPA-I",
+      "player": "Ichiro Suzuki",
+      "team": "Seattle Mariners",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Gold Framed Hall of Famers Plaque Autographs",
+      "card_no": "HOFPA-TL",
+      "player": "Tony La Russa",
+      "team": "",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-AD",
+      "player": "Adley Rutschman",
+      "team": "Baltimore Orioles",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-AF",
+      "player": "Alex Freeland",
+      "team": "Los Angeles Dodgers",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-AJ",
+      "player": "Aaron Judge",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-AR",
+      "player": "Austin Riley",
+      "team": "Atlanta Braves",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-BB",
+      "player": "Byron Buxton",
+      "team": "Minnesota Twins",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-BC",
+      "player": "Bubba Chandler",
+      "team": "Pittsburgh Pirates",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-BH",
+      "player": "Brady House",
+      "team": "Washington Nationals",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-BS",
+      "player": "Blake Snell",
+      "team": "Los Angeles Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-BW",
+      "player": "Bobby Witt Jr.",
+      "team": "Kansas City Royals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-CAG",
+      "player": "Jac Caglianone",
+      "team": "Kansas City Royals",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-CAM",
+      "player": "Cam Schlittler",
+      "team": "New York Yankees",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-CC",
+      "player": "Corbin Carroll",
+      "team": "Arizona Diamondbacks",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-CD",
+      "player": "Chase DeLauter",
+      "team": "Cleveland Guardians",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-CH",
+      "player": "Cade Horton",
+      "team": "Chicago Cubs",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-CJ",
+      "player": "Carter Jensen",
+      "team": "Kansas City Royals",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-CM",
+      "player": "Christian Moore",
+      "team": "Angels",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-CMO",
+      "player": "Colson Montgomery",
+      "team": "Chicago White Sox",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-CR",
+      "player": "Ceddanne Rafaela",
+      "team": "Boston Red Sox",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-CT",
+      "player": "Colby Thomas",
+      "team": "Athletics",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-CW",
+      "player": "Carson Whisenhunt",
+      "team": "San Francisco Giants",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-CY",
+      "player": "Cole Young",
+      "team": "Seattle Mariners",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-DB",
+      "player": "Drake Baldwin",
+      "team": "Atlanta Braves",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-DBS",
+      "player": "Dylan Beavers",
+      "team": "Baltimore Orioles",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-FF",
+      "player": "Freddie Freeman",
+      "team": "Los Angeles Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-FL",
+      "player": "Francisco Lindor",
+      "team": "New York Mets",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-GH",
+      "player": "Gunnar Henderson",
+      "team": "Baltimore Orioles",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-GV",
+      "player": "George Valera",
+      "team": "Cleveland Guardians",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-JC",
+      "player": "Jackson Chourio",
+      "team": "Milwaukee Brewers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-JCA",
+      "player": "Junior Caminero",
+      "team": "Tampa Bay Rays",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-JCS",
+      "player": "Jimmy Crooks",
+      "team": "St. Louis Cardinals",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-JG",
+      "player": "Jhostynxon Garcia",
+      "team": "Pittsburgh Pirates",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-JH",
+      "player": "Jackson Holliday",
+      "team": "Baltimore Orioles",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-JM",
+      "player": "Jakob Marsee",
+      "team": "Miami Marlins",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-JME",
+      "player": "Jacob Melton",
+      "team": "Tampa Bay Rays",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-JR",
+      "player": "José Ramírez",
+      "team": "Cleveland Guardians",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-JS",
+      "player": "Juan Soto",
+      "team": "New York Mets",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-JT",
+      "player": "Jonah Tong",
+      "team": "New York Mets",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-JW",
+      "player": "JJ Wetherholt",
+      "team": "St. Louis Cardinals",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-JWO",
+      "player": "James Wood",
+      "team": "Washington Nationals",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-KG",
+      "player": "Konnor Griffin",
+      "team": "Pittsburgh Pirates",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-KK",
+      "player": "Kyle Karros",
+      "team": "Colorado Rockies",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-KM",
+      "player": "Kevin McGonigle",
+      "team": "Detroit Tigers",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-LK",
+      "player": "Luke Keaschall",
+      "team": "Minnesota Twins",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-MF",
+      "player": "Max Fried",
+      "team": "New York Yankees",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-MIZ",
+      "player": "Jacob Misiorowski",
+      "team": "Milwaukee Brewers",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-MM",
+      "player": "Munetaka Murakami",
+      "team": "Chicago White Sox",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-MMA",
+      "player": "Manny Machado",
+      "team": "San Diego Padres",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-MT",
+      "player": "Mike Trout",
+      "team": "Angels",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-NK",
+      "player": "Nick Kurtz",
+      "team": "Athletics",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-OC",
+      "player": "Owen Caissie",
+      "team": "Miami Marlins",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-OK",
+      "player": "Otto Kemp",
+      "team": "Philadelphia Phillies",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-PC",
+      "player": "Pete Crow-Armstrong",
+      "team": "Chicago Cubs",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-PM",
+      "player": "Parker Messick",
+      "team": "Cleveland Guardians",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-PS",
+      "player": "Paul Skenes",
+      "team": "Pittsburgh Pirates",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-PT",
+      "player": "Payton Tolle",
+      "team": "Boston Red Sox",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-RA",
+      "player": "Roman Anthony",
+      "team": "Boston Red Sox",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-RAJ",
+      "player": "Ronald Acuña Jr.",
+      "team": "Atlanta Braves",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-RF",
+      "player": "Rafael Flores",
+      "team": "Pittsburgh Pirates",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-RG",
+      "player": "Riley Greene",
+      "team": "Detroit Tigers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-RR",
+      "player": "Ryan Ritter",
+      "team": "Colorado Rockies",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-SB",
+      "player": "Samuel Basallo",
+      "team": "Baltimore Orioles",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-SO",
+      "player": "Shohei Ohtani",
+      "team": "Los Angeles Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-SS",
+      "player": "Sal Stewart",
+      "team": "Cincinnati Reds",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-TY",
+      "player": "Trey Yesavage",
+      "team": "Toronto Blue Jays",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-VG",
+      "player": "Vladimir Guerrero Jr.",
+      "team": "Toronto Blue Jays",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-YY",
+      "player": "Yoshinobu Yamamoto",
+      "team": "Los Angeles Dodgers",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Gold Autographs",
+      "card_no": "CGA-ZW",
+      "player": "Zack Wheeler",
+      "team": "Philadelphia Phillies",
+      "tag": ""
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Cast in Gold Variation Autographs",
+      "card_no": "GOLD-AP",
+      "player": "Andrew Painter",
+      "team": "Philadelphia Phillies",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Cast in Gold Variation Autographs",
+      "card_no": "GOLD-CB",
+      "player": "Carson Benge",
+      "team": "New York Mets",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Cast in Gold Variation Autographs",
+      "card_no": "GOLD-JC",
+      "player": "Justin Crawford",
+      "team": "Philadelphia Phillies",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Cast in Gold Variation Autographs",
+      "card_no": "GOLD-JQ",
+      "player": "Jeferson Quero",
+      "team": "Milwaukee Brewers",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Cast in Gold Variation Autographs",
+      "card_no": "GOLD-NS",
+      "player": "Noah Schultz",
+      "team": "Chicago White Sox",
+      "tag": "Rookie"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "sport": "baseball",
+      "section": "Autograph",
+      "subset": "Topps Chrome Cast in Gold Variation Autographs",
+      "card_no": "GOLD-TB",
+      "player": "Travis Bazzana",
+      "team": "Cleveland Guardians",
+      "tag": "Rookie"
+    }
+  ],
+  "parallels": [
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Gold Refractor",
+      "serial_no": "/99"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Gold Wave",
+      "serial_no": "/75"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Gold Mini-Diamond",
+      "serial_no": "/50"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Gold RayWave",
+      "serial_no": "/25"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Gold Lava",
+      "serial_no": "/10"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Electro Black",
+      "serial_no": "/5"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "SuperFractor",
+      "serial_no": "/1"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Insert",
+      "applies_to_subset": "Gold Regalia",
+      "parallel_name": "Base",
+      "serial_no": "/79"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Insert",
+      "applies_to_subset": "Gold Regalia",
+      "parallel_name": "Gold Ingot",
+      "serial_no": "/50"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Insert",
+      "applies_to_subset": "Gold Regalia",
+      "parallel_name": "Gold Bullion",
+      "serial_no": "/25"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Insert",
+      "applies_to_subset": "Gold Regalia",
+      "parallel_name": "Gold Lava",
+      "serial_no": "/10"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Insert",
+      "applies_to_subset": "Gold Regalia",
+      "parallel_name": "Gold Dust",
+      "serial_no": "/5"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Insert",
+      "applies_to_subset": "Gold Regalia",
+      "parallel_name": "FoilFractor",
+      "serial_no": "/1"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Insert",
+      "applies_to_subset": "Gold Storm",
+      "parallel_name": "Base",
+      "serial_no": "/26"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Insert",
+      "applies_to_subset": "Gold Storm",
+      "parallel_name": "SuperFractor",
+      "serial_no": "/1"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Insert",
+      "applies_to_subset": "24K",
+      "parallel_name": "Base",
+      "serial_no": "/1"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Gilded Champions",
+      "parallel_name": "Base",
+      "serial_no": "/99"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Gilded Champions",
+      "parallel_name": "Canasite",
+      "serial_no": "/75"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Gilded Champions",
+      "parallel_name": "Rose Gold",
+      "serial_no": "/50"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Gilded Champions",
+      "parallel_name": "Emerald",
+      "serial_no": "/25"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Gilded Champions",
+      "parallel_name": "Onyx",
+      "serial_no": "/10"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Gilded Champions",
+      "parallel_name": "Ruby",
+      "serial_no": "/5"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Gilded Champions",
+      "parallel_name": "Platinum",
+      "serial_no": "/1"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Gilded Ink",
+      "parallel_name": "Base",
+      "serial_no": "/99"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Gilded Ink",
+      "parallel_name": "Canasite",
+      "serial_no": "/75"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Gilded Ink",
+      "parallel_name": "Rose Gold",
+      "serial_no": "/50"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Gilded Ink",
+      "parallel_name": "Emerald",
+      "serial_no": "/25"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Gilded Ink",
+      "parallel_name": "Onyx",
+      "serial_no": "/10"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Gilded Ink",
+      "parallel_name": "Ruby",
+      "serial_no": "/5"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Gilded Ink",
+      "parallel_name": "Platinum",
+      "serial_no": "/1"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Gold Framed Hall of Famers Plaque Autographs",
+      "parallel_name": "Base",
+      "serial_no": "/25"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Gold Framed Hall of Famers Plaque Autographs",
+      "parallel_name": "Onyx",
+      "serial_no": "/10"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Gold Framed Hall of Famers Plaque Autographs",
+      "parallel_name": "Ruby",
+      "serial_no": "/5"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Gold Framed Hall of Famers Plaque Autographs",
+      "parallel_name": "Platinum",
+      "serial_no": "/1"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Topps Chrome Gold Autographs",
+      "parallel_name": "Base",
+      "serial_no": "/99"
+    },
+    {
+      "code": "2026_topps_gilded_collection_baseball",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Topps Chrome Gold Autographs",
+      "parallel_name": "SuperFractor",
+      "serial_no": "/1"
+    }
+  ],
+  "source_provenance": {
+    "review_id": "topps-cv-2026-11-28",
+    "source_url": "https://assets.contentstack.io/v3/assets/bltc7206971cb4b2bfc/blt65da9011233df00c/6afb19a4506dd7334571b8bb/2026_Topps_Gilded_Collection_Baseball_Checklist.pdf",
+    "source_sha256": "ad260c4db75c0e26ef987ab08d80d634327cb85abd5b42efc9001a87634b8899",
+    "pages": 11,
+    "scope": "Topps numbered checklist. Multi-subject cards are grouped by card number; serial limits are only included where corroborated by Topps.",
+    "withheld_source_records": 2,
+    "odds_url": "https://cdn.sanity.io/files/hj34sz77/production/027e8f7139323158c9cbbc18c475ca6dd771ff63.pdf",
+    "odds_sha256": "9fa9bf4dab883e44d56dbe5cab549d45c4ab2e88936a5a6e4e9ef72a74e1a3ff",
+    "serial_reference_url": "https://ripped.topps.com/2026-topps-gilded-collection-baseball-top-cards-collectors-guide/",
+    "withheld": [
+      {
+        "code": "2026_topps_gilded_collection_baseball",
+        "sport": "baseball",
+        "section": "Base",
+        "subset": "Base",
+        "card_no": "199",
+        "player": "Tony Gwynn",
+        "team": "San Diego Padres",
+        "tag": ""
+      },
+      {
+        "code": "2026_topps_gilded_collection_baseball",
+        "sport": "baseball",
+        "section": "Base",
+        "subset": "Base",
+        "card_no": "199",
+        "player": "Alex Freeland",
+        "team": "Los Angeles Dodgers",
+        "tag": "Rookie"
+      }
+    ],
+    "notes": "Topps prints Base 199 for two different subjects and omits 110. Both conflicting entries are held pending a corrected source."
+  }
+}
