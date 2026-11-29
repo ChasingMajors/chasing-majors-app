@@ -151,6 +151,36 @@
       "product": "GQ",
       "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2022GQBaseball.pdf",
       "identity_only": true
+    },
+    {
+      "Code": "2026_topps_gilded_collection_baseball",
+      "DisplayName": "2026 Topps Gilded Collection Baseball",
+      "year": "2026",
+      "sport": "baseball",
+      "manufacturer": "Topps",
+      "product": "Gilded Collection",
+      "source_url": "https://assets.contentstack.io/v3/assets/bltc7206971cb4b2bfc/blt65da9011233df00c/6afb19a4506dd7334571b8bb/2026_Topps_Gilded_Collection_Baseball_Checklist.pdf",
+      "identity_only": true
+    },
+    {
+      "Code": "2026_topps_pro_debut_baseball",
+      "DisplayName": "2026 Topps Pro Debut Baseball",
+      "year": "2026",
+      "sport": "baseball",
+      "manufacturer": "Topps",
+      "product": "Pro Debut",
+      "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Topps_Pro_Debut_Checklist.pdf?v=1792417707",
+      "identity_only": true
+    },
+    {
+      "Code": "2025_26_topps_stadium_club_basketball",
+      "DisplayName": "2025-26 Topps Stadium Club Basketball",
+      "year": "2025-26",
+      "sport": "basketball",
+      "manufacturer": "Topps",
+      "product": "Stadium Club",
+      "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/Stadium_Club_Final_Checklist_8842361407566310232.xls_-_Read-Only_-_Compatibility_Mode.pdf?v=1793105509",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [
