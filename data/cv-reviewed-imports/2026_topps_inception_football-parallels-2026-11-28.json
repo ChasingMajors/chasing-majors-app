@@ -1,0 +1,701 @@
+{
+  "code": "2026_topps_inception_football",
+  "sport": "football",
+  "review_id": "topps-priority-products-2026-11-28",
+  "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Topps_Inception_Football_Odds.pdf?v=1793981681",
+  "source_urls": [
+    "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Topps_Inception_Football_Odds.pdf?v=1793981681",
+    "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Topps_Inception_Football_CheckList_26TIFB_VERSION.pdf?v=1790715925",
+    "https://ripped.topps.com/2026-topps-inception-football-collector-cards-guide/",
+    "https://www.topps.com/pages/topps-inception-football",
+    "https://columbiasportscard.com/products/2026-topps-inception-football-hobby-box"
+  ],
+  "parallels": [
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Green",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Purple",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Red",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Aqua",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Gold Electricity",
+      "serial_no": "/50"
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Hot Pink",
+      "serial_no": "/35"
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Blue",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Orange",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Sky",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Inception",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "FDI",
+      "serial_no": "/18"
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Purple",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Red",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Aqua",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Gold Electricity",
+      "serial_no": "/50"
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Hot Pink",
+      "serial_no": "/35"
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Blue",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Orange",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Sky",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Inception",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "FDI",
+      "serial_no": "/18"
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Green",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Insert",
+      "applies_to_subset": "Launch",
+      "parallel_name": "Inception",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Variation",
+      "applies_to_subset": "Rookie Short Prints",
+      "parallel_name": "Inception",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Rookie Autographs",
+      "parallel_name": "Green",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Rookie Autographs",
+      "parallel_name": "Purple",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Rookie Autographs",
+      "parallel_name": "Red",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Rookie Autographs",
+      "parallel_name": "Aqua",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Rookie Autographs",
+      "parallel_name": "Gold",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Rookie Autographs",
+      "parallel_name": "Blue",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Rookie Autographs",
+      "parallel_name": "Orange",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Rookie Autographs",
+      "parallel_name": "Sky",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Rookie Autographs",
+      "parallel_name": "Inception",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Rookie Autograph Variations",
+      "parallel_name": "Green",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Rookie Autograph Variations",
+      "parallel_name": "Purple",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Rookie Autograph Variations",
+      "parallel_name": "Red",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Rookie Autograph Variations",
+      "parallel_name": "Aqua",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Rookie Autograph Variations",
+      "parallel_name": "Gold",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Rookie Autograph Variations",
+      "parallel_name": "Blue",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Rookie Autograph Variations",
+      "parallel_name": "Orange",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Rookie Autograph Variations",
+      "parallel_name": "Sky",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Rookie Autograph Variations",
+      "parallel_name": "Inception",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Inception Silver Signings",
+      "parallel_name": "Base",
+      "serial_no": "/100"
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Inception Silver Signings",
+      "parallel_name": "Gold Ink Inscription",
+      "serial_no": "/1"
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Dawn Of Greatness Autographs",
+      "parallel_name": "Gold",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Dawn Of Greatness Autographs",
+      "parallel_name": "Blue",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Dawn Of Greatness Autographs",
+      "parallel_name": "Orange",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Dawn Of Greatness Autographs",
+      "parallel_name": "Sky",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Dawn Of Greatness Autographs",
+      "parallel_name": "Inception",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Immersion Autographs",
+      "parallel_name": "Gold",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Immersion Autographs",
+      "parallel_name": "Blue",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Immersion Autographs",
+      "parallel_name": "Orange",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Immersion Autographs",
+      "parallel_name": "Sky",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Immersion Autographs",
+      "parallel_name": "Inception",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Charged Particles",
+      "parallel_name": "Gold",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Charged Particles",
+      "parallel_name": "Blue",
+      "serial_no": "/25"
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Charged Particles",
+      "parallel_name": "Orange",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Charged Particles",
+      "parallel_name": "Sky",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Charged Particles",
+      "parallel_name": "Inception",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Dual Rookie Autographs",
+      "parallel_name": "Gold",
+      "serial_no": "/50"
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Dual Rookie Autographs",
+      "parallel_name": "Blue",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Dual Rookie Autographs",
+      "parallel_name": "Orange",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Dual Rookie Autographs",
+      "parallel_name": "Sky",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Dual Rookie Autographs",
+      "parallel_name": "Inception",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "NFL Draft Commisioner Combo",
+      "parallel_name": "Inception",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Provenance Patch Autographs",
+      "parallel_name": "Aqua",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Provenance Patch Autographs",
+      "parallel_name": "Gold",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Provenance Patch Autographs",
+      "parallel_name": "Blue",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Provenance Patch Autographs",
+      "parallel_name": "FDI",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Provenance Patch Autographs",
+      "parallel_name": "Orange",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Provenance Patch Autographs",
+      "parallel_name": "Sky",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Provenance Patch Autographs",
+      "parallel_name": "Inception",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Rookie Jumbo Relic Autographs",
+      "parallel_name": "Purple",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Rookie Jumbo Relic Autographs",
+      "parallel_name": "Red",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Rookie Jumbo Relic Autographs",
+      "parallel_name": "Aqua",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Rookie Jumbo Relic Autographs",
+      "parallel_name": "Gold",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Rookie Jumbo Relic Autographs",
+      "parallel_name": "Blue",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Rookie Jumbo Relic Autographs",
+      "parallel_name": "FDI",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Rookie Jumbo Relic Autographs",
+      "parallel_name": "Orange",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Rookie Jumbo Relic Autographs",
+      "parallel_name": "Sky",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Rookie Jumbo Relic Autographs",
+      "parallel_name": "Inception",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Genesis",
+      "parallel_name": "Purple",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Genesis",
+      "parallel_name": "Gold",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Genesis",
+      "parallel_name": "Blue",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Genesis",
+      "parallel_name": "Orange",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Genesis",
+      "parallel_name": "Sky",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Genesis",
+      "parallel_name": "Inception",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Dual Rookie Relic Autographed Book",
+      "parallel_name": "Gold",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Dual Rookie Relic Autographed Book",
+      "parallel_name": "Blue",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Dual Rookie Relic Autographed Book",
+      "parallel_name": "Orange",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Dual Rookie Relic Autographed Book",
+      "parallel_name": "Sky",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Dual Rookie Relic Autographed Book",
+      "parallel_name": "Inception",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "NFL First Milestone Autograph Relic",
+      "parallel_name": "Team Liner",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "NFL First Milestone Autograph Relic",
+      "parallel_name": "Brand Logo",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "NFL First Milestone Autograph Relic",
+      "parallel_name": "Laundry Tag",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "NFL First Milestone Autograph Relic",
+      "parallel_name": "NFL Shield",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "NFL First Milestone Autograph Relic",
+      "parallel_name": "Button",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_inception_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "NFL First Milestone Autograph Relic",
+      "parallel_name": "NFL Draft Pin",
+      "serial_no": ""
+    }
+  ]
+}

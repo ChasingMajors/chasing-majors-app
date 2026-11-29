@@ -1,0 +1,1177 @@
+{
+  "code": "2026_topps_chrome_football",
+  "sport": "football",
+  "review_id": "topps-priority-products-2026-11-28",
+  "source_url": "https://cdn.sanity.io/files/hj34sz77/production/d5a571a07afc1559a4631db5fcf20e9334e9d0b6.pdf",
+  "source_urls": [
+    "https://cdn.sanity.io/files/hj34sz77/production/d5a571a07afc1559a4631db5fcf20e9334e9d0b6.pdf",
+    "https://cdn.sanity.io/files/hj34sz77/production/2cfae3dbb6d90c93d7a660bdf96b71cee1251349.pdf",
+    "https://ripped.topps.com/nfl-mvp-buyback-2026/",
+    "https://ripped.topps.com/2026-topps-chrome-football-collector-guide-top-cards/",
+    "https://ripped.topps.com/2026-topps-chrome-football-biggest-pulls/"
+  ],
+  "parallels": [
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Lavender Refractor",
+      "serial_no": "/299"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Yellow Refractor",
+      "serial_no": "/275"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Pink Refractor",
+      "serial_no": "/250"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Aqua Refractor",
+      "serial_no": "/199"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Aqua Lava Refractor",
+      "serial_no": "/199"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Blue Refractor",
+      "serial_no": "/150"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Green Refractor",
+      "serial_no": "/99"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Purple Refractor",
+      "serial_no": "/75"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Gold Refractor",
+      "serial_no": "/50"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "White Refractor",
+      "serial_no": "/30"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Orange Refractor",
+      "serial_no": "/25"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Black Refractor",
+      "serial_no": "/10"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Red Refractor",
+      "serial_no": "/5"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "SuperFractor",
+      "serial_no": "/1"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Molten Mercury",
+      "serial_no": "/11"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Tie Dye Geometric Refractor",
+      "serial_no": "/2"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Refractor",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "X-Fractor Refractor",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Ray Wave Refractor",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Red, White, And Blue Refractor",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Football Leather Refractor",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Prism Refractor",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Neon Burst",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Geometric Refractor",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Pulsar Refractor",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Wave Refractor",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Blue Wave Refractor",
+      "serial_no": "/150"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Blue Lava Refractor",
+      "serial_no": "/150"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Blue X-Fractor Refractor",
+      "serial_no": "/150"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Blue Raywave Refractor",
+      "serial_no": "/150"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Football Leather Blue",
+      "serial_no": "/150"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Green Wave Refractor",
+      "serial_no": "/99"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Green Lava Refractor",
+      "serial_no": "/99"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Green Pulsar Refractor",
+      "serial_no": "/99"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Green X-Fractor Refractor",
+      "serial_no": "/99"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Green Ray Wave Refractor",
+      "serial_no": "/99"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Football Leather Green",
+      "serial_no": "/99"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Purple Wave Refractor",
+      "serial_no": "/75"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Purple Lava Refractor",
+      "serial_no": "/75"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Purple Geometric Refractor",
+      "serial_no": "/75"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Purple Pulsar Refractor",
+      "serial_no": "/75"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Purple X-Fractor Refractor",
+      "serial_no": "/75"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Purple Ray Wave Refractor",
+      "serial_no": "/75"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Football Leather Purple",
+      "serial_no": "/75"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Gold Wave Refractor",
+      "serial_no": "/50"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Gold Lava Refractor",
+      "serial_no": "/50"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Gold Geometric Refractor",
+      "serial_no": "/50"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Gold Pulsar Refractor",
+      "serial_no": "/50"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Gold X-Fractor Refractor",
+      "serial_no": "/50"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Gold Ray Wave Refractor",
+      "serial_no": "/50"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Football Leather Gold",
+      "serial_no": "/50"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "White Wave Refractor",
+      "serial_no": "/30"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "White Lava Refractor",
+      "serial_no": "/30"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "White Geometric Refractor",
+      "serial_no": "/30"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "White Pulsar Refractor",
+      "serial_no": "/30"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "White X-Fractor Refractor",
+      "serial_no": "/30"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "White Ray Wave Refractor",
+      "serial_no": "/30"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Football Leather White",
+      "serial_no": "/30"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Orange Wave Refractor",
+      "serial_no": "/25"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Orange Lava Refractor",
+      "serial_no": "/25"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Orange Geometric Refractor",
+      "serial_no": "/25"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Orange Pulsar Refractor",
+      "serial_no": "/25"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Orange X-Fractor Refractor",
+      "serial_no": "/25"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Orange Ray Wave Refractor",
+      "serial_no": "/25"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Football Leather Orange",
+      "serial_no": "/25"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Black Wave Refractor",
+      "serial_no": "/10"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Black Lava Refractor",
+      "serial_no": "/10"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Black Geometric Refractor",
+      "serial_no": "/10"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Black X-Fractor Refractor",
+      "serial_no": "/10"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Black Ray Wave Refractor",
+      "serial_no": "/10"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Football Leather Black",
+      "serial_no": "/10"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Red Wave Refractor",
+      "serial_no": "/5"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Red Lava Refractor",
+      "serial_no": "/5"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Red Geometric Refractor",
+      "serial_no": "/5"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Red X-Fractor Refractor",
+      "serial_no": "/5"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Red Ray Wave Refractor",
+      "serial_no": "/5"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Football Leather Red",
+      "serial_no": "/5"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Topps Logofractor",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Base",
+      "parallel_name": "Topps Blue Logofractor",
+      "serial_no": "/150"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Lavender Refractor",
+      "serial_no": "/299"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Yellow Refractor",
+      "serial_no": "/275"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Pink Refractor",
+      "serial_no": "/250"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Aqua Refractor",
+      "serial_no": "/199"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Aqua Lava Refractor",
+      "serial_no": "/199"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Blue Refractor",
+      "serial_no": "/150"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Green Refractor",
+      "serial_no": "/99"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Purple Refractor",
+      "serial_no": "/75"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Gold Refractor",
+      "serial_no": "/50"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "White Refractor",
+      "serial_no": "/30"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Orange Refractor",
+      "serial_no": "/25"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Black Refractor",
+      "serial_no": "/10"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Red Refractor",
+      "serial_no": "/5"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "SuperFractor",
+      "serial_no": "/1"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Molten Mercury",
+      "serial_no": "/11"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Tie Dye Geometric Refractor",
+      "serial_no": "/2"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Refractor",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "X-Fractor Refractor",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Ray Wave Refractor",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Red, White, And Blue Refractor",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Football Leather Refractor",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Prism Refractor",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Geometric Refractor",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Pulsar Refractor",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Wave Refractor",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Blue Wave Refractor",
+      "serial_no": "/150"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Blue Lava Refractor",
+      "serial_no": "/150"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Blue X-Fractor Refractor",
+      "serial_no": "/150"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Football Leather Blue",
+      "serial_no": "/150"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Green Wave Refractor",
+      "serial_no": "/99"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Green Lava Refractor",
+      "serial_no": "/99"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Green Pulsar Refractor",
+      "serial_no": "/99"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Green X-Fractor Refractor",
+      "serial_no": "/99"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Green Ray Wave Refractor",
+      "serial_no": "/99"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Football Leather Green",
+      "serial_no": "/99"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Purple Wave Refractor",
+      "serial_no": "/75"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Purple Lava Refractor",
+      "serial_no": "/75"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Purple Geometric Refractor",
+      "serial_no": "/75"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Purple Pulsar Refractor",
+      "serial_no": "/75"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Purple X-Fractor Refractor",
+      "serial_no": "/75"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Purple Ray Wave Refractor",
+      "serial_no": "/75"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Football Leather Purple",
+      "serial_no": "/75"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Gold Wave Refractor",
+      "serial_no": "/50"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Gold Lava Refractor",
+      "serial_no": "/50"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Gold Geometric Refractor",
+      "serial_no": "/50"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Gold Pulsar Refractor",
+      "serial_no": "/50"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Gold X-Fractor Refractor",
+      "serial_no": "/50"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Gold Ray Wave Refractor",
+      "serial_no": "/50"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Football Leather Gold",
+      "serial_no": "/50"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "White Wave Refractor",
+      "serial_no": "/30"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "White Lava Refractor",
+      "serial_no": "/30"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "White Geometric Refractor",
+      "serial_no": "/30"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "White Pulsar Refractor",
+      "serial_no": "/30"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "White X-Fractor Refractor",
+      "serial_no": "/30"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "White Ray Wave Refractor",
+      "serial_no": "/30"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Football Leather White",
+      "serial_no": "/30"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Orange Wave Refractor",
+      "serial_no": "/25"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Orange Lava Refractor",
+      "serial_no": "/25"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Orange Geometric Refractor",
+      "serial_no": "/25"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Orange Pulsar Refractor",
+      "serial_no": "/25"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Orange X-Fractor Refractor",
+      "serial_no": "/25"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Orange Ray Wave Refractor",
+      "serial_no": "/25"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Football Leather Orange",
+      "serial_no": "/25"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Black Wave Refractor",
+      "serial_no": "/10"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Black Lava Refractor",
+      "serial_no": "/10"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Black Geometric Refractor",
+      "serial_no": "/10"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Black X-Fractor Refractor",
+      "serial_no": "/10"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Black Ray Wave Refractor",
+      "serial_no": "/10"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Football Leather Black",
+      "serial_no": "/10"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Red Wave Refractor",
+      "serial_no": "/5"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Red Lava Refractor",
+      "serial_no": "/5"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Red Geometric Refractor",
+      "serial_no": "/5"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Red X-Fractor Refractor",
+      "serial_no": "/5"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Red Ray Wave Refractor",
+      "serial_no": "/5"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Football Leather Red",
+      "serial_no": "/5"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Topps Logofractor",
+      "serial_no": ""
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Base",
+      "applies_to_subset": "Rookie",
+      "parallel_name": "Blue Topps Logofractor",
+      "serial_no": "/150"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Chrome Legends Autographs",
+      "parallel_name": "Base",
+      "serial_no": "/99"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Chrome Legends Autographs",
+      "parallel_name": "Gold Refractor",
+      "serial_no": "/50"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Chrome Legends Autographs",
+      "parallel_name": "Orange Refractor",
+      "serial_no": "/25"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Chrome Legends Autographs",
+      "parallel_name": "Black Refractor",
+      "serial_no": "/10"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Chrome Legends Autographs",
+      "parallel_name": "Red Refractor",
+      "serial_no": "/5"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Chrome Legends Autographs",
+      "parallel_name": "SuperFractor",
+      "serial_no": "/1"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Autograph",
+      "applies_to_subset": "Gold Shield Autograph",
+      "parallel_name": "Base",
+      "serial_no": "/1"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Insert",
+      "applies_to_subset": "Madden 99 Club",
+      "parallel_name": "Base",
+      "serial_no": "/99"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Insert",
+      "applies_to_subset": "Madden 99 Club",
+      "parallel_name": "SuperFractor",
+      "serial_no": "/1"
+    },
+    {
+      "code": "2026_topps_chrome_football",
+      "applies_to_section": "Insert",
+      "applies_to_subset": "Lombardi Trophy Superfractor",
+      "parallel_name": "Base",
+      "serial_no": "/1"
+    }
+  ]
+}

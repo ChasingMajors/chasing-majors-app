@@ -1,0 +1,239 @@
+{
+  "schema_version": 3,
+  "code": "2026_topps_chrome_football",
+  "meta": {
+    "code": "2026_topps_chrome_football",
+    "displayName": "2026 Topps Chrome Football",
+    "year": "2026",
+    "sport": "football",
+    "manufacturer": "Topps",
+    "product": "Chrome",
+    "keywords": "2026 Topps Chrome Football, 2026 Topps Chrome Football checklist, 2026 Topps Chrome Football cards, 2026 Topps Chrome Football autographs",
+    "source_key": "2026"
+  },
+  "sources": {
+    "odds_url": "https://cdn.sanity.io/files/hj34sz77/production/d5a571a07afc1559a4631db5fcf20e9334e9d0b6.pdf",
+    "checklist_url": "https://cdn.sanity.io/files/hj34sz77/production/2cfae3dbb6d90c93d7a660bdf96b71cee1251349.pdf",
+    "serial_reference_url": "https://ripped.topps.com/nfl-mvp-buyback-2026/",
+    "reviewed_date": "2026-11-28",
+    "odds_sha256": "140c9a482b7807570b49364d356f278b01a5061e114a3fa6c8a885e8398a6f5e",
+    "checklist_sha256": "6633edb12a794880395f881254c473d2aa346199c7c55ee1cdd750a9998a3c56"
+  },
+  "method": {
+    "name": "reviewed_serial_limits_v1",
+    "assumptions": "Manufacturer-designated serial ceilings. Odds are taken from the exact labeled format columns in the official odds sheet. No format volume or packed-copy estimate."
+  },
+  "formats": [
+    "HOBBY",
+    "JUMBO",
+    "BREAKER",
+    "JUMBO - FDI",
+    "HANGER",
+    "VALUE BOX",
+    "MEGA",
+    "FANATICS BOX"
+  ],
+  "records": [
+    {
+      "id": "chrome-legends-autographs",
+      "name": "Chrome Legends Autographs",
+      "subjects": 48,
+      "category": "Autographs",
+      "serial_limit": 99,
+      "odds_label": "CHROME LEGENDS AUTOGRAPHS",
+      "odds_denominator": null,
+      "odds_by_format": [
+        26536,
+        8540,
+        1044,
+        8540,
+        211567,
+        617071,
+        264459,
+        264459
+      ],
+      "page": 10
+    },
+    {
+      "id": "chrome-legends-autographs-gold-refractor",
+      "name": "Chrome Legends Autographs — Gold Refractor",
+      "subjects": 48,
+      "category": "Autographs",
+      "serial_limit": 50,
+      "odds_label": "CHROME LEGENDS AUTOGRAPHS GOLD REFRACTOR",
+      "odds_denominator": null,
+      "odds_by_format": [
+        3328,
+        1116,
+        117,
+        1116,
+        25453,
+        74238,
+        31816,
+        31816
+      ],
+      "page": 10
+    },
+    {
+      "id": "chrome-legends-autographs-orange-refractor",
+      "name": "Chrome Legends Autographs — Orange Refractor",
+      "subjects": 48,
+      "category": "Autographs",
+      "serial_limit": 25,
+      "odds_label": "CHROME LEGENDS AUTOGRAPHS ORANGE REFRACTOR",
+      "odds_denominator": null,
+      "odds_by_format": [
+        6529,
+        2212,
+        224,
+        2212,
+        49461,
+        144261,
+        61826,
+        61826
+      ],
+      "page": 10
+    },
+    {
+      "id": "chrome-legends-autographs-black-refractor",
+      "name": "Chrome Legends Autographs — Black Refractor",
+      "subjects": 48,
+      "category": "Autographs",
+      "serial_limit": 10,
+      "odds_label": "CHROME LEGENDS AUTOGRAPHS BLACK REFRACTOR",
+      "odds_denominator": null,
+      "odds_by_format": [
+        17596,
+        6049,
+        583,
+        6049,
+        131488,
+        383508,
+        164360,
+        164360
+      ],
+      "page": 10
+    },
+    {
+      "id": "chrome-legends-autographs-red-refractor",
+      "name": "Chrome Legends Autographs — Red Refractor",
+      "subjects": 48,
+      "category": "Autographs",
+      "serial_limit": 5,
+      "odds_label": "CHROME LEGENDS AUTOGRAPHS RED REFRACTOR",
+      "odds_denominator": null,
+      "odds_by_format": [
+        34817,
+        11813,
+        1190,
+        11813,
+        263361,
+        768138,
+        329202,
+        329202
+      ],
+      "page": 10
+    },
+    {
+      "id": "chrome-legends-autographs-superfractor",
+      "name": "Chrome Legends Autographs — SuperFractor",
+      "subjects": 48,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "CHROME LEGENDS AUTOGRAPHS SUPERFRACTOR",
+      "odds_denominator": null,
+      "odds_by_format": [
+        168042,
+        56937,
+        5761,
+        56937,
+        1272754,
+        3712199,
+        1590942,
+        1590942
+      ],
+      "page": 10
+    },
+    {
+      "id": "gold-shield-autograph",
+      "name": "Gold Shield Autograph",
+      "subjects": 5,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "GOLD SHIELD AUTOGRAPH",
+      "odds_denominator": null,
+      "odds_by_format": [
+        647864,
+        222163,
+        11011,
+        33869,
+        1363454,
+        13900712,
+        5573568,
+        336672
+      ],
+      "page": 11,
+      "serial_source_url": "https://ripped.topps.com/2026-topps-chrome-football-biggest-pulls/"
+    }
+  ],
+  "checklist_counts": {
+    "Base / Base": 300,
+    "Base / Rookie": 100,
+    "Variation / Base Cards Lightboard Logo Variation": 300,
+    "Variation / Base Cards Team Camo Variation": 300,
+    "Variation / Rookie Lightboard Logo Variation": 100,
+    "Variation / Rookie Team Camo Variation": 100,
+    "Insert / 1991 Topps Football": 40,
+    "Insert / Activators": 25,
+    "Insert / All Chrome Team": 25,
+    "Variation / Award Winners Base Variation": 5,
+    "Insert / Ball Of Duty": 25,
+    "Variation / Base Image Variation": 30,
+    "Variation / Chrome Base Etch Variation": 25,
+    "Insert / Chrome Radiating Rookies": 20,
+    "Variation / Chrome Rookies Etch Variation": 25,
+    "Insert / Day 1": 10,
+    "Insert / Destiny": 35,
+    "Insert / Fanatical": 25,
+    "Insert / Future Stars": 25,
+    "Insert / Game Genies": 25,
+    "Insert / Glass Canvas": 25,
+    "Insert / Gridlock": 25,
+    "Insert / Helix": 15,
+    "Insert / Instinct": 40,
+    "Insert / Kaiju": 10,
+    "Insert / Lightning Leaders": 20,
+    "Insert / Lombardi Trophy Superfractor": 1,
+    "Insert / Mvp Buyback": 1,
+    "Insert / Madden 99 Club": 6,
+    "Insert / Power Players": 25,
+    "Variation / Rookie Image Variation": 20,
+    "Insert / Serenity": 25,
+    "Insert / Shadow Etch": 15,
+    "Insert / Super Bowl At Night": 15,
+    "Insert / Tecmo": 17,
+    "Insert / Touchdown Theory": 25,
+    "Insert / Ultra Violet": 20,
+    "Insert / Vibes": 30,
+    "Autograph / 1991 Topps Football Autographs": 22,
+    "Autograph / Base Variation Autographs": 79,
+    "Autograph / Chrome Legends Autographs": 48,
+    "Autograph / Chromographs": 24,
+    "Autograph / Class Of 26 Autographs": 5,
+    "Autograph / Dual Autographs": 15,
+    "Autograph / Future Stars Autographs": 18,
+    "Autograph / Hall Of Chrome Autographs": 25,
+    "Autograph / Retail Rookie Autographs": 43,
+    "Autograph / Ring Of Honor Autographs": 5,
+    "Autograph / Rookie Variation Autographs": 92,
+    "Autograph / Tecmo Autographs": 13,
+    "Autograph / Gold Shield Autograph": 5,
+    "Relic / Gold Shield": 5
+  },
+  "withheld": [
+    {
+      "group": "Unnumbered and unverified production",
+      "reason": "Estimated pack volumes and unchecked serial designations were held pending independent review."
+    }
+  ]
+}

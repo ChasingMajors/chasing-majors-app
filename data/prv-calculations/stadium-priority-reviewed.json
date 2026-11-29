@@ -1,0 +1,1033 @@
+{
+  "schema_version": 3,
+  "code": "2025_26_topps_stadium_club_basketball",
+  "meta": {
+    "code": "2025_26_topps_stadium_club_basketball",
+    "displayName": "2025-26 Topps Stadium Club Basketball",
+    "year": "2025-26",
+    "sport": "basketball",
+    "manufacturer": "Topps",
+    "product": "Stadium Club",
+    "keywords": "2025-26 Topps Stadium Club Basketball, Stadium Club NBA checklist, Stadium Club Basketball cards, Stadium Club Basketball autographs",
+    "source_key": "2025-26"
+  },
+  "sources": {
+    "odds_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026-09-30_2025-26-Topps-Stadium-Club-Basketball_Odds_9.pdf?v=1795618155",
+    "checklist_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/Stadium_Club_Final_Checklist_8842361407566310232.xls_-_Read-Only_-_Compatibility_Mode.pdf?v=1793105509",
+    "serial_reference_url": "https://www.chicagolandsportscards.com/media/wysiwyg/Basketball/25tpscBK.pdf",
+    "reviewed_date": "2026-11-28",
+    "odds_sha256": "2f88ba74d129c527b393e319a3a1fa9d22ae8558fe66f6feecb5881ebac0afad",
+    "checklist_sha256": "640fcb88a616cebb9ea8d403fc04a30f8936c1ea49a9e330f48adc08c55674b3"
+  },
+  "method": {
+    "name": "reviewed_serial_limits_v1",
+    "assumptions": "Manufacturer-designated serial ceilings. Odds are taken from the exact labeled format columns in the official odds sheet. No format volume or packed-copy estimate."
+  },
+  "formats": [
+    "HOBBY",
+    "VALUE BOX",
+    "MEGA BOX",
+    "CLUB SUPER BOX SC",
+    "FAT PACK",
+    "MEMBERS ONLY",
+    "CLUB SUPER BOX"
+  ],
+  "records": [
+    {
+      "id": "ink-exposure-turquoise",
+      "name": "Ink Exposure — Turquoise",
+      "subjects": 22,
+      "category": "Autographs",
+      "serial_limit": 99,
+      "odds_label": "INK EXPOSURE TURQUOISE",
+      "odds_denominator": null,
+      "odds_by_format": [
+        2671,
+        9352,
+        7552,
+        null,
+        5045,
+        null,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "ink-exposure-gold",
+      "name": "Ink Exposure — Gold",
+      "subjects": 22,
+      "category": "Autographs",
+      "serial_limit": 50,
+      "odds_label": "INK EXPOSURE GOLD",
+      "odds_denominator": null,
+      "odds_by_format": [
+        5044,
+        17716,
+        14294,
+        null,
+        9530,
+        null,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "ink-exposure-orange",
+      "name": "Ink Exposure — Orange",
+      "subjects": 22,
+      "category": "Autographs",
+      "serial_limit": 25,
+      "odds_label": "INK EXPOSURE ORANGE",
+      "odds_denominator": null,
+      "odds_by_format": [
+        10117,
+        35432,
+        28710,
+        null,
+        19367,
+        null,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "ink-exposure-black",
+      "name": "Ink Exposure — Black",
+      "subjects": 22,
+      "category": "Autographs",
+      "serial_limit": 10,
+      "odds_label": "INK EXPOSURE BLACK",
+      "odds_denominator": null,
+      "odds_by_format": [
+        25293,
+        89846,
+        72400,
+        null,
+        50031,
+        null,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "ink-exposure-gold-rainbow-foilboard",
+      "name": "Ink Exposure — Gold Rainbow Foilboard",
+      "subjects": 22,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "INK EXPOSURE GOLD RAINBOW FOILBOARD",
+      "odds_denominator": null,
+      "odds_by_format": [
+        286656,
+        1006272,
+        832600,
+        null,
+        600372,
+        null,
+        null
+      ],
+      "page": 5
+    },
+    {
+      "id": "abstract-autographs-turquoise",
+      "name": "Abstract Autographs — Turquoise",
+      "subjects": 25,
+      "category": "Autographs",
+      "serial_limit": 99,
+      "odds_label": "ABSTRACT AUTOGRAPHS TURQUOISE",
+      "odds_denominator": null,
+      "odds_by_format": [
+        2337,
+        8194,
+        6608,
+        null,
+        4415,
+        null,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "abstract-autographs-gold",
+      "name": "Abstract Autographs — Gold",
+      "subjects": 25,
+      "category": "Autographs",
+      "serial_limit": 50,
+      "odds_label": "ABSTRACT AUTOGRAPHS GOLD",
+      "odds_denominator": null,
+      "odds_by_format": [
+        4623,
+        16230,
+        13112,
+        null,
+        8701,
+        null,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "abstract-autographs-orange",
+      "name": "Abstract Autographs — Orange",
+      "subjects": 25,
+      "category": "Autographs",
+      "serial_limit": 25,
+      "odds_label": "ABSTRACT AUTOGRAPHS ORANGE",
+      "odds_denominator": null,
+      "odds_by_format": [
+        8912,
+        31251,
+        25230,
+        null,
+        16677,
+        null,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "abstract-autographs-black",
+      "name": "Abstract Autographs — Black",
+      "subjects": 25,
+      "category": "Autographs",
+      "serial_limit": 10,
+      "odds_label": "ABSTRACT AUTOGRAPHS BLACK",
+      "odds_denominator": null,
+      "odds_by_format": [
+        22337,
+        78615,
+        62838,
+        null,
+        42884,
+        null,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "abstract-autographs-gold-rainbow-foilboard",
+      "name": "Abstract Autographs — Gold Rainbow Foilboard",
+      "subjects": 25,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "ABSTRACT AUTOGRAPHS GOLD RAINBOW FOILBOARD",
+      "odds_denominator": null,
+      "odds_by_format": [
+        245705,
+        838560,
+        666080,
+        null,
+        600372,
+        null,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "fresh-frames-autographs-turquoise",
+      "name": "Fresh Frames Autographs — Turquoise",
+      "subjects": 20,
+      "category": "Autographs",
+      "serial_limit": 99,
+      "odds_label": "FRESH FRAMES AUTOGRAPHS TURQUOISE",
+      "odds_denominator": null,
+      "odds_by_format": [
+        18900,
+        66202,
+        53716,
+        null,
+        37523,
+        null,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "fresh-frames-autographs-gold",
+      "name": "Fresh Frames Autographs — Gold",
+      "subjects": 20,
+      "category": "Autographs",
+      "serial_limit": 50,
+      "odds_label": "FRESH FRAMES AUTOGRAPHS GOLD",
+      "odds_denominator": null,
+      "odds_by_format": [
+        13870,
+        48848,
+        39648,
+        null,
+        26103,
+        null,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "fresh-frames-autographs-orange",
+      "name": "Fresh Frames Autographs — Orange",
+      "subjects": 20,
+      "category": "Autographs",
+      "serial_limit": 25,
+      "odds_label": "FRESH FRAMES AUTOGRAPHS ORANGE",
+      "odds_denominator": null,
+      "odds_by_format": [
+        15925,
+        55904,
+        45005,
+        null,
+        30019,
+        null,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "fresh-frames-autographs-black",
+      "name": "Fresh Frames Autographs — Black",
+      "subjects": 20,
+      "category": "Autographs",
+      "serial_limit": 10,
+      "odds_label": "FRESH FRAMES AUTOGRAPHS BLACK",
+      "odds_denominator": null,
+      "odds_by_format": [
+        32452,
+        114349,
+        92511,
+        null,
+        66708,
+        null,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "fresh-frames-autographs-gold-rainbow-foilboard",
+      "name": "Fresh Frames Autographs — Gold Rainbow Foilboard",
+      "subjects": 20,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "FRESH FRAMES AUTOGRAPHS GOLD RAINBOW FOILBOARD",
+      "odds_denominator": null,
+      "odds_by_format": [
+        286656,
+        1006272,
+        832600,
+        null,
+        600372,
+        null,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "legends-of-the-lens-autographs-turquoise",
+      "name": "Legends of The Lens Autographs — Turquoise",
+      "subjects": 23,
+      "category": "Autographs",
+      "serial_limit": 99,
+      "odds_label": "LEGENDS OF THE LENS AUTOGRAPHS TURQUOISE",
+      "odds_denominator": null,
+      "odds_by_format": [
+        3739,
+        13103,
+        10573,
+        null,
+        7063,
+        null,
+        null
+      ],
+      "page": 5
+    },
+    {
+      "id": "legends-of-the-lens-autographs-gold",
+      "name": "Legends of The Lens Autographs — Gold",
+      "subjects": 23,
+      "category": "Autographs",
+      "serial_limit": 50,
+      "odds_label": "LEGENDS OF THE LENS AUTOGRAPHS GOLD",
+      "odds_denominator": null,
+      "odds_by_format": [
+        6165,
+        21687,
+        17437,
+        null,
+        11772,
+        null,
+        null
+      ],
+      "page": 5
+    },
+    {
+      "id": "legends-of-the-lens-autographs-orange",
+      "name": "Legends of The Lens Autographs — Orange",
+      "subjects": 23,
+      "category": "Autographs",
+      "serial_limit": 25,
+      "odds_label": "LEGENDS OF THE LENS AUTOGRAPHS ORANGE",
+      "odds_denominator": null,
+      "odds_by_format": [
+        10617,
+        37269,
+        30004,
+        null,
+        20012,
+        null,
+        null
+      ],
+      "page": 5
+    },
+    {
+      "id": "legends-of-the-lens-autographs-black",
+      "name": "Legends of The Lens Autographs — Black",
+      "subjects": 23,
+      "category": "Autographs",
+      "serial_limit": 10,
+      "odds_label": "LEGENDS OF THE LENS AUTOGRAPHS BLACK",
+      "odds_denominator": null,
+      "odds_by_format": [
+        24224,
+        85277,
+        69383,
+        null,
+        46182,
+        null,
+        null
+      ],
+      "page": 5
+    },
+    {
+      "id": "legends-of-the-lens-autographs-gold-rainbow-foilboard",
+      "name": "Legends of The Lens Autographs — Gold Rainbow Foilboard",
+      "subjects": 23,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "LEGENDS OF THE LENS AUTOGRAPHS GOLD RAINBOW FOILBOARD",
+      "odds_denominator": null,
+      "odds_by_format": [
+        245705,
+        1006272,
+        832600,
+        null,
+        600372,
+        null,
+        null
+      ],
+      "page": 5
+    },
+    {
+      "id": "lonestar-autographs-turquoise",
+      "name": "Lonestar Autographs — Turquoise",
+      "subjects": 23,
+      "category": "Autographs",
+      "serial_limit": 99,
+      "odds_label": "LONESTAR AUTOGRAPHS TURQUOISE",
+      "odds_denominator": null,
+      "odds_by_format": [
+        6277,
+        22067,
+        17810,
+        null,
+        12007,
+        null,
+        null
+      ],
+      "page": 5
+    },
+    {
+      "id": "lonestar-autographs-gold",
+      "name": "Lonestar Autographs — Gold",
+      "subjects": 23,
+      "category": "Autographs",
+      "serial_limit": 50,
+      "odds_label": "LONESTAR AUTOGRAPHS GOLD",
+      "odds_denominator": null,
+      "odds_by_format": [
+        9347,
+        32885,
+        26432,
+        null,
+        17658,
+        null,
+        null
+      ],
+      "page": 5
+    },
+    {
+      "id": "lonestar-autographs-orange",
+      "name": "Lonestar Autographs — Orange",
+      "subjects": 23,
+      "category": "Autographs",
+      "serial_limit": 25,
+      "odds_label": "LONESTAR AUTOGRAPHS ORANGE",
+      "odds_denominator": null,
+      "odds_by_format": [
+        9717,
+        33996,
+        27524,
+        null,
+        18193,
+        null,
+        null
+      ],
+      "page": 5
+    },
+    {
+      "id": "lonestar-autographs-black",
+      "name": "Lonestar Autographs — Black",
+      "subjects": 23,
+      "category": "Autographs",
+      "serial_limit": 10,
+      "odds_label": "LONESTAR AUTOGRAPHS BLACK",
+      "odds_denominator": null,
+      "odds_by_format": [
+        24224,
+        85277,
+        69383,
+        null,
+        46182,
+        null,
+        null
+      ],
+      "page": 5
+    },
+    {
+      "id": "lonestar-autographs-gold-rainbow-foilboard",
+      "name": "Lonestar Autographs — Gold Rainbow Foilboard",
+      "subjects": 23,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "LONESTAR AUTOGRAPHS GOLD RAINBOW FOILBOARD",
+      "odds_denominator": null,
+      "odds_by_format": [
+        245705,
+        838560,
+        666080,
+        null,
+        600372,
+        null,
+        null
+      ],
+      "page": 5
+    },
+    {
+      "id": "co-signers-turquoise",
+      "name": "Co-Signers — Turquoise",
+      "subjects": 25,
+      "category": "Autographs",
+      "serial_limit": 99,
+      "odds_label": "CO-SIGNERS TURQUOISE",
+      "odds_denominator": null,
+      "odds_by_format": [
+        11543,
+        40575,
+        32651,
+        null,
+        22236,
+        null,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "co-signers-gold",
+      "name": "Co-Signers — Gold",
+      "subjects": 25,
+      "category": "Autographs",
+      "serial_limit": 50,
+      "odds_label": "CO-SIGNERS GOLD",
+      "odds_denominator": null,
+      "odds_by_format": [
+        14214,
+        49815,
+        40125,
+        null,
+        27290,
+        null,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "co-signers-orange",
+      "name": "Co-Signers — Orange",
+      "subjects": 25,
+      "category": "Autographs",
+      "serial_limit": 25,
+      "odds_label": "CO-SIGNERS ORANGE",
+      "odds_denominator": null,
+      "odds_by_format": [
+        11241,
+        39617,
+        32023,
+        null,
+        21442,
+        null,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "co-signers-black",
+      "name": "Co-Signers — Black",
+      "subjects": 25,
+      "category": "Autographs",
+      "serial_limit": 10,
+      "odds_label": "CO-SIGNERS BLACK",
+      "odds_denominator": null,
+      "odds_by_format": [
+        22932,
+        79863,
+        64046,
+        null,
+        42884,
+        null,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "co-signers-gold-rainbow-foilboard",
+      "name": "Co-Signers — Gold Rainbow Foilboard",
+      "subjects": 25,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "CO-SIGNERS GOLD RAINBOW FOILBOARD",
+      "odds_denominator": null,
+      "odds_by_format": [
+        245705,
+        838560,
+        666080,
+        null,
+        600372,
+        null,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "rookie-photoshoot-polaroid-signatures",
+      "name": "Rookie Photoshoot Polaroid Signatures",
+      "subjects": 40,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "ROOKIE PHOTOSHOOT POLAROID SIGNATURES",
+      "odds_denominator": null,
+      "odds_by_format": [
+        107496,
+        503136,
+        416300,
+        null,
+        300186,
+        null,
+        null
+      ],
+      "page": 5
+    },
+    {
+      "id": "base-members-only-photo-variation-autographs-green",
+      "name": "Base Members Only Photo Variation Autographs — Green",
+      "subjects": 49,
+      "category": "Autographs",
+      "serial_limit": 99,
+      "odds_label": "BASE MEMBERS ONLY PHOTO VARIATION AUTO GREEN",
+      "odds_denominator": null,
+      "odds_by_format": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        34,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "base-members-only-photo-variation-autographs-purple",
+      "name": "Base Members Only Photo Variation Autographs — Purple",
+      "subjects": 49,
+      "category": "Autographs",
+      "serial_limit": 75,
+      "odds_label": "BASE MEMBERS ONLY PHOTO VARIATION AUTO PURPLE",
+      "odds_denominator": null,
+      "odds_by_format": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        37,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "base-members-only-photo-variation-autographs-gold",
+      "name": "Base Members Only Photo Variation Autographs — Gold",
+      "subjects": 49,
+      "category": "Autographs",
+      "serial_limit": 50,
+      "odds_label": "BASE MEMBERS ONLY PHOTO VARIATION AUTO GOLD",
+      "odds_denominator": null,
+      "odds_by_format": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        42,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "base-members-only-photo-variation-autographs-orange",
+      "name": "Base Members Only Photo Variation Autographs — Orange",
+      "subjects": 49,
+      "category": "Autographs",
+      "serial_limit": 25,
+      "odds_label": "BASE MEMBERS ONLY PHOTO VARIATION AUTO ORANGE",
+      "odds_denominator": null,
+      "odds_by_format": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        87,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "base-members-only-photo-variation-autographs-black",
+      "name": "Base Members Only Photo Variation Autographs — Black",
+      "subjects": 49,
+      "category": "Autographs",
+      "serial_limit": 10,
+      "odds_label": "BASE MEMBERS ONLY PHOTO VARIATION AUTO BLACK",
+      "odds_denominator": null,
+      "odds_by_format": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        180,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "base-members-only-photo-variation-autographs-superfractor",
+      "name": "Base Members Only Photo Variation Autographs — SuperFractor",
+      "subjects": 49,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "BASE MEMBERS ONLY PHOTO VARIATION AUTO SUPERFRACTOR",
+      "odds_denominator": null,
+      "odds_by_format": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        1789,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "members-only-marks-green",
+      "name": "Members Only Marks — Green",
+      "subjects": 49,
+      "category": "Autographs",
+      "serial_limit": 99,
+      "odds_label": "MEMBERS ONLY MARKS GREEN",
+      "odds_denominator": null,
+      "odds_by_format": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        21,
+        null
+      ],
+      "page": 5
+    },
+    {
+      "id": "members-only-marks-purple",
+      "name": "Members Only Marks — Purple",
+      "subjects": 49,
+      "category": "Autographs",
+      "serial_limit": 75,
+      "odds_label": "MEMBERS ONLY MARKS PURPLE",
+      "odds_denominator": null,
+      "odds_by_format": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        27,
+        null
+      ],
+      "page": 5
+    },
+    {
+      "id": "members-only-marks-gold",
+      "name": "Members Only Marks — Gold",
+      "subjects": 49,
+      "category": "Autographs",
+      "serial_limit": 50,
+      "odds_label": "MEMBERS ONLY MARKS GOLD",
+      "odds_denominator": null,
+      "odds_by_format": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        39,
+        null
+      ],
+      "page": 5
+    },
+    {
+      "id": "members-only-marks-orange",
+      "name": "Members Only Marks — Orange",
+      "subjects": 49,
+      "category": "Autographs",
+      "serial_limit": 25,
+      "odds_label": "MEMBERS ONLY MARKS ORANGE",
+      "odds_denominator": null,
+      "odds_by_format": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        76,
+        null
+      ],
+      "page": 5
+    },
+    {
+      "id": "members-only-marks-black",
+      "name": "Members Only Marks — Black",
+      "subjects": 49,
+      "category": "Autographs",
+      "serial_limit": 10,
+      "odds_label": "MEMBERS ONLY MARKS BLACK",
+      "odds_denominator": null,
+      "odds_by_format": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        179,
+        null
+      ],
+      "page": 5
+    },
+    {
+      "id": "members-only-marks-superfractor",
+      "name": "Members Only Marks — SuperFractor",
+      "subjects": 49,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "MEMBERS ONLY MARKS SUPERFRACTOR",
+      "odds_denominator": null,
+      "odds_by_format": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        1789,
+        null
+      ],
+      "page": 5
+    },
+    {
+      "id": "base-card-autographs-yellow",
+      "name": "Base Card Autographs — Yellow",
+      "subjects": 195,
+      "category": "Autographs",
+      "serial_limit": 199,
+      "odds_label": "BASE CARD AUTOGRAPHS YELLOW",
+      "odds_denominator": null,
+      "odds_by_format": [
+        127,
+        1325,
+        597,
+        null,
+        1170,
+        null,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "base-card-autographs-blue",
+      "name": "Base Card Autographs — Blue",
+      "subjects": 195,
+      "category": "Autographs",
+      "serial_limit": 150,
+      "odds_label": "BASE CARD AUTOGRAPHS BLUE",
+      "odds_denominator": null,
+      "odds_by_format": [
+        200,
+        1893,
+        871,
+        null,
+        1118,
+        null,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "base-card-autographs-turquoise",
+      "name": "Base Card Autographs — Turquoise",
+      "subjects": 195,
+      "category": "Autographs",
+      "serial_limit": 99,
+      "odds_label": "BASE CARD AUTOGRAPHS TURQUOISE",
+      "odds_denominator": null,
+      "odds_by_format": [
+        301,
+        3691,
+        1418,
+        null,
+        2533,
+        null,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "base-card-autographs-gold",
+      "name": "Base Card Autographs — Gold",
+      "subjects": 195,
+      "category": "Autographs",
+      "serial_limit": 50,
+      "odds_label": "BASE CARD AUTOGRAPHS GOLD",
+      "odds_denominator": null,
+      "odds_by_format": [
+        642,
+        4104,
+        2497,
+        null,
+        3706,
+        null,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "base-card-autographs-orange",
+      "name": "Base Card Autographs — Orange",
+      "subjects": 195,
+      "category": "Autographs",
+      "serial_limit": 25,
+      "odds_label": "BASE CARD AUTOGRAPHS ORANGE",
+      "odds_denominator": null,
+      "odds_by_format": [
+        1453,
+        5370,
+        4331,
+        null,
+        2886,
+        null,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "base-card-autographs-black",
+      "name": "Base Card Autographs — Black",
+      "subjects": 195,
+      "category": "Autographs",
+      "serial_limit": 10,
+      "odds_label": "BASE CARD AUTOGRAPHS BLACK",
+      "odds_denominator": null,
+      "odds_by_format": [
+        2955,
+        10353,
+        8368,
+        null,
+        5559,
+        null,
+        null
+      ],
+      "page": 4
+    },
+    {
+      "id": "base-card-autographs-gold-rainbow-foilboard",
+      "name": "Base Card Autographs — Gold Rainbow Foilboard",
+      "subjects": 195,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "BASE CARD AUTOGRAPHS GOLD RAINBOW FOILBOARD",
+      "odds_denominator": null,
+      "odds_by_format": [
+        29151,
+        102681,
+        83260,
+        null,
+        54579,
+        null,
+        null
+      ],
+      "page": 4
+    }
+  ],
+  "checklist_counts": {
+    "Base / Base": 200,
+    "Base / Stadium Club Collection Base Card": 90,
+    "Base / Rookie Shot": 10,
+    "Base / Stadium Club Collection Chrome Base Card": 90,
+    "Base / Rookie Takeover": 10,
+    "Base / Oversized Stadium Club Basketball Card": 16,
+    "Base / Base Members Only": 101,
+    "Base / Base Members Only II": 99,
+    "Base / Base Members Only Rookie Photo Variation": 10,
+    "Insert / Base Cards Image Variation": 50,
+    "Insert / Base Cards Design Variation": 50,
+    "Insert / Beam Team": 20,
+    "Insert / Pure Focus": 20,
+    "Insert / Framed Greatness": 25,
+    "Insert / Concentration": 25,
+    "Insert / Coming into Focus": 25,
+    "Insert / In Case of Emergency": 25,
+    "Insert / Triumvirates": 30,
+    "Insert / Triumvirates Nickname": 15,
+    "Insert / Stadium Squad": 15,
+    "Insert / Let's Go": 5,
+    "Insert / The Main Stage": 40,
+    "Insert / Net Effect": 40,
+    "Insert / The Follow Through": 20,
+    "Insert / Members Only Cuts": 20,
+    "Autograph / Base Cards I Autograph Variation": 98,
+    "Autograph / Base Cards II Autograph Variation": 97,
+    "Autograph / Fresh Frames Autographs": 20,
+    "Autograph / Legends of The Lens Autographs": 23,
+    "Autograph / Ink Exposure": 22,
+    "Autograph / Abstract Autographs": 25,
+    "Autograph / Co-Signers": 25,
+    "Autograph / Lonestar Autographs": 23,
+    "Autograph / Rookie Photoshoot Polaroid Signatures": 40,
+    "Autograph / Rookie Takeover Autograph Parallel": 9,
+    "Autograph / Base Members Only Photo Variation Autographs": 49,
+    "Autograph / Stadium Club Collection Chrome Base Card Autographs": 23,
+    "Autograph / Members Only Marks": 49
+  },
+  "withheld": [
+    {
+      "group": "Unnumbered and unverified production",
+      "reason": "Estimated pack volumes and unchecked serial designations were held pending independent review."
+    }
+  ]
+}

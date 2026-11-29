@@ -1,0 +1,1091 @@
+{
+  "schema_version": 1,
+  "code": "2025_26_bowman_best_u_basketball",
+  "meta": {
+    "code": "2025_26_bowman_best_u_basketball",
+    "displayName": "2025-26 Bowman Best U Basketball",
+    "keywords": "2025-26 Bowman Best University Basketball, 2025 Bowman Best U Basketball, 2026 Bowman Best U Basketball, Bowman Best University Basketball 2025-26, Bowman Best U Basketball 2025, Bowman Best U Basketball 2026, 2025-26 Bowman Best University cards, Bowman Best college basketball cards 2025-26, Bowman Best NCAA basketball cards 2025-26, Bowman Best U rookies 2025-26, Bowman Best University prospects 2025-26, Bowman Best U autos 2025-26, Bowman Best University autographs 2025-26, Bowman Best University refractors 2025-26, Bowman Best University parallels 2025-26, Bowman Best University Basketball checklist 2025-26, Bowman Best U checklist",
+    "source_key": "2025-26",
+    "year": "2025-26",
+    "manufacturer": "Topps",
+    "product": "Bowman Best U",
+    "sport": "basketball"
+  },
+  "sources": {
+    "odds_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/25_26_Bowman_U_Best_Basketball_Odds.pdf",
+    "checklist_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/CheckList_26BUBB_VERSION2.pdf",
+    "serial_reference_url": "https://www.topps.com/pages/bowman-university-best-basketball",
+    "reviewed_date": "2026-11-28",
+    "odds_sha256": "85c6cc5964056973f000dab43d996dd5dfd93e62c0a9dd3cc7fc1f1bd28522d2",
+    "checklist_sha256": "b50a72d4e164388cf0da7decbf535607cdc90bfb6487f668c94bf058665db266",
+    "serial_basis": "Published parallel definitions in Card Vault"
+  },
+  "groups": {
+    "Base": {
+      "name": "Base",
+      "category": "Base",
+      "subjects": 100
+    },
+    "Best Of '25 Autographs": {
+      "name": "Best of 2025 Autographs",
+      "category": "Autograph",
+      "subjects": 100
+    },
+    "Coaches Ink": {
+      "name": "Coaches Ink",
+      "category": "Autograph",
+      "subjects": 5
+    },
+    "Greatness Awaits Autographs": {
+      "name": "Greatness Awaits Autographs",
+      "category": "Autograph",
+      "subjects": 40
+    },
+    "ISO Signatures": {
+      "name": "ISO Signatures",
+      "category": "Autograph",
+      "subjects": 25
+    },
+    "Game Graphs": {
+      "name": "Game Graphs",
+      "category": "Autograph",
+      "subjects": 88
+    },
+    "Let It Rain Relic Autographs": {
+      "name": "Let It Rain Relic Autographs",
+      "category": "Autograph",
+      "subjects": 18
+    },
+    "Prospect Jumbo Autographs": {
+      "name": "Prospect Jumbo Relic Autographs",
+      "category": "Autograph",
+      "subjects": 37
+    },
+    "Big Energy": {
+      "name": "Big Energy",
+      "category": "Insert",
+      "subjects": 20
+    },
+    "Bowman Masterpieces": {
+      "name": "Bowman Masterpieces",
+      "category": "Insert",
+      "subjects": 40
+    },
+    "Breaking Barriers": {
+      "name": "Breaking Barriers",
+      "category": "Insert",
+      "subjects": 20
+    },
+    "Let's Go": {
+      "name": "Let's Go",
+      "category": "Insert",
+      "subjects": 5
+    },
+    "Tone Setter": {
+      "name": "Tone Setters",
+      "category": "Insert",
+      "subjects": 40
+    },
+    "Top Billing": {
+      "name": "Top Billing",
+      "category": "Insert",
+      "subjects": 10
+    }
+  },
+  "odds_rows": [
+    {
+      "id": "base-refractor",
+      "group": "Base",
+      "parallel": "Refractor",
+      "serial_limit": null,
+      "odds_label": "Base Refractor",
+      "odds_denominator": 2,
+      "page": 1
+    },
+    {
+      "id": "base-shimmer-refractor",
+      "group": "Base",
+      "parallel": "Shimmer Refractor",
+      "serial_limit": null,
+      "odds_label": "Base Shimmer",
+      "odds_denominator": 2,
+      "page": 1
+    },
+    {
+      "id": "base-purple-refractor",
+      "group": "Base",
+      "parallel": "Purple Refractor",
+      "serial_limit": 250,
+      "odds_label": "Base Purple",
+      "odds_denominator": 5,
+      "page": 1
+    },
+    {
+      "id": "base-aqua-lava-refractor",
+      "group": "Base",
+      "parallel": "Aqua Lava Refractor",
+      "serial_limit": 199,
+      "odds_label": "Base Aqua Lava",
+      "odds_denominator": 7,
+      "page": 1
+    },
+    {
+      "id": "base-blue-refractor",
+      "group": "Base",
+      "parallel": "Blue Refractor",
+      "serial_limit": 150,
+      "odds_label": "Base Blue",
+      "odds_denominator": 9,
+      "page": 1
+    },
+    {
+      "id": "base-green-mini-diamond-refractor",
+      "group": "Base",
+      "parallel": "Green Mini-Diamond Refractor",
+      "serial_limit": 99,
+      "odds_label": "Base Green Mini-Diamond",
+      "odds_denominator": 13,
+      "page": 1
+    },
+    {
+      "id": "base-yellow-lazer-refractor",
+      "group": "Base",
+      "parallel": "Yellow Lazer Refractor",
+      "serial_limit": 75,
+      "odds_label": "Base Yellow Lazer",
+      "odds_denominator": 17,
+      "page": 1
+    },
+    {
+      "id": "base-gold-refractor",
+      "group": "Base",
+      "parallel": "Gold Refractor",
+      "serial_limit": 50,
+      "odds_label": "Base Gold",
+      "odds_denominator": 25,
+      "page": 1,
+      "anchor": true
+    },
+    {
+      "id": "base-pearl-refractor",
+      "group": "Base",
+      "parallel": "Pearl Refractor",
+      "serial_limit": 35,
+      "odds_label": "Base Pearl",
+      "odds_denominator": 35,
+      "page": 1,
+      "anchor": true
+    },
+    {
+      "id": "base-orange-mini-diamond-refractor",
+      "group": "Base",
+      "parallel": "Orange Mini-Diamond Refractor",
+      "serial_limit": 25,
+      "odds_label": "Base Orange Mini-Diamond",
+      "odds_denominator": 49,
+      "page": 1,
+      "anchor": true
+    },
+    {
+      "id": "base-teal-refractor",
+      "group": "Base",
+      "parallel": "Teal Refractor",
+      "serial_limit": 15,
+      "odds_label": "Base Teal",
+      "odds_denominator": 81,
+      "page": 1,
+      "anchor": true
+    },
+    {
+      "id": "base-black-refractor",
+      "group": "Base",
+      "parallel": "Black Refractor",
+      "serial_limit": 10,
+      "odds_label": "Base Black",
+      "odds_denominator": 122,
+      "page": 1,
+      "anchor": true
+    },
+    {
+      "id": "base-red-refractor",
+      "group": "Base",
+      "parallel": "Red Refractor",
+      "serial_limit": 5,
+      "odds_label": "Base Red",
+      "odds_denominator": 243,
+      "page": 1,
+      "anchor": true
+    },
+    {
+      "id": "base-superfractor",
+      "group": "Base",
+      "parallel": "SuperFractor",
+      "serial_limit": 1,
+      "odds_label": "Base Superfractor",
+      "odds_denominator": 1212,
+      "page": 1
+    },
+    {
+      "id": "best-of-2025-autographs-green-mini-diamond-refractor",
+      "group": "Best Of '25 Autographs",
+      "parallel": "Green Mini-Diamond Refractor",
+      "serial_limit": 99,
+      "odds_label": "Best of 2025 Autographs Green Mini Diamond",
+      "odds_denominator": 14,
+      "page": 1,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "best-of-2025-autographs-yellow-lazer-refractor",
+      "group": "Best Of '25 Autographs",
+      "parallel": "Yellow Lazer Refractor",
+      "serial_limit": 75,
+      "odds_label": "Best of 2025 Autographs Yellow Lazer",
+      "odds_denominator": 18,
+      "page": 1,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "best-of-2025-autographs-orange-mini-diamond-refractor",
+      "group": "Best Of '25 Autographs",
+      "parallel": "Orange Mini-Diamond Refractor",
+      "serial_limit": 25,
+      "odds_label": "Best of 2025 Autographs Orange Mini-Diamond",
+      "odds_denominator": 52,
+      "page": 1,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "best-of-2025-autographs-black-refractor",
+      "group": "Best Of '25 Autographs",
+      "parallel": "Black Refractor",
+      "serial_limit": 10,
+      "odds_label": "Best of 2025 Autographs Black",
+      "odds_denominator": 121,
+      "page": 1,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "best-of-2025-autographs-red-refractor",
+      "group": "Best Of '25 Autographs",
+      "parallel": "Red Refractor",
+      "serial_limit": 5,
+      "odds_label": "Best of 2025 Autographs Red",
+      "odds_denominator": 244,
+      "page": 1,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "best-of-2025-autographs-superfractor",
+      "group": "Best Of '25 Autographs",
+      "parallel": "SuperFractor",
+      "serial_limit": 1,
+      "odds_label": "Best of 2025 Autographs Superfractor",
+      "odds_denominator": 1207,
+      "page": 2
+    },
+    {
+      "id": "coaches-ink-green-mini-diamond-refractor",
+      "group": "Coaches Ink",
+      "parallel": "Green Mini-Diamond Refractor",
+      "serial_limit": 99,
+      "odds_label": "Coaches Ink Green Mini Diamond",
+      "odds_denominator": 252,
+      "page": 2,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "coaches-ink-yellow-lazer-refractor",
+      "group": "Coaches Ink",
+      "parallel": "Yellow Lazer Refractor",
+      "serial_limit": 75,
+      "odds_label": "Coaches Ink Yellow Lazer",
+      "odds_denominator": 405,
+      "page": 2,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "coaches-ink-orange-mini-diamond-refractor",
+      "group": "Coaches Ink",
+      "parallel": "Orange Mini-Diamond Refractor",
+      "serial_limit": 25,
+      "odds_label": "Coaches Ink Orange Mini-Diamond",
+      "odds_denominator": 981,
+      "page": 2,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "coaches-ink-black-refractor",
+      "group": "Coaches Ink",
+      "parallel": "Black Refractor",
+      "serial_limit": 10,
+      "odds_label": "Coaches Ink Black",
+      "odds_denominator": 2413,
+      "page": 2,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "coaches-ink-red-refractor",
+      "group": "Coaches Ink",
+      "parallel": "Red Refractor",
+      "serial_limit": 5,
+      "odds_label": "Coaches Ink Red",
+      "odds_denominator": 4826,
+      "page": 2,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "coaches-ink-superfractor",
+      "group": "Coaches Ink",
+      "parallel": "SuperFractor",
+      "serial_limit": 1,
+      "odds_label": "Coaches Ink Superfractor",
+      "odds_denominator": 24129,
+      "page": 2
+    },
+    {
+      "id": "greatness-awaits-autographs-green-mini-diamond-refractor",
+      "group": "Greatness Awaits Autographs",
+      "parallel": "Green Mini-Diamond Refractor",
+      "serial_limit": 99,
+      "odds_label": "Greatness Awaits Autographs Green Mini Diamond",
+      "odds_denominator": 34,
+      "page": 2,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "greatness-awaits-autographs-yellow-lazer-refractor",
+      "group": "Greatness Awaits Autographs",
+      "parallel": "Yellow Lazer Refractor",
+      "serial_limit": 75,
+      "odds_label": "Greatness Awaits Autographs Yellow Lazer",
+      "odds_denominator": 42,
+      "page": 2,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "greatness-awaits-autographs-orange-mini-diamond-refractor",
+      "group": "Greatness Awaits Autographs",
+      "parallel": "Orange Mini-Diamond Refractor",
+      "serial_limit": 25,
+      "odds_label": "Greatness Awaits Autographs Orange Mini-Diamond",
+      "odds_denominator": 124,
+      "page": 2,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "greatness-awaits-autographs-black-refractor",
+      "group": "Greatness Awaits Autographs",
+      "parallel": "Black Refractor",
+      "serial_limit": 10,
+      "odds_label": "Greatness Awaits Autographs Black",
+      "odds_denominator": 302,
+      "page": 2,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "greatness-awaits-autographs-red-refractor",
+      "group": "Greatness Awaits Autographs",
+      "parallel": "Red Refractor",
+      "serial_limit": 5,
+      "odds_label": "Greatness Awaits Autographs Red",
+      "odds_denominator": 604,
+      "page": 2,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "greatness-awaits-autographs-superfractor",
+      "group": "Greatness Awaits Autographs",
+      "parallel": "SuperFractor",
+      "serial_limit": 1,
+      "odds_label": "Greatness Awaits Autographs Superfractor",
+      "odds_denominator": 3017,
+      "page": 2
+    },
+    {
+      "id": "iso-signatures-green-mini-diamond-refractor",
+      "group": "ISO Signatures",
+      "parallel": "Green Mini-Diamond Refractor",
+      "serial_limit": 99,
+      "odds_label": "ISO Signatures Green Mini Diamond",
+      "odds_denominator": 77,
+      "page": 2,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "iso-signatures-yellow-lazer-refractor",
+      "group": "ISO Signatures",
+      "parallel": "Yellow Lazer Refractor",
+      "serial_limit": 75,
+      "odds_label": "ISO Signatures Yellow Lazer",
+      "odds_denominator": 81,
+      "page": 2,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "iso-signatures-orange-mini-diamond-refractor",
+      "group": "ISO Signatures",
+      "parallel": "Orange Mini-Diamond Refractor",
+      "serial_limit": 25,
+      "odds_label": "ISO Signatures Orange Mini-Diamond",
+      "odds_denominator": 202,
+      "page": 2,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "iso-signatures-black-refractor",
+      "group": "ISO Signatures",
+      "parallel": "Black Refractor",
+      "serial_limit": 10,
+      "odds_label": "ISO Signatures Black",
+      "odds_denominator": 483,
+      "page": 2,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "iso-signatures-red-refractor",
+      "group": "ISO Signatures",
+      "parallel": "Red Refractor",
+      "serial_limit": 5,
+      "odds_label": "ISO Signatures Red",
+      "odds_denominator": 966,
+      "page": 2,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "iso-signatures-superfractor",
+      "group": "ISO Signatures",
+      "parallel": "SuperFractor",
+      "serial_limit": 1,
+      "odds_label": "ISO Signatures Superfractor",
+      "odds_denominator": 4826,
+      "page": 2
+    },
+    {
+      "id": "game-graphs-yellow-lazer-refractor",
+      "group": "Game Graphs",
+      "parallel": "Yellow Lazer Refractor",
+      "serial_limit": 75,
+      "odds_label": "Game Graphs Yellow Lazer",
+      "odds_denominator": 20,
+      "page": 3,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "game-graphs-gold-refractor",
+      "group": "Game Graphs",
+      "parallel": "Gold Refractor",
+      "serial_limit": 50,
+      "odds_label": "Game Graphs Gold",
+      "odds_denominator": 29,
+      "page": 3,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "game-graphs-orange-mini-diamond-refractor",
+      "group": "Game Graphs",
+      "parallel": "Orange Mini-Diamond Refractor",
+      "serial_limit": 25,
+      "odds_label": "Game Graphs Orange Mini-Diamond",
+      "odds_denominator": 55,
+      "page": 3,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "game-graphs-black-refractor",
+      "group": "Game Graphs",
+      "parallel": "Black Refractor",
+      "serial_limit": 10,
+      "odds_label": "Game Graphs Black",
+      "odds_denominator": 136,
+      "page": 3,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "game-graphs-red-refractor",
+      "group": "Game Graphs",
+      "parallel": "Red Refractor",
+      "serial_limit": 5,
+      "odds_label": "Game Graphs Red",
+      "odds_denominator": 272,
+      "page": 3,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "game-graphs-brand-logo",
+      "group": "Game Graphs",
+      "parallel": "Brand Logo",
+      "serial_limit": 2,
+      "odds_label": "Game Graphs Brand Logo",
+      "odds_denominator": 764,
+      "page": 3,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "game-graphs-brand-logo-tag",
+      "group": "Game Graphs",
+      "parallel": "Brand Logo Tag",
+      "serial_limit": 2,
+      "odds_label": "Game Graphs Brand Logo Tag",
+      "odds_denominator": 1078,
+      "page": 3,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "game-graphs-conference-patch",
+      "group": "Game Graphs",
+      "parallel": "Conference Patch",
+      "serial_limit": 2,
+      "odds_label": "Game Graphs Conference Patch",
+      "odds_denominator": 719,
+      "page": 3,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "game-graphs-special-patch",
+      "group": "Game Graphs",
+      "parallel": "Special Patch",
+      "serial_limit": 2,
+      "odds_label": "Game Graphs Special Patch",
+      "odds_denominator": 1946,
+      "page": 3,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "game-graphs-superfractor",
+      "group": "Game Graphs",
+      "parallel": "SuperFractor",
+      "serial_limit": 1,
+      "odds_label": "Game Graphs Superfractor",
+      "odds_denominator": 1356,
+      "page": 3
+    },
+    {
+      "id": "let-it-rain-relic-autographs-yellow-lazer-refractor",
+      "group": "Let It Rain Relic Autographs",
+      "parallel": "Yellow Lazer Refractor",
+      "serial_limit": 75,
+      "odds_label": "Let it Rain Relic Autographs Yellow Lazer",
+      "odds_denominator": 537,
+      "page": 2,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "let-it-rain-relic-autographs-gold-refractor",
+      "group": "Let It Rain Relic Autographs",
+      "parallel": "Gold Refractor",
+      "serial_limit": 50,
+      "odds_label": "Let it Rain Relic Autographs Gold",
+      "odds_denominator": 346,
+      "page": 2,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "let-it-rain-relic-autographs-orange-mini-diamond-refractor",
+      "group": "Let It Rain Relic Autographs",
+      "parallel": "Orange Mini-Diamond Refractor",
+      "serial_limit": 25,
+      "odds_label": "Let it Rain Relic Autographs Orange Mini-Diamond",
+      "odds_denominator": 269,
+      "page": 2,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "let-it-rain-relic-autographs-black-refractor",
+      "group": "Let It Rain Relic Autographs",
+      "parallel": "Black Refractor",
+      "serial_limit": 10,
+      "odds_label": "Let it Rain Relic Autographs Black",
+      "odds_denominator": 671,
+      "page": 2,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "let-it-rain-relic-autographs-red-refractor",
+      "group": "Let It Rain Relic Autographs",
+      "parallel": "Red Refractor",
+      "serial_limit": 5,
+      "odds_label": "Let it Rain Relic Autographs Red",
+      "odds_denominator": 1341,
+      "page": 2,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "let-it-rain-relic-autographs-brand-logo",
+      "group": "Let It Rain Relic Autographs",
+      "parallel": "Brand Logo",
+      "serial_limit": 2,
+      "odds_label": "Let it Rain Relic Autographs Brand Logo",
+      "odds_denominator": 4641,
+      "page": 2,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "let-it-rain-relic-autographs-brand-logo-tag",
+      "group": "Let It Rain Relic Autographs",
+      "parallel": "Brand Logo Tag",
+      "serial_limit": 2,
+      "odds_label": "Let it Rain Relic Autographs Brand Logo Tag",
+      "odds_denominator": 5027,
+      "page": 2,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "let-it-rain-relic-autographs-special-patch",
+      "group": "Let It Rain Relic Autographs",
+      "parallel": "Special Patch",
+      "serial_limit": 2,
+      "odds_label": "Let it Rain Relic Autographs Special Patch",
+      "odds_denominator": 10054,
+      "page": 3,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "let-it-rain-relic-autographs-superfractor",
+      "group": "Let It Rain Relic Autographs",
+      "parallel": "SuperFractor",
+      "serial_limit": 1,
+      "odds_label": "Let it Rain Relic Autographs Superfractor",
+      "odds_denominator": 6703,
+      "page": 2
+    },
+    {
+      "id": "prospect-jumbo-relic-autographs-yellow-lazer-refractor",
+      "group": "Prospect Jumbo Autographs",
+      "parallel": "Yellow Lazer Refractor",
+      "serial_limit": 75,
+      "odds_label": "Prospect Jumbo Relic Autographs Yellow Lazer",
+      "odds_denominator": 147,
+      "page": 2,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "prospect-jumbo-relic-autographs-gold-refractor",
+      "group": "Prospect Jumbo Autographs",
+      "parallel": "Gold Refractor",
+      "serial_limit": 50,
+      "odds_label": "Prospect Jumbo Relic Autographs Gold",
+      "odds_denominator": 76,
+      "page": 2,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "prospect-jumbo-relic-autographs-orange-mini-diamond-refractor",
+      "group": "Prospect Jumbo Autographs",
+      "parallel": "Orange Mini-Diamond Refractor",
+      "serial_limit": 25,
+      "odds_label": "Prospect Jumbo Relic Autographs Orange Mini-Diamond",
+      "odds_denominator": 131,
+      "page": 2,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "prospect-jumbo-relic-autographs-black-refractor",
+      "group": "Prospect Jumbo Autographs",
+      "parallel": "Black Refractor",
+      "serial_limit": 10,
+      "odds_label": "Prospect Jumbo Relic Autographs Black",
+      "odds_denominator": 327,
+      "page": 2,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "prospect-jumbo-relic-autographs-red-refractor",
+      "group": "Prospect Jumbo Autographs",
+      "parallel": "Red Refractor",
+      "serial_limit": 5,
+      "odds_label": "Prospect Jumbo Relic Autographs Red",
+      "odds_denominator": 653,
+      "page": 2,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "prospect-jumbo-relic-autographs-brand-logo",
+      "group": "Prospect Jumbo Autographs",
+      "parallel": "Brand Logo",
+      "serial_limit": 2,
+      "odds_label": "Prospect Jumbo Relic Autographs Brand Logo",
+      "odds_denominator": 2235,
+      "page": 2,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "prospect-jumbo-relic-autographs-brand-logo-tag",
+      "group": "Prospect Jumbo Autographs",
+      "parallel": "Brand Logo Tag",
+      "serial_limit": 2,
+      "odds_label": "Prospect Jumbo Relic Autographs Brand Logo Tag",
+      "odds_denominator": 2413,
+      "page": 2,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "prospect-jumbo-relic-autographs-special-patch",
+      "group": "Prospect Jumbo Autographs",
+      "parallel": "Special Patch",
+      "serial_limit": 2,
+      "odds_label": "Prospect Jumbo Relic Autographs Special Patch",
+      "odds_denominator": 4309,
+      "page": 3,
+      "serial_is_maximum": true
+    },
+    {
+      "id": "prospect-jumbo-relic-autographs-superfractor",
+      "group": "Prospect Jumbo Autographs",
+      "parallel": "SuperFractor",
+      "serial_limit": 1,
+      "odds_label": "Prospect Jumbo Relic Autographs Superfractor",
+      "odds_denominator": 3261,
+      "page": 2
+    },
+    {
+      "id": "big-energy-superfractor",
+      "group": "Big Energy",
+      "parallel": "SuperFractor",
+      "serial_limit": 1,
+      "odds_label": "Big Energy Superfractor",
+      "odds_denominator": 5936,
+      "page": 1
+    },
+    {
+      "id": "bowman-masterpieces-green-mini-diamond-refractor",
+      "group": "Bowman Masterpieces",
+      "parallel": "Green Mini-Diamond Refractor",
+      "serial_limit": 99,
+      "odds_label": "Bowman Masterpieces Green Mini Diamond",
+      "odds_denominator": 32,
+      "page": 1
+    },
+    {
+      "id": "bowman-masterpieces-yellow-lazer-refractor",
+      "group": "Bowman Masterpieces",
+      "parallel": "Yellow Lazer Refractor",
+      "serial_limit": 75,
+      "odds_label": "Bowman Masterpieces Yellow Lazer",
+      "odds_denominator": 42,
+      "page": 1
+    },
+    {
+      "id": "bowman-masterpieces-gold-refractor",
+      "group": "Bowman Masterpieces",
+      "parallel": "Gold Refractor",
+      "serial_limit": 50,
+      "odds_label": "Bowman Masterpieces Gold",
+      "odds_denominator": 62,
+      "page": 1
+    },
+    {
+      "id": "bowman-masterpieces-orange-mini-diamond-refractor",
+      "group": "Bowman Masterpieces",
+      "parallel": "Orange Mini-Diamond Refractor",
+      "serial_limit": 25,
+      "odds_label": "Bowman Masterpieces Orange Mini-Diamond",
+      "odds_denominator": 124,
+      "page": 1
+    },
+    {
+      "id": "bowman-masterpieces-black-refractor",
+      "group": "Bowman Masterpieces",
+      "parallel": "Black Refractor",
+      "serial_limit": 10,
+      "odds_label": "Bowman Masterpieces Black",
+      "odds_denominator": 308,
+      "page": 1
+    },
+    {
+      "id": "bowman-masterpieces-red-refractor",
+      "group": "Bowman Masterpieces",
+      "parallel": "Red Refractor",
+      "serial_limit": 5,
+      "odds_label": "Bowman Masterpieces Red",
+      "odds_denominator": 616,
+      "page": 1
+    },
+    {
+      "id": "bowman-masterpieces-superfractor",
+      "group": "Bowman Masterpieces",
+      "parallel": "SuperFractor",
+      "serial_limit": 1,
+      "odds_label": "Bowman Masterpieces Superfractor",
+      "odds_denominator": 3212,
+      "page": 1
+    },
+    {
+      "id": "breaking-barriers-green-mini-diamond-refractor",
+      "group": "Breaking Barriers",
+      "parallel": "Green Mini-Diamond Refractor",
+      "serial_limit": 99,
+      "odds_label": "Breaking Barriers Green Mini Diamond",
+      "odds_denominator": 63,
+      "page": 1
+    },
+    {
+      "id": "breaking-barriers-yellow-lazer-refractor",
+      "group": "Breaking Barriers",
+      "parallel": "Yellow Lazer Refractor",
+      "serial_limit": 75,
+      "odds_label": "Breaking Barriers Yellow Lazer",
+      "odds_denominator": 83,
+      "page": 1
+    },
+    {
+      "id": "breaking-barriers-gold-refractor",
+      "group": "Breaking Barriers",
+      "parallel": "Gold Refractor",
+      "serial_limit": 50,
+      "odds_label": "Breaking Barriers Gold",
+      "odds_denominator": 124,
+      "page": 1
+    },
+    {
+      "id": "breaking-barriers-orange-mini-diamond-refractor",
+      "group": "Breaking Barriers",
+      "parallel": "Orange Mini-Diamond Refractor",
+      "serial_limit": 25,
+      "odds_label": "Breaking Barriers Orange Mini-Diamond",
+      "odds_denominator": 247,
+      "page": 1
+    },
+    {
+      "id": "breaking-barriers-black-refractor",
+      "group": "Breaking Barriers",
+      "parallel": "Black Refractor",
+      "serial_limit": 10,
+      "odds_label": "Breaking Barriers Black",
+      "odds_denominator": 616,
+      "page": 1
+    },
+    {
+      "id": "breaking-barriers-red-refractor",
+      "group": "Breaking Barriers",
+      "parallel": "Red Refractor",
+      "serial_limit": 5,
+      "odds_label": "Breaking Barriers Red",
+      "odds_denominator": 1238,
+      "page": 1
+    },
+    {
+      "id": "breaking-barriers-superfractor",
+      "group": "Breaking Barriers",
+      "parallel": "SuperFractor",
+      "serial_limit": 1,
+      "odds_label": "Breaking Barriers Superfractor",
+      "odds_denominator": 6991,
+      "page": 1
+    },
+    {
+      "id": "let-s-go-superfractor",
+      "group": "Let's Go",
+      "parallel": "SuperFractor",
+      "serial_limit": 1,
+      "odds_label": "LET'S GO Superfractor",
+      "odds_denominator": 23741,
+      "page": 1
+    },
+    {
+      "id": "tone-setters-green-mini-diamond-refractor",
+      "group": "Tone Setter",
+      "parallel": "Green Mini-Diamond Refractor",
+      "serial_limit": 99,
+      "odds_label": "Tone Setters Green Mini Diamond",
+      "odds_denominator": 32,
+      "page": 1
+    },
+    {
+      "id": "tone-setters-yellow-lazer-refractor",
+      "group": "Tone Setter",
+      "parallel": "Yellow Lazer Refractor",
+      "serial_limit": 75,
+      "odds_label": "Tone Setters Yellow Lazer",
+      "odds_denominator": 42,
+      "page": 1
+    },
+    {
+      "id": "tone-setters-gold-refractor",
+      "group": "Tone Setter",
+      "parallel": "Gold Refractor",
+      "serial_limit": 50,
+      "odds_label": "Tone Setters Gold",
+      "odds_denominator": 62,
+      "page": 1
+    },
+    {
+      "id": "tone-setters-orange-mini-diamond-refractor",
+      "group": "Tone Setter",
+      "parallel": "Orange Mini-Diamond Refractor",
+      "serial_limit": 25,
+      "odds_label": "Tone Setters Orange Mini-Diamond",
+      "odds_denominator": 124,
+      "page": 1
+    },
+    {
+      "id": "tone-setters-black-refractor",
+      "group": "Tone Setter",
+      "parallel": "Black Refractor",
+      "serial_limit": 10,
+      "odds_label": "Tone Setters Black",
+      "odds_denominator": 308,
+      "page": 1
+    },
+    {
+      "id": "tone-setters-red-refractor",
+      "group": "Tone Setter",
+      "parallel": "Red Refractor",
+      "serial_limit": 5,
+      "odds_label": "Tone Setters Red",
+      "odds_denominator": 616,
+      "page": 1
+    },
+    {
+      "id": "tone-setters-superfractor",
+      "group": "Tone Setter",
+      "parallel": "SuperFractor",
+      "serial_limit": 1,
+      "odds_label": "Tone Setters Superfractor",
+      "odds_denominator": 3212,
+      "page": 1
+    },
+    {
+      "id": "top-billing-superfractor",
+      "group": "Top Billing",
+      "parallel": "SuperFractor",
+      "serial_limit": 1,
+      "odds_label": "Top Billing Superfractor",
+      "odds_denominator": 11871,
+      "page": 1
+    },
+    {
+      "id": "tone-setters-base",
+      "group": "Tone Setter",
+      "parallel": "",
+      "serial_limit": null,
+      "odds_label": "Tone Setters",
+      "odds_denominator": 7,
+      "page": 1
+    },
+    {
+      "id": "bowman-masterpieces-base",
+      "group": "Bowman Masterpieces",
+      "parallel": "",
+      "serial_limit": null,
+      "odds_label": "Bowman Masterpieces",
+      "odds_denominator": 7,
+      "page": 1
+    },
+    {
+      "id": "breaking-barriers-base",
+      "group": "Breaking Barriers",
+      "parallel": "",
+      "serial_limit": null,
+      "odds_label": "Breaking Barriers",
+      "odds_denominator": 13,
+      "page": 1
+    },
+    {
+      "id": "top-billing-base",
+      "group": "Top Billing",
+      "parallel": "",
+      "serial_limit": null,
+      "odds_label": "Top Billing",
+      "odds_denominator": 481,
+      "page": 1
+    },
+    {
+      "id": "big-energy-base",
+      "group": "Big Energy",
+      "parallel": "",
+      "serial_limit": null,
+      "odds_label": "Big Energy",
+      "odds_denominator": 54,
+      "page": 1
+    },
+    {
+      "id": "let-s-go-base",
+      "group": "Let's Go",
+      "parallel": "",
+      "serial_limit": null,
+      "odds_label": "LET'S GO",
+      "odds_denominator": 485,
+      "page": 1
+    }
+  ],
+  "withheld": [
+    {
+      "group": "Dual Autographs — Black Refractor",
+      "reason": "Official 1:N odds row could not be matched uniquely."
+    },
+    {
+      "group": "Dual Autographs — Red Refractor",
+      "reason": "Official 1:N odds row could not be matched uniquely."
+    },
+    {
+      "group": "Dual Autographs — SuperFractor",
+      "reason": "Official 1:N odds row could not be matched uniquely."
+    },
+    {
+      "group": "Triple Autographs — Black Refractor",
+      "reason": "Official 1:N odds row could not be matched uniquely."
+    },
+    {
+      "group": "Triple Autographs — Red Refractor",
+      "reason": "Official 1:N odds row could not be matched uniquely."
+    },
+    {
+      "group": "Triple Autographs — SuperFractor",
+      "reason": "Official 1:N odds row could not be matched uniquely."
+    },
+    {
+      "group": "Let It Rain Relic Autographs — Conference Patch",
+      "reason": "Official 1:N odds row could not be matched uniquely."
+    },
+    {
+      "group": "Prospect Dual Relic Autographs — Yellow Lazer Refractor",
+      "reason": "Official 1:N odds row could not be matched uniquely."
+    },
+    {
+      "group": "Prospect Dual Relic Autographs — Gold Refractor",
+      "reason": "Official 1:N odds row could not be matched uniquely."
+    },
+    {
+      "group": "Prospect Dual Relic Autographs — Orange Mini-Diamond Refractor",
+      "reason": "Official 1:N odds row could not be matched uniquely."
+    },
+    {
+      "group": "Prospect Dual Relic Autographs — Black Refractor",
+      "reason": "Official 1:N odds row could not be matched uniquely."
+    },
+    {
+      "group": "Prospect Dual Relic Autographs — Red Refractor",
+      "reason": "Official 1:N odds row could not be matched uniquely."
+    },
+    {
+      "group": "Prospect Dual Relic Autographs — Brand Logo",
+      "reason": "Official 1:N odds row could not be matched uniquely."
+    },
+    {
+      "group": "Prospect Dual Relic Autographs — Brand Logo Tag",
+      "reason": "Official 1:N odds row could not be matched uniquely."
+    },
+    {
+      "group": "Prospect Dual Relic Autographs — Conference Patch",
+      "reason": "Official 1:N odds row could not be matched uniquely."
+    },
+    {
+      "group": "Prospect Dual Relic Autographs — Special Patch",
+      "reason": "Official 1:N odds row could not be matched uniquely."
+    },
+    {
+      "group": "Prospect Dual Relic Autographs — SuperFractor",
+      "reason": "Official 1:N odds row could not be matched uniquely."
+    },
+    {
+      "group": "Prospect Jumbo Relic Autographs — Conference Patch",
+      "reason": "Official 1:N odds row could not be matched uniquely."
+    }
+  ],
+  "method": {
+    "max_anchor_spread": 0.035,
+    "round_estimates_to": 5,
+    "calibration": "Median of six numbered 100-card Hobby Base anchors with odds denominators 25–243. Only matched unnumbered Base refractors and inserts are estimated. Listed as checklist-wide averages and rounded to five copies. Numbered autographs are nominal ceilings."
+  }
+}

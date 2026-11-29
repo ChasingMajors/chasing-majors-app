@@ -1,0 +1,116 @@
+{
+  "schema_version": 3,
+  "code": "2026_topps_inception_football",
+  "meta": {
+    "code": "2026_topps_inception_football",
+    "displayName": "2026 Topps Inception Football",
+    "year": "2026",
+    "sport": "football",
+    "manufacturer": "Topps",
+    "product": "Inception",
+    "keywords": "2026 Topps Inception Football, 2026 Topps Inception Football checklist, 2026 Topps Inception Football cards, 2026 Topps Inception Football autographs",
+    "source_key": "2026"
+  },
+  "sources": {
+    "odds_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Topps_Inception_Football_Odds.pdf?v=1793981681",
+    "checklist_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Topps_Inception_Football_CheckList_26TIFB_VERSION.pdf?v=1790715925",
+    "serial_reference_url": "https://ripped.topps.com/2026-topps-inception-football-collector-cards-guide/",
+    "reviewed_date": "2026-11-28",
+    "odds_sha256": "8a4ba8ccf3332b55e5b76eaece095fb177121b7a77191ffb993f1c28a934248a",
+    "checklist_sha256": "e913ed2cc504976f4ec1b3e58165f74cc15547d60e90544c95f79e0f4c8746fa"
+  },
+  "method": {
+    "name": "reviewed_serial_limits_v1",
+    "assumptions": "Manufacturer-designated serial ceilings. Odds are taken from the exact labeled format columns in the official odds sheet. No format volume or packed-copy estimate."
+  },
+  "formats": [
+    "HOBBY",
+    "FDI"
+  ],
+  "records": [
+    {
+      "id": "inception-silver-signings",
+      "name": "Inception Silver Signings",
+      "subjects": 10,
+      "category": "Autographs",
+      "serial_limit": 100,
+      "odds_label": "INCEPTION SILVER SIGNINGS",
+      "odds_denominator": null,
+      "odds_by_format": [
+        59,
+        84
+      ],
+      "page": 2,
+      "serial_source_url": "https://columbiasportscard.com/products/2026-topps-inception-football-hobby-box"
+    },
+    {
+      "id": "inception-silver-signings-gold-ink-inscription",
+      "name": "Inception Silver Signings — Gold Ink Inscription",
+      "subjects": 10,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "INCEPTION SILVER SIGNINGS GOLD INK INSCRIPTION",
+      "odds_denominator": null,
+      "odds_by_format": [
+        13795,
+        19812
+      ],
+      "page": 2,
+      "serial_source_url": "https://columbiasportscard.com/products/2026-topps-inception-football-hobby-box"
+    },
+    {
+      "id": "charged-particles-blue",
+      "name": "Charged Particles — Blue",
+      "subjects": 12,
+      "category": "Autographs",
+      "serial_limit": 25,
+      "odds_label": "CHARGED PARTICLES BLUE",
+      "odds_denominator": null,
+      "odds_by_format": [
+        188,
+        270
+      ],
+      "page": 1,
+      "serial_source_url": "https://columbiasportscard.com/products/2026-topps-inception-football-hobby-box"
+    },
+    {
+      "id": "dual-rookie-autographs-gold",
+      "name": "Dual Rookie Autographs — Gold",
+      "subjects": 7,
+      "category": "Autographs",
+      "serial_limit": 50,
+      "odds_label": "DUAL ROOKIE AUTOGRAPHS GOLD",
+      "odds_denominator": null,
+      "odds_by_format": [
+        225,
+        323
+      ],
+      "page": 1
+    }
+  ],
+  "checklist_counts": {
+    "Base / Base": 150,
+    "Base / Rookie": 50,
+    "Insert / Launch": 25,
+    "Variation / Rookie Short Prints": 25,
+    "Autograph / Rookie Autographs": 46,
+    "Autograph / Rookie Autograph Variations": 20,
+    "Autograph / Inception Silver Signings": 10,
+    "Autograph / Dawn Of Greatness Autographs": 20,
+    "Autograph / Immersion Autographs": 16,
+    "Autograph / Charged Particles": 12,
+    "Autograph / Dual Rookie Autographs": 7,
+    "Autograph / NFL Draft Commisioner Combo": 16,
+    "Autograph / Provenance Patch Autographs": 43,
+    "Autograph / Rookie Jumbo Relic Autographs": 39,
+    "Autograph / Genesis": 24,
+    "Autograph / Dual Rookie Relic Autographed Book": 8,
+    "Autograph / NFL First Milestone Autograph Relic": 12
+  },
+  "withheld": [
+    {
+      "group": "Unnumbered and unverified production",
+      "reason": "Estimated pack volumes and unchecked serial designations were held pending independent review."
+    }
+  ]
+}
