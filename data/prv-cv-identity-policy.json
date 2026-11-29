@@ -201,6 +201,16 @@
       "product": "Bowman University Chrome Sapphire",
       "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/CheckList_26BUSF.pdf?v=1793639514",
       "identity_only": true
+    },
+    {
+      "Code": "2026_bowman_u_signature_football",
+      "DisplayName": "2026 Bowman U Signature Football",
+      "year": "2026",
+      "sport": "football",
+      "manufacturer": "Topps",
+      "product": "Bowman U Signature",
+      "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/CheckList_26BUSF.pdf?v=1793639514",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [
