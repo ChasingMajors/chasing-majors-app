@@ -9483,6 +9483,29 @@
         "Members Only Marks": 49
       },
       "content_sha256": "62f2ad88404c5e95cf0369ca2fae5b20f6502d13a14a2fb9a99428d04bdd289e"
+    },
+    {
+      "code": "2018_topps_gallery_baseball",
+      "file": "2018_topps_gallery_baseball.json",
+      "mode": "fill_empty",
+      "sport": "baseball",
+      "expected_rows": 582,
+      "expected_subset_counts": {
+        "BASE CARDS": 150,
+        "BASE CARD SHORT PRINTS": 50,
+        "HALL OF FAME GALLERY": 30,
+        "IMPRESSIONISTS": 30,
+        "MASTERPIECE": 30,
+        "HERITAGE": 40,
+        "OVERSIZED BASE CARD BOX TOPPERS": 50,
+        "BASE CARDS AUTOGRAPH PARALLEL": 117,
+        "BASE CARD SHORT PRINTS AUTOGRAPH PARALLEL": 20,
+        "HALL OF FAME GALLERY AUTOGRAPH PARALLEL": 15,
+        "IMPRESSIONISTS AUTOGRAPH PARALLEL": 20,
+        "MASTERPIECE AUTOGRAPH PARALLEL": 20,
+        "CUT SIGNATURES": 10
+      },
+      "content_sha256": "13d2cd85fa54045389ddbe60d345ed0edb88be489cbf291899af1680548e5615"
     }
   ],
   "patches": [

@@ -181,6 +181,16 @@
       "product": "Stadium Club",
       "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/Stadium_Club_Final_Checklist_8842361407566310232.xls_-_Read-Only_-_Compatibility_Mode.pdf?v=1793105509",
       "identity_only": true
+    },
+    {
+      "Code": "2018_topps_gallery_baseball",
+      "DisplayName": "2018 Topps Gallery Baseball",
+      "year": "2018",
+      "sport": "baseball",
+      "manufacturer": "Topps",
+      "product": "Gallery",
+      "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2018-Topps-Gallery-BB-Checklist.pdf",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [
