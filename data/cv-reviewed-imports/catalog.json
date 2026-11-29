@@ -9565,6 +9565,10 @@
     {
       "file": "2026-kaws-name-corrections.json",
       "content_sha256": "f4057caecb536822e7d2992baeccfb01affeda34a966ea101cda8e8bea4e0e5f"
+    },
+    {
+      "file": "manual/7cd0ada1a8d063210ea0336b-row_corrections-0.json",
+      "content_sha256": "9c2d64489ccb6225179b7fc59389f3a808ee14c7c3f3409e30de2c251bbe2ec6"
     }
   ],
   "serial_corrections": [

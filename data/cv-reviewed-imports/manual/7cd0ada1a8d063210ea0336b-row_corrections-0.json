@@ -1,0 +1,120 @@
+{
+  "code": "2022_bowman_university_chrome_football",
+  "sport": "football",
+  "review_id": "manual-7cd0ada1a8d06321",
+  "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2022_Bowman_U_Chrome_Football_checklist2.pdf",
+  "manual_correction": {
+    "job_id": "7cd0ada1a8d063210ea0336b0f7d5a187f0dc907f1ce7b78d9ac34cf3483c395",
+    "actor": "John Downard (owner) via Kiro",
+    "reason": "Parser merged player and school on card 16. Official Topps checklist line: \"16 Dorian Thompson-RobinsonUCLA® 1st Bowman\"; product convention stores school plus \"1st Bowman\" in team.",
+    "evidence": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2022_Bowman_U_Chrome_Football_checklist2.pdf",
+        "label": "Official Topps checklist"
+      }
+    ],
+    "requested_at": "2026-11-30T01:03:48.117Z"
+  },
+  "corrections": [
+    {
+      "before": {
+        "card_no": "16",
+        "code": "2022_bowman_university_chrome_football",
+        "player": "Dorian Thompson-RobinsonUCLA®",
+        "section": "Base",
+        "source": {
+          "lines": [
+            {
+              "page": 1,
+              "player": "Dorian Thompson-RobinsonUCLA®",
+              "team": "1st Bowman",
+              "text": "16 Dorian Thompson-RobinsonUCLA® 1st Bowman"
+            }
+          ],
+          "page": 1,
+          "sha256": "691001baa303bc5a70437d6b3873c2ad29c29ee4740411deb29f4295fcef3671",
+          "text": "16 Dorian Thompson-RobinsonUCLA® 1st Bowman",
+          "url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2022_Bowman_U_Chrome_Football_checklist2.pdf"
+        },
+        "sport": "football",
+        "subset": "BOWMAN CHROME PROSPECTS",
+        "tag": "",
+        "team": "1st Bowman"
+      },
+      "after": {
+        "card_no": "16",
+        "code": "2022_bowman_university_chrome_football",
+        "player": "Dorian Thompson-Robinson",
+        "section": "Base",
+        "source": {
+          "lines": [
+            {
+              "page": 1,
+              "player": "Dorian Thompson-RobinsonUCLA®",
+              "team": "1st Bowman",
+              "text": "16 Dorian Thompson-RobinsonUCLA® 1st Bowman"
+            }
+          ],
+          "page": 1,
+          "sha256": "691001baa303bc5a70437d6b3873c2ad29c29ee4740411deb29f4295fcef3671",
+          "text": "16 Dorian Thompson-RobinsonUCLA® 1st Bowman",
+          "url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2022_Bowman_U_Chrome_Football_checklist2.pdf"
+        },
+        "sport": "football",
+        "subset": "BOWMAN CHROME PROSPECTS",
+        "tag": "",
+        "team": "UCLA 1st Bowman"
+      }
+    },
+    {
+      "before": {
+        "card_no": "16",
+        "code": "2022_bowman_university_chrome_football",
+        "player": "Dorian Thompson-RobinsonUCLA®",
+        "section": "Autograph",
+        "source": {
+          "lines": [
+            {
+              "page": 5,
+              "player": "Dorian Thompson-RobinsonUCLA®",
+              "team": "1st Bowman",
+              "text": "16 Dorian Thompson-RobinsonUCLA® 1st Bowman"
+            }
+          ],
+          "page": 5,
+          "sha256": "691001baa303bc5a70437d6b3873c2ad29c29ee4740411deb29f4295fcef3671",
+          "text": "16 Dorian Thompson-RobinsonUCLA® 1st Bowman",
+          "url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2022_Bowman_U_Chrome_Football_checklist2.pdf"
+        },
+        "sport": "football",
+        "subset": "BOWMAN CHROME PROSPECTS AUTOGRAPH PARALLEL",
+        "tag": "",
+        "team": "1st Bowman"
+      },
+      "after": {
+        "card_no": "16",
+        "code": "2022_bowman_university_chrome_football",
+        "player": "Dorian Thompson-Robinson",
+        "section": "Autograph",
+        "source": {
+          "lines": [
+            {
+              "page": 5,
+              "player": "Dorian Thompson-RobinsonUCLA®",
+              "team": "1st Bowman",
+              "text": "16 Dorian Thompson-RobinsonUCLA® 1st Bowman"
+            }
+          ],
+          "page": 5,
+          "sha256": "691001baa303bc5a70437d6b3873c2ad29c29ee4740411deb29f4295fcef3671",
+          "text": "16 Dorian Thompson-RobinsonUCLA® 1st Bowman",
+          "url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2022_Bowman_U_Chrome_Football_checklist2.pdf"
+        },
+        "sport": "football",
+        "subset": "BOWMAN CHROME PROSPECTS AUTOGRAPH PARALLEL",
+        "tag": "",
+        "team": "UCLA 1st Bowman"
+      }
+    }
+  ]
+}
