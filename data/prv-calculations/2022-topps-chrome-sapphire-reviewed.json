@@ -1,0 +1,103 @@
+{
+  "schema_version": 5,
+  "code": "2022_topps_chrome_sapphire_edition_baseball",
+  "meta": {
+    "code": "2022_topps_chrome_sapphire_edition_baseball",
+    "displayName": "2022 Topps Chrome Sapphire Baseball",
+    "year": "2022",
+    "sport": "baseball",
+    "manufacturer": "Topps",
+    "product": "Chrome Sapphire",
+    "keywords": "2022 Topps Chrome Sapphire Baseball, Topps Chrome Sapphire Baseball 2022, 2022 Topps Chrome Sapphire cards, Chrome Sapphire baseball cards 2022, 2022 Topps Chrome Sapphire MLB cards, Topps Chrome Sapphire rookie cards 2022, Chrome Sapphire rookies 2022, Julio Rodriguez Sapphire rookie cards 2022, Bobby Witt Jr Sapphire rookie cards 2022, Topps Chrome Sapphire autos 2022, Chrome Sapphire autographs baseball 2022, Sapphire refractors baseball 2022, Topps Chrome Sapphire parallels 2022, premium chrome baseball cards Topps 2022, chromium baseball cards Topps 2022, online exclusive baseball cards Topps 2022, Topps Chrome Sapphire inserts 2022, collectible sapphire baseball cards 2022, Topps Chrome Sapphire Baseball checklist 2022, Chrome Sapphire checklist",
+    "source_key": "2022"
+  },
+  "sources": {
+    "odds_source": "Back of 2022 Topps Chrome Sapphire Hobby box (only format), transcribed by owner",
+    "serial_source": "Owner-reviewed serial list",
+    "checklist_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2022ToppsChromeSapphireChecklist.pdf",
+    "reviewed_date": "2026-12-01",
+    "subject_coverage": "SuperFractor on 440 base cards; Padparadscha on 220 (owner)"
+  },
+  "method": {
+    "name": "single_format_anchor_estimate_v1",
+    "max_anchor_spread": 0.05,
+    "round_to": 5,
+    "assumptions": "Packs contain only base cards and the listed serial-numbered parallels. Pack count = median of subjects x serial x odds across anchors."
+  },
+  "format": {
+    "name": "Hobby",
+    "cards_per_pack": 4,
+    "packs_per_box": 8
+  },
+  "records": [
+    {
+      "id": "base",
+      "kind": "estimate",
+      "setType": "Base",
+      "name": "[Base]",
+      "subjects": 660,
+      "slots_per_pack": "remainder",
+      "printRun": 1070
+    },
+    {
+      "id": "gold",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Gold",
+      "subjects": 660,
+      "serial_limit": 50,
+      "odds_denominator": 7,
+      "anchor": true
+    },
+    {
+      "id": "orange",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Orange",
+      "subjects": 660,
+      "serial_limit": 25,
+      "odds_denominator": 12,
+      "anchor": true
+    },
+    {
+      "id": "purple",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Purple",
+      "subjects": 660,
+      "serial_limit": 10,
+      "odds_denominator": 29,
+      "anchor": true
+    },
+    {
+      "id": "red",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Red",
+      "subjects": 660,
+      "serial_limit": 5,
+      "odds_denominator": 57,
+      "anchor": true
+    },
+    {
+      "id": "superfractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "SuperFractor",
+      "subjects": 440,
+      "serial_limit": 1,
+      "odds_denominator": 427,
+      "anchor": true
+    },
+    {
+      "id": "padparadscha",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Padparadscha",
+      "subjects": 220,
+      "serial_limit": 1,
+      "odds_denominator": 857,
+      "anchor": true
+    }
+  ]
+}
