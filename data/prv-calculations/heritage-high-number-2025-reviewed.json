@@ -1,0 +1,715 @@
+{
+  "schema_version": 5,
+  "code": "2025_topps_heritage_high_number_baseball",
+  "meta": {
+    "code": "2025_topps_heritage_high_number_baseball",
+    "displayName": "2025 Topps Heritage High Number Baseball",
+    "year": "2025",
+    "sport": "baseball",
+    "manufacturer": "Topps",
+    "product": "Heritage High Number",
+    "keywords": "2025 Topps Heritage High Number Baseball, 2025 Topps Heritage High Number, 2025 Heritage High Number Baseball, 2025 Heritage High Number, 25 Topps Heritage High Number Baseball, 25 Topps Heritage High Number, 25 Heritage High Number Baseball, 25 Heritage High Number, Topps Heritage High Number Baseball, Topps Heritage High Number, Heritage High Number Baseball, Heritage High Number, Topps Heritage High Number checklist, Heritage High Number checklist, 2025 Topps Heritage High Number checklist, 2025 Heritage High Number checklist, Topps Heritage High Number 2025 checklist",
+    "source_key": "2025"
+  },
+  "sources": {
+    "odds_source": "Owner-supplied 2025 Topps Heritage High Number odds (single pack format)",
+    "serial_source": "Owner-supplied checklist with serial numbers",
+    "checklist_url": "https://www.topps.com/pages/checklists",
+    "reviewed_date": "2026-12-01"
+  },
+  "method": {
+    "name": "single_format_anchor_estimate_v1",
+    "max_anchor_spread": 0.05,
+    "round_to": 5,
+    "assumptions": "Single pack format. Pack count = median of Base I/II, Base SP and Chrome serial anchors (all within 1%). Base Short Prints Bicentennial/Color of the Year odds are swapped in the source (1:956 vs 1:363); swapped values fit exactly. Unnumbered sets with printed odds are estimated as packs / odds / cards. Base paper cards (no per-pack rate) and unnumbered autographs/relics are withheld: hit odds imply ~1.65x the base pack count and patch subject coverage is unknown."
+  },
+  "format": {
+    "name": "Hobby"
+  },
+  "records": [
+    {
+      "id": "base-i-dark-blue-bordered",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base I \u2014 Dark Blue Bordered",
+      "subjects": 100,
+      "odds_denominator": 7,
+      "printRun": 0
+    },
+    {
+      "id": "base-i-bicentennial",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base I \u2014 Bicentennial",
+      "subjects": 100,
+      "serial_limit": 200,
+      "odds_denominator": 91,
+      "anchor": true
+    },
+    {
+      "id": "base-i-color-of-the-year",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base I \u2014 Color of the Year",
+      "subjects": 100,
+      "serial_limit": 76,
+      "odds_denominator": 239,
+      "anchor": true
+    },
+    {
+      "id": "base-i-black-bordered",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base I \u2014 Black Bordered",
+      "subjects": 100,
+      "odds_denominator": 363,
+      "printRun": 0
+    },
+    {
+      "id": "base-i-flip-stock",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base I \u2014 Flip Stock",
+      "subjects": 100,
+      "odds_denominator": 3633,
+      "printRun": 0
+    },
+    {
+      "id": "base-ii-dark-blue-bordered",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base II \u2014 Dark Blue Bordered",
+      "subjects": 100,
+      "odds_denominator": 7,
+      "printRun": 0
+    },
+    {
+      "id": "base-ii-bicentennial",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base II \u2014 Bicentennial",
+      "subjects": 100,
+      "serial_limit": 200,
+      "odds_denominator": 91,
+      "anchor": true
+    },
+    {
+      "id": "base-ii-color-of-the-year",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base II \u2014 Color of the Year",
+      "subjects": 100,
+      "serial_limit": 76,
+      "odds_denominator": 239,
+      "anchor": true
+    },
+    {
+      "id": "base-ii-black-bordered",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base II \u2014 Black Bordered",
+      "subjects": 100,
+      "odds_denominator": 363,
+      "printRun": 0
+    },
+    {
+      "id": "base-ii-flip-stock",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base II \u2014 Flip Stock",
+      "subjects": 100,
+      "odds_denominator": 3633,
+      "printRun": 0
+    },
+    {
+      "id": "base-short-prints-base",
+      "kind": "estimate",
+      "setType": "Base",
+      "name": "Base Short Prints",
+      "subjects": 25,
+      "odds_denominator": 12,
+      "printRun": 0
+    },
+    {
+      "id": "base-short-prints-dark-blue-bordered",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base Short Prints \u2014 Dark Blue Bordered",
+      "subjects": 25,
+      "odds_denominator": 27,
+      "printRun": 0
+    },
+    {
+      "id": "base-short-prints-bicentennial",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Short Prints \u2014 Bicentennial",
+      "subjects": 25,
+      "serial_limit": 200,
+      "odds_denominator": 363,
+      "anchor": true
+    },
+    {
+      "id": "base-short-prints-color-of-the-year",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Short Prints \u2014 Color of the Year",
+      "subjects": 25,
+      "serial_limit": 76,
+      "odds_denominator": 956,
+      "anchor": true
+    },
+    {
+      "id": "base-short-prints-black-bordered",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base Short Prints \u2014 Black Bordered",
+      "subjects": 25,
+      "odds_denominator": 1454,
+      "printRun": 0
+    },
+    {
+      "id": "base-short-prints-flip-stock",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base Short Prints \u2014 Flip Stock",
+      "subjects": 25,
+      "odds_denominator": 14715,
+      "printRun": 0
+    },
+    {
+      "id": "base-chrome-i-base",
+      "kind": "estimate",
+      "setType": "Base",
+      "name": "Base Chrome I",
+      "subjects": 100,
+      "odds_denominator": 9,
+      "printRun": 0
+    },
+    {
+      "id": "base-chrome-i-refractor",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base Chrome I \u2014 Refractor",
+      "subjects": 100,
+      "odds_denominator": 27,
+      "printRun": 0
+    },
+    {
+      "id": "base-chrome-i-light-blue-sparkle-refractor",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base Chrome I \u2014 Light Blue Sparkle Refractor",
+      "subjects": 100,
+      "odds_denominator": 7,
+      "printRun": 0
+    },
+    {
+      "id": "base-chrome-i-blue-bordered-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Chrome I \u2014 Blue Bordered Refractor",
+      "subjects": 100,
+      "serial_limit": 150,
+      "odds_denominator": 121,
+      "anchor": true
+    },
+    {
+      "id": "base-chrome-i-green-bordered-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Chrome I \u2014 Green Bordered Refractor",
+      "subjects": 100,
+      "serial_limit": 99,
+      "odds_denominator": 184,
+      "anchor": true
+    },
+    {
+      "id": "base-chrome-i-black-bordered-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Chrome I \u2014 Black Bordered Refractor",
+      "subjects": 100,
+      "serial_limit": 76,
+      "odds_denominator": 239,
+      "anchor": true
+    },
+    {
+      "id": "base-chrome-i-gold-bordered-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Chrome I \u2014 Gold Bordered Refractor",
+      "subjects": 100,
+      "serial_limit": 50,
+      "odds_denominator": 363,
+      "anchor": true
+    },
+    {
+      "id": "base-chrome-i-orange-bordered-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Chrome I \u2014 Orange Bordered Refractor",
+      "subjects": 100,
+      "serial_limit": 25,
+      "odds_denominator": 726,
+      "anchor": true
+    },
+    {
+      "id": "base-chrome-i-red-bordered-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Chrome I \u2014 Red Bordered Refractor",
+      "subjects": 100,
+      "serial_limit": 5,
+      "odds_denominator": 3633,
+      "anchor": true
+    },
+    {
+      "id": "base-chrome-i-superfractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Chrome I \u2014 SuperFractor",
+      "subjects": 100,
+      "serial_limit": 1,
+      "odds_denominator": 18240,
+      "anchor": true
+    },
+    {
+      "id": "base-chrome-ii-base",
+      "kind": "estimate",
+      "setType": "Base",
+      "name": "Base Chrome II",
+      "subjects": 100,
+      "odds_denominator": 9,
+      "printRun": 0
+    },
+    {
+      "id": "base-chrome-ii-refractor",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base Chrome II \u2014 Refractor",
+      "subjects": 100,
+      "odds_denominator": 27,
+      "printRun": 0
+    },
+    {
+      "id": "base-chrome-ii-light-blue-sparkle-refractor",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base Chrome II \u2014 Light Blue Sparkle Refractor",
+      "subjects": 100,
+      "odds_denominator": 7,
+      "printRun": 0
+    },
+    {
+      "id": "base-chrome-ii-blue-bordered-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Chrome II \u2014 Blue Bordered Refractor",
+      "subjects": 100,
+      "serial_limit": 150,
+      "odds_denominator": 121,
+      "anchor": true
+    },
+    {
+      "id": "base-chrome-ii-green-bordered-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Chrome II \u2014 Green Bordered Refractor",
+      "subjects": 100,
+      "serial_limit": 99,
+      "odds_denominator": 184,
+      "anchor": true
+    },
+    {
+      "id": "base-chrome-ii-black-bordered-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Chrome II \u2014 Black Bordered Refractor",
+      "subjects": 100,
+      "serial_limit": 76,
+      "odds_denominator": 239,
+      "anchor": true
+    },
+    {
+      "id": "base-chrome-ii-gold-bordered-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Chrome II \u2014 Gold Bordered Refractor",
+      "subjects": 100,
+      "serial_limit": 50,
+      "odds_denominator": 363,
+      "anchor": true
+    },
+    {
+      "id": "base-chrome-ii-orange-bordered-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Chrome II \u2014 Orange Bordered Refractor",
+      "subjects": 100,
+      "serial_limit": 25,
+      "odds_denominator": 726,
+      "anchor": true
+    },
+    {
+      "id": "base-chrome-ii-red-bordered-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Chrome II \u2014 Red Bordered Refractor",
+      "subjects": 100,
+      "serial_limit": 5,
+      "odds_denominator": 3633,
+      "anchor": true
+    },
+    {
+      "id": "base-chrome-ii-superfractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Chrome II \u2014 SuperFractor",
+      "subjects": 100,
+      "serial_limit": 1,
+      "odds_denominator": 18240,
+      "anchor": true
+    },
+    {
+      "id": "base-chrome-sp-base",
+      "kind": "estimate",
+      "setType": "Base",
+      "name": "Base Chrome SP",
+      "subjects": 25,
+      "odds_denominator": 36,
+      "printRun": 0
+    },
+    {
+      "id": "base-chrome-sp-refractor",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base Chrome SP \u2014 Refractor",
+      "subjects": 25,
+      "odds_denominator": 108,
+      "printRun": 0
+    },
+    {
+      "id": "base-chrome-sp-light-blue-sparkle-refractor",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base Chrome SP \u2014 Light Blue Sparkle Refractor",
+      "subjects": 25,
+      "odds_denominator": 27,
+      "printRun": 0
+    },
+    {
+      "id": "base-chrome-sp-blue-bordered-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Chrome SP \u2014 Blue Bordered Refractor",
+      "subjects": 25,
+      "serial_limit": 150,
+      "odds_denominator": 484,
+      "anchor": true
+    },
+    {
+      "id": "base-chrome-sp-green-bordered-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Chrome SP \u2014 Green Bordered Refractor",
+      "subjects": 25,
+      "serial_limit": 99,
+      "odds_denominator": 734,
+      "anchor": true
+    },
+    {
+      "id": "base-chrome-sp-black-bordered-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Chrome SP \u2014 Black Bordered Refractor",
+      "subjects": 25,
+      "serial_limit": 76,
+      "odds_denominator": 956,
+      "anchor": true
+    },
+    {
+      "id": "base-chrome-sp-gold-bordered-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Chrome SP \u2014 Gold Bordered Refractor",
+      "subjects": 25,
+      "serial_limit": 50,
+      "odds_denominator": 1454,
+      "anchor": true
+    },
+    {
+      "id": "base-chrome-sp-orange-bordered-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Chrome SP \u2014 Orange Bordered Refractor",
+      "subjects": 25,
+      "serial_limit": 25,
+      "odds_denominator": 2914,
+      "anchor": true
+    },
+    {
+      "id": "base-chrome-sp-red-bordered-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Chrome SP \u2014 Red Bordered Refractor",
+      "subjects": 25,
+      "serial_limit": 5,
+      "odds_denominator": 14715,
+      "anchor": true
+    },
+    {
+      "id": "base-chrome-sp-superfractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Chrome SP \u2014 SuperFractor",
+      "subjects": 25,
+      "serial_limit": 1,
+      "odds_denominator": 79590,
+      "anchor": true
+    },
+    {
+      "id": "base-variations-alternate-cartoon-variation",
+      "kind": "estimate",
+      "setType": "Variation",
+      "name": "Base Variations \u2014 Alternate Cartoon Variation",
+      "subjects": 30,
+      "odds_denominator": 160,
+      "printRun": 0
+    },
+    {
+      "id": "base-variations-flipped-bat-variation",
+      "kind": "estimate",
+      "setType": "Variation",
+      "name": "Base Variations \u2014 Flipped Bat Variation",
+      "subjects": 10,
+      "odds_denominator": 480,
+      "printRun": 0
+    },
+    {
+      "id": "base-variations-image-variation",
+      "kind": "estimate",
+      "setType": "Variation",
+      "name": "Base Variations \u2014 Image Variation",
+      "subjects": 50,
+      "odds_denominator": 96,
+      "printRun": 0
+    },
+    {
+      "id": "base-variations-nickname-variation",
+      "kind": "estimate",
+      "setType": "Variation",
+      "name": "Base Variations \u2014 Nickname Variation",
+      "subjects": 10,
+      "odds_denominator": 480,
+      "printRun": 0
+    },
+    {
+      "id": "base-variations-throwback-uniform-variation",
+      "kind": "estimate",
+      "setType": "Variation",
+      "name": "Base Variations \u2014 Throwback Uniform Variation",
+      "subjects": 10,
+      "odds_denominator": 5196,
+      "printRun": 0
+    },
+    {
+      "id": "1976-retires-base",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "1976 Retires",
+      "subjects": 15,
+      "odds_denominator": 20,
+      "printRun": 0
+    },
+    {
+      "id": "1976-retires-holographic",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "1976 Retires \u2014 Holographic",
+      "subjects": 15,
+      "odds_denominator": 120,
+      "printRun": 0
+    },
+    {
+      "id": "award-winners-base",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Award Winners",
+      "subjects": 10,
+      "odds_denominator": 30,
+      "printRun": 0
+    },
+    {
+      "id": "award-winners-holographic",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Award Winners \u2014 Holographic",
+      "subjects": 10,
+      "odds_denominator": 180,
+      "printRun": 0
+    },
+    {
+      "id": "bicentennial-stars-base",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Bicentennial Stars",
+      "subjects": 15,
+      "odds_denominator": 20,
+      "printRun": 0
+    },
+    {
+      "id": "bicentennial-stars-holographic",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Bicentennial Stars \u2014 Holographic",
+      "subjects": 15,
+      "odds_denominator": 120,
+      "printRun": 0
+    },
+    {
+      "id": "perfect-10-base",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Perfect 10",
+      "subjects": 13,
+      "odds_denominator": 24,
+      "printRun": 0
+    },
+    {
+      "id": "perfect-10-holographic",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Perfect 10 \u2014 Holographic",
+      "subjects": 13,
+      "odds_denominator": 139,
+      "printRun": 0
+    },
+    {
+      "id": "rookie-performers-base",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Rookie Performers",
+      "subjects": 15,
+      "odds_denominator": 20,
+      "printRun": 0
+    },
+    {
+      "id": "rookie-performers-holographic",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Rookie Performers \u2014 Holographic",
+      "subjects": 15,
+      "odds_denominator": 120,
+      "printRun": 0
+    },
+    {
+      "id": "undefeated-base",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Undefeated",
+      "subjects": 7,
+      "odds_denominator": 43,
+      "printRun": 0
+    },
+    {
+      "id": "undefeated-holographic",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Undefeated \u2014 Holographic",
+      "subjects": 7,
+      "odds_denominator": 258,
+      "printRun": 0
+    },
+    {
+      "id": "real-one-autographs-special-edition-red-ink",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Real One Autographs \u2014 Special Edition Red Ink",
+      "subjects": 79,
+      "serial_limit": 76,
+      "odds_denominator": 499,
+      "anchor": false
+    },
+    {
+      "id": "clubhouse-collection-autographs-patch",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Clubhouse Collection Autographs \u2014 Patch",
+      "subjects": 36,
+      "serial_limit": 1,
+      "odds_denominator": 126974,
+      "anchor": false
+    },
+    {
+      "id": "flashback-autographed-relics-patch",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Flashback Autographed Relics \u2014 Patch",
+      "subjects": 7,
+      "serial_limit": 1,
+      "odds_denominator": 1777636,
+      "anchor": false
+    },
+    {
+      "id": "through-the-years-autographed-relics-patch",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Through the Years Autographed Relics \u2014 Patch",
+      "subjects": 8,
+      "serial_limit": 1,
+      "odds_denominator": 444409,
+      "anchor": false
+    },
+    {
+      "id": "1976-cut-signatures-baseball",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "1976 Cut Signatures \u2014 Baseball",
+      "subjects": 4,
+      "serial_limit": 1,
+      "odds_denominator": 1750971,
+      "anchor": false
+    },
+    {
+      "id": "1976-cut-signatures-celebrity",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "1976 Cut Signatures \u2014 Celebrity",
+      "subjects": 4,
+      "serial_limit": 1,
+      "odds_denominator": 1750971,
+      "anchor": false
+    },
+    {
+      "id": "clubhouse-collection-relics-patch",
+      "kind": "serial_limit",
+      "setType": "Relic",
+      "name": "Clubhouse Collection Relics \u2014 Patch",
+      "subjects": 56,
+      "serial_limit": 1,
+      "odds_denominator": 41690,
+      "anchor": false
+    },
+    {
+      "id": "clubhouse-collection-dual-relics-patch",
+      "kind": "serial_limit",
+      "setType": "Relic",
+      "name": "Clubhouse Collection Dual Relics \u2014 Patch",
+      "subjects": 10,
+      "serial_limit": 1,
+      "odds_denominator": 437743,
+      "anchor": false
+    },
+    {
+      "id": "clubhouse-collection-triple-relics-patch",
+      "kind": "serial_limit",
+      "setType": "Relic",
+      "name": "Clubhouse Collection Triple Relics \u2014 Patch",
+      "subjects": 5,
+      "serial_limit": 1,
+      "odds_denominator": 1750971,
+      "anchor": false
+    }
+  ]
+}
