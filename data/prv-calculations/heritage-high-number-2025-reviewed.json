@@ -34,7 +34,7 @@
       "name": "Base I \u2014 Dark Blue Bordered",
       "subjects": 100,
       "odds_denominator": 7,
-      "printRun": 0
+      "printRun": 2595
     },
     {
       "id": "base-i-bicentennial",
@@ -63,7 +63,7 @@
       "name": "Base I \u2014 Black Bordered",
       "subjects": 100,
       "odds_denominator": 363,
-      "printRun": 0
+      "printRun": 50
     },
     {
       "id": "base-i-flip-stock",
@@ -72,7 +72,7 @@
       "name": "Base I \u2014 Flip Stock",
       "subjects": 100,
       "odds_denominator": 3633,
-      "printRun": 0
+      "printRun": 5
     },
     {
       "id": "base-ii-dark-blue-bordered",
@@ -81,7 +81,7 @@
       "name": "Base II \u2014 Dark Blue Bordered",
       "subjects": 100,
       "odds_denominator": 7,
-      "printRun": 0
+      "printRun": 2595
     },
     {
       "id": "base-ii-bicentennial",
@@ -110,7 +110,7 @@
       "name": "Base II \u2014 Black Bordered",
       "subjects": 100,
       "odds_denominator": 363,
-      "printRun": 0
+      "printRun": 50
     },
     {
       "id": "base-ii-flip-stock",
@@ -119,7 +119,7 @@
       "name": "Base II \u2014 Flip Stock",
       "subjects": 100,
       "odds_denominator": 3633,
-      "printRun": 0
+      "printRun": 5
     },
     {
       "id": "base-short-prints-base",
@@ -128,7 +128,7 @@
       "name": "Base Short Prints",
       "subjects": 25,
       "odds_denominator": 12,
-      "printRun": 0
+      "printRun": 6055
     },
     {
       "id": "base-short-prints-dark-blue-bordered",
@@ -137,7 +137,7 @@
       "name": "Base Short Prints \u2014 Dark Blue Bordered",
       "subjects": 25,
       "odds_denominator": 27,
-      "printRun": 0
+      "printRun": 2690
     },
     {
       "id": "base-short-prints-bicentennial",
@@ -166,7 +166,7 @@
       "name": "Base Short Prints \u2014 Black Bordered",
       "subjects": 25,
       "odds_denominator": 1454,
-      "printRun": 0
+      "printRun": 50
     },
     {
       "id": "base-short-prints-flip-stock",
@@ -175,7 +175,7 @@
       "name": "Base Short Prints \u2014 Flip Stock",
       "subjects": 25,
       "odds_denominator": 14715,
-      "printRun": 0
+      "printRun": 5
     },
     {
       "id": "base-chrome-i-base",
@@ -184,7 +184,7 @@
       "name": "Base Chrome I",
       "subjects": 100,
       "odds_denominator": 9,
-      "printRun": 0
+      "printRun": 2020
     },
     {
       "id": "base-chrome-i-refractor",
@@ -193,7 +193,7 @@
       "name": "Base Chrome I \u2014 Refractor",
       "subjects": 100,
       "odds_denominator": 27,
-      "printRun": 0
+      "printRun": 675
     },
     {
       "id": "base-chrome-i-light-blue-sparkle-refractor",
@@ -202,7 +202,7 @@
       "name": "Base Chrome I \u2014 Light Blue Sparkle Refractor",
       "subjects": 100,
       "odds_denominator": 7,
-      "printRun": 0
+      "printRun": 2595
     },
     {
       "id": "base-chrome-i-blue-bordered-refractor",
@@ -281,7 +281,7 @@
       "name": "Base Chrome II",
       "subjects": 100,
       "odds_denominator": 9,
-      "printRun": 0
+      "printRun": 2020
     },
     {
       "id": "base-chrome-ii-refractor",
@@ -290,7 +290,7 @@
       "name": "Base Chrome II \u2014 Refractor",
       "subjects": 100,
       "odds_denominator": 27,
-      "printRun": 0
+      "printRun": 675
     },
     {
       "id": "base-chrome-ii-light-blue-sparkle-refractor",
@@ -299,7 +299,7 @@
       "name": "Base Chrome II \u2014 Light Blue Sparkle Refractor",
       "subjects": 100,
       "odds_denominator": 7,
-      "printRun": 0
+      "printRun": 2595
     },
     {
       "id": "base-chrome-ii-blue-bordered-refractor",
@@ -378,7 +378,7 @@
       "name": "Base Chrome SP",
       "subjects": 25,
       "odds_denominator": 36,
-      "printRun": 0
+      "printRun": 2020
     },
     {
       "id": "base-chrome-sp-refractor",
@@ -387,7 +387,7 @@
       "name": "Base Chrome SP \u2014 Refractor",
       "subjects": 25,
       "odds_denominator": 108,
-      "printRun": 0
+      "printRun": 675
     },
     {
       "id": "base-chrome-sp-light-blue-sparkle-refractor",
@@ -396,7 +396,7 @@
       "name": "Base Chrome SP \u2014 Light Blue Sparkle Refractor",
       "subjects": 25,
       "odds_denominator": 27,
-      "printRun": 0
+      "printRun": 2690
     },
     {
       "id": "base-chrome-sp-blue-bordered-refractor",
@@ -466,7 +466,7 @@
       "subjects": 25,
       "serial_limit": 1,
       "odds_denominator": 79590,
-      "anchor": true
+      "anchor": false
     },
     {
       "id": "base-variations-alternate-cartoon-variation",
@@ -475,7 +475,7 @@
       "name": "Base Variations \u2014 Alternate Cartoon Variation",
       "subjects": 30,
       "odds_denominator": 160,
-      "printRun": 0
+      "printRun": 380
     },
     {
       "id": "base-variations-flipped-bat-variation",
@@ -484,7 +484,7 @@
       "name": "Base Variations \u2014 Flipped Bat Variation",
       "subjects": 10,
       "odds_denominator": 480,
-      "printRun": 0
+      "printRun": 380
     },
     {
       "id": "base-variations-image-variation",
@@ -493,7 +493,7 @@
       "name": "Base Variations \u2014 Image Variation",
       "subjects": 50,
       "odds_denominator": 96,
-      "printRun": 0
+      "printRun": 380
     },
     {
       "id": "base-variations-nickname-variation",
@@ -502,7 +502,7 @@
       "name": "Base Variations \u2014 Nickname Variation",
       "subjects": 10,
       "odds_denominator": 480,
-      "printRun": 0
+      "printRun": 380
     },
     {
       "id": "base-variations-throwback-uniform-variation",
@@ -511,7 +511,7 @@
       "name": "Base Variations \u2014 Throwback Uniform Variation",
       "subjects": 10,
       "odds_denominator": 5196,
-      "printRun": 0
+      "printRun": 35
     },
     {
       "id": "1976-retires-base",
@@ -520,7 +520,7 @@
       "name": "1976 Retires",
       "subjects": 15,
       "odds_denominator": 20,
-      "printRun": 0
+      "printRun": 6055
     },
     {
       "id": "1976-retires-holographic",
@@ -529,7 +529,7 @@
       "name": "1976 Retires \u2014 Holographic",
       "subjects": 15,
       "odds_denominator": 120,
-      "printRun": 0
+      "printRun": 1010
     },
     {
       "id": "award-winners-base",
@@ -538,7 +538,7 @@
       "name": "Award Winners",
       "subjects": 10,
       "odds_denominator": 30,
-      "printRun": 0
+      "printRun": 6055
     },
     {
       "id": "award-winners-holographic",
@@ -547,7 +547,7 @@
       "name": "Award Winners \u2014 Holographic",
       "subjects": 10,
       "odds_denominator": 180,
-      "printRun": 0
+      "printRun": 1010
     },
     {
       "id": "bicentennial-stars-base",
@@ -556,7 +556,7 @@
       "name": "Bicentennial Stars",
       "subjects": 15,
       "odds_denominator": 20,
-      "printRun": 0
+      "printRun": 6055
     },
     {
       "id": "bicentennial-stars-holographic",
@@ -565,7 +565,7 @@
       "name": "Bicentennial Stars \u2014 Holographic",
       "subjects": 15,
       "odds_denominator": 120,
-      "printRun": 0
+      "printRun": 1010
     },
     {
       "id": "perfect-10-base",
@@ -574,7 +574,7 @@
       "name": "Perfect 10",
       "subjects": 13,
       "odds_denominator": 24,
-      "printRun": 0
+      "printRun": 5820
     },
     {
       "id": "perfect-10-holographic",
@@ -583,7 +583,7 @@
       "name": "Perfect 10 \u2014 Holographic",
       "subjects": 13,
       "odds_denominator": 139,
-      "printRun": 0
+      "printRun": 1005
     },
     {
       "id": "rookie-performers-base",
@@ -592,7 +592,7 @@
       "name": "Rookie Performers",
       "subjects": 15,
       "odds_denominator": 20,
-      "printRun": 0
+      "printRun": 6055
     },
     {
       "id": "rookie-performers-holographic",
@@ -601,7 +601,7 @@
       "name": "Rookie Performers \u2014 Holographic",
       "subjects": 15,
       "odds_denominator": 120,
-      "printRun": 0
+      "printRun": 1010
     },
     {
       "id": "undefeated-base",
@@ -610,7 +610,7 @@
       "name": "Undefeated",
       "subjects": 7,
       "odds_denominator": 43,
-      "printRun": 0
+      "printRun": 6035
     },
     {
       "id": "undefeated-holographic",
@@ -619,7 +619,7 @@
       "name": "Undefeated \u2014 Holographic",
       "subjects": 7,
       "odds_denominator": 258,
-      "printRun": 0
+      "printRun": 1005
     },
     {
       "id": "real-one-autographs-special-edition-red-ink",
