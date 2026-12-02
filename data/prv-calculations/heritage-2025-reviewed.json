@@ -1,0 +1,357 @@
+{
+  "schema_version": 5,
+  "code": "2025_topps_heritage_baseball",
+  "meta": {
+    "code": "2025_topps_heritage_baseball",
+    "displayName": "2025 Topps Heritage Baseball",
+    "year": "2025",
+    "sport": "baseball",
+    "manufacturer": "Topps",
+    "product": "Heritage",
+    "keywords": "2025 Topps Heritage Baseball, 2025 Topps Heritage, 2025 Heritage Baseball, 2025 Heritage, 25 Topps Heritage Baseball, 25 Topps Heritage, 25 Heritage Baseball, 25 Heritage, Topps Heritage Baseball, Topps Heritage, Heritage Baseball, Heritage, Topps Heritage checklist, Heritage checklist, 2025 Topps Heritage checklist, 2025 Heritage checklist, Topps Heritage 2025 checklist",
+    "source_key": "2025"
+  },
+  "sources": {
+    "odds_source": "Owner-supplied 2025 Topps Heritage odds (Hobby column)",
+    "serial_source": "Owner-supplied checklist with serial numbers",
+    "checklist_url": "https://www.topps.com/pages/checklists",
+    "reviewed_date": "2026-12-01"
+  },
+  "method": {
+    "name": "single_format_anchor_estimate_v1",
+    "max_anchor_spread": 0.05,
+    "round_to": 5,
+    "assumptions": "Hobby pack count = median of Base and Base Chrome serial anchors (500 cards each). Only Hobby-exclusive parallels are estimated, so the Hobby pack count is their full distribution. Multi-format sets (base, SPs, variations, inserts, Chrome Refractor, format-exclusive Value/Mega/Hanger/Fat Pack parallels and unnumbered autographs/relics) are withheld: per-format pack volumes are not published. Chrome Blue /150 (-15%) and all hit sets (~+10%) excluded as anchors. Hidden Gems serials withheld (no odds)."
+  },
+  "format": {
+    "name": "Hobby"
+  },
+  "records": [
+    {
+      "id": "base-bicentennial",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base \u2014 Bicentennial",
+      "subjects": 500,
+      "serial_limit": 200,
+      "odds_denominator": 53,
+      "anchor": true
+    },
+    {
+      "id": "base-color-of-the-year",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base \u2014 Color of the Year",
+      "subjects": 500,
+      "serial_limit": 76,
+      "odds_denominator": 142,
+      "anchor": true
+    },
+    {
+      "id": "base-dark-blue-bordered-hobby-exclusive",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base \u2014 Dark Blue Bordered (Hobby exclusive)",
+      "subjects": 500,
+      "odds_denominator": 4,
+      "printRun": 2630
+    },
+    {
+      "id": "base-black-bordered-hobby-exclusive",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base \u2014 Black Bordered (Hobby exclusive)",
+      "subjects": 500,
+      "odds_denominator": 107,
+      "printRun": 100
+    },
+    {
+      "id": "base-flip-stock-hobby-exclusive",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base \u2014 Flip Stock (Hobby exclusive)",
+      "subjects": 500,
+      "odds_denominator": 1059,
+      "printRun": 10
+    },
+    {
+      "id": "base-chrome-light-blue-sparkle-refractor-hobby-exclusive",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base Chrome \u2014 Light Blue Sparkle Refractor (Hobby exclusive)",
+      "subjects": 500,
+      "odds_denominator": 4,
+      "printRun": 2630
+    },
+    {
+      "id": "base-chrome-blue-bordered-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Chrome \u2014 Blue Bordered Refractor",
+      "subjects": 500,
+      "serial_limit": 150,
+      "odds_denominator": 60,
+      "anchor": false
+    },
+    {
+      "id": "base-chrome-green-bordered-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Chrome \u2014 Green Bordered Refractor",
+      "subjects": 500,
+      "serial_limit": 99,
+      "odds_denominator": 108,
+      "anchor": true
+    },
+    {
+      "id": "base-chrome-black-bordered-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Chrome \u2014 Black Bordered Refractor",
+      "subjects": 500,
+      "serial_limit": 76,
+      "odds_denominator": 142,
+      "anchor": true
+    },
+    {
+      "id": "base-chrome-gold-bordered-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Chrome \u2014 Gold Bordered Refractor",
+      "subjects": 500,
+      "serial_limit": 50,
+      "odds_denominator": 209,
+      "anchor": true
+    },
+    {
+      "id": "base-chrome-orange-bordered-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Chrome \u2014 Orange Bordered Refractor",
+      "subjects": 500,
+      "serial_limit": 25,
+      "odds_denominator": 417,
+      "anchor": true
+    },
+    {
+      "id": "base-chrome-red-bordered-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Chrome \u2014 Red Bordered Refractor",
+      "subjects": 500,
+      "serial_limit": 5,
+      "odds_denominator": 2087,
+      "anchor": true
+    },
+    {
+      "id": "base-chrome-superfractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Chrome \u2014 SuperFractor",
+      "subjects": 500,
+      "serial_limit": 1,
+      "odds_denominator": 10345,
+      "anchor": true
+    },
+    {
+      "id": "base-chrome-autographs-gold-bordered",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Base Chrome Autographs \u2014 Gold Bordered",
+      "subjects": 10,
+      "serial_limit": 50,
+      "odds_denominator": 11521,
+      "anchor": false
+    },
+    {
+      "id": "base-chrome-autographs-orange-bordered",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Base Chrome Autographs \u2014 Orange Bordered",
+      "subjects": 10,
+      "serial_limit": 25,
+      "odds_denominator": 23042,
+      "anchor": false
+    },
+    {
+      "id": "base-chrome-autographs-red-bordered",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Base Chrome Autographs \u2014 Red Bordered",
+      "subjects": 10,
+      "serial_limit": 5,
+      "odds_denominator": 115206,
+      "anchor": false
+    },
+    {
+      "id": "base-chrome-autographs-superfractor",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Base Chrome Autographs \u2014 Superfractor",
+      "subjects": 10,
+      "serial_limit": 1,
+      "odds_denominator": 633631,
+      "anchor": false
+    },
+    {
+      "id": "real-one-autographs-special-edition-red-ink",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Real One Autographs \u2014 Special Edition Red Ink",
+      "subjects": 105,
+      "serial_limit": 76,
+      "odds_denominator": 764,
+      "anchor": false
+    },
+    {
+      "id": "1976-cut-signatures-baseball",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "1976 Cut Signatures \u2014 Baseball",
+      "subjects": 8,
+      "serial_limit": 1,
+      "odds_denominator": 316816,
+      "anchor": false
+    },
+    {
+      "id": "1976-cut-signatures-celebrity",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "1976 Cut Signatures \u2014 Celebrity",
+      "subjects": 3,
+      "serial_limit": 1,
+      "odds_denominator": 844841,
+      "anchor": false
+    },
+    {
+      "id": "notable-american-cut-signatures-cut-signature",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Notable American Cut Signatures \u2014 Cut Signature",
+      "subjects": 4,
+      "serial_limit": 1,
+      "odds_denominator": 633631,
+      "anchor": false
+    },
+    {
+      "id": "clubhouse-collection-autograph-relics-patch",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Clubhouse Collection Autograph Relics \u2014 Patch",
+      "subjects": 37,
+      "serial_limit": 1,
+      "odds_denominator": 74545,
+      "anchor": false
+    },
+    {
+      "id": "clubhouse-collection-dual-autograph-relics-patch",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Clubhouse Collection Dual Autograph Relics \u2014 Patch",
+      "subjects": 5,
+      "serial_limit": 1,
+      "odds_denominator": 506905,
+      "anchor": false
+    },
+    {
+      "id": "flashback-autograph-relics-patch",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Flashback Autograph Relics \u2014 Patch",
+      "subjects": 7,
+      "serial_limit": 1,
+      "odds_denominator": 362075,
+      "anchor": false
+    },
+    {
+      "id": "clubhouse-collection-relics-gold",
+      "kind": "serial_limit",
+      "setType": "Relic",
+      "name": "Clubhouse Collection Relics \u2014 Gold",
+      "subjects": 85,
+      "serial_limit": 99,
+      "odds_denominator": 683,
+      "anchor": false
+    },
+    {
+      "id": "clubhouse-collection-relics-patch",
+      "kind": "serial_limit",
+      "setType": "Relic",
+      "name": "Clubhouse Collection Relics \u2014 Patch",
+      "subjects": 85,
+      "serial_limit": 1,
+      "odds_denominator": 32083,
+      "anchor": false
+    },
+    {
+      "id": "clubhouse-collection-single-player-dual-relics-gold",
+      "kind": "serial_limit",
+      "setType": "Relic",
+      "name": "Clubhouse Collection Single-Player Dual Relics \u2014 Gold",
+      "subjects": 25,
+      "serial_limit": 50,
+      "odds_denominator": 4600,
+      "anchor": false
+    },
+    {
+      "id": "clubhouse-collection-single-player-dual-relics-patch",
+      "kind": "serial_limit",
+      "setType": "Relic",
+      "name": "Clubhouse Collection Single-Player Dual Relics \u2014 Patch",
+      "subjects": 25,
+      "serial_limit": 1,
+      "odds_denominator": 105606,
+      "anchor": false
+    },
+    {
+      "id": "clubhouse-collection-dual-player-relics-patch",
+      "kind": "serial_limit",
+      "setType": "Relic",
+      "name": "Clubhouse Collection Dual-Player Relics \u2014 Patch",
+      "subjects": 4,
+      "serial_limit": 1,
+      "odds_denominator": 633631,
+      "anchor": false
+    },
+    {
+      "id": "clubhouse-collection-triple-player-relics-patch",
+      "kind": "serial_limit",
+      "setType": "Relic",
+      "name": "Clubhouse Collection Triple-Player Relics \u2014 Patch",
+      "subjects": 4,
+      "serial_limit": 1,
+      "odds_denominator": 633631,
+      "anchor": false
+    },
+    {
+      "id": "clubhouse-collection-quad-player-relics-patch",
+      "kind": "serial_limit",
+      "setType": "Relic",
+      "name": "Clubhouse Collection Quad-Player Relics \u2014 Patch",
+      "subjects": 3,
+      "serial_limit": 1,
+      "odds_denominator": 844841,
+      "anchor": false
+    },
+    {
+      "id": "dual-player-mlb-collection-relics-gold",
+      "kind": "serial_limit",
+      "setType": "Relic",
+      "name": "Dual-Player MLB Collection Relics \u2014 Gold",
+      "subjects": 40,
+      "serial_limit": 50,
+      "odds_denominator": 3088,
+      "anchor": false
+    },
+    {
+      "id": "dual-player-mlb-collection-relics-patch",
+      "kind": "serial_limit",
+      "setType": "Relic",
+      "name": "Dual-Player MLB Collection Relics \u2014 Patch",
+      "subjects": 40,
+      "serial_limit": 1,
+      "odds_denominator": 66698,
+      "anchor": false
+    }
+  ]
+}
