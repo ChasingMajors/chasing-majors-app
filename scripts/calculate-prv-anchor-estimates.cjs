@@ -5,7 +5,9 @@ const median=a=>{const s=[...a].sort((x,y)=>x-y),m=s.length>>1;return s.length%2
 function calculate(input){
  const f=input.format||{},m=input.method||{};
  if(input.schema_version!==5||!input.code||input.meta?.code!==input.code||m.name!=='single_format_anchor_estimate_v1')throw Error('Invalid anchor-estimate input');
- if(!(Number.isInteger(f.cards_per_pack)&&f.cards_per_pack>0)||!f.name)throw Error('Pack configuration required');
+ if(!f.name)throw Error('Pack format required');
+ if(input.records.some(r=>r.slots_per_pack==='remainder')&&!(Number.isInteger(f.cards_per_pack)&&f.cards_per_pack>0))throw Error('Cards per pack required for remainder estimates');
+ if(input.records.some(r=>r.kind==='estimate'&&r.slots_per_pack!=='remainder'&&!(Number.isInteger(r.odds_denominator)&&r.odds_denominator>0&&r.slots_per_pack===undefined)))throw Error('Odds estimates need an odds denominator');
  if(!input.sources?.odds_source||!input.sources?.checklist_url||!/^\d{4}-\d{2}-\d{2}$/.test(input.sources.reviewed_date||''))throw Error('Source provenance required');
  const seen=new Set();
  for(const r of input.records){if(!r.id||seen.has(r.id))throw Error('Duplicate record');seen.add(r.id);
@@ -21,7 +23,7 @@ function calculate(input){
  const rows=input.records.map((r,i)=>{
   let value,notes;
   if(r.kind==='serial_limit'){value=r.serial_limit;notes=value>1?'Serial-numbered per card.':'One-of-one per card.';}
-  else{const slots=r.slots_per_pack==='remainder'?f.cards_per_pack-perPack:r.slots_per_pack;if(!(slots>0))throw Error('Invalid estimate slots');
+  else{const slots=r.slots_per_pack==='remainder'?f.cards_per_pack-perPack:1/r.odds_denominator;if(!(slots>0))throw Error('Invalid estimate slots');
    const raw=slots*packs/r.subjects;value=Math.max(1,Math.round(raw/(m.round_to||1))*(m.round_to||1));
    if(r.printRun!==value)throw Error('Estimate does not match recomputation for '+r.id+' (expected '+value+')');
    notes=`Estimated copies per card: ${slots.toFixed(4)} per pack x ${Math.round(packs)} ${f.name} packs (median of ${anchors.length} serial anchors) / ${r.subjects} cards.`;}

@@ -1,0 +1,379 @@
+{
+  "schema_version": 5,
+  "code": "2025_Bowman_Draft_Mega_Box",
+  "meta": {
+    "code": "2025_Bowman_Draft_Mega_Box",
+    "displayName": "2025 Bowman Draft Mega Box Baseball",
+    "year": "2025",
+    "sport": "baseball",
+    "manufacturer": "Bowman",
+    "product": "Draft Mega Box",
+    "keywords": "2025 Bowman Draft Mega Box Baseball, 2025 Bowman Draft Mega Box, 2025 Bowman Draft Mega, 2025 Topps Bowman Draft Mega Box Baseball, 2025 Topps Bowman Draft Mega Box, 25 Bowman Draft Mega Box Baseball, 25 Bowman Draft Mega Box, 25 Bowman Draft Mega, Bowman Draft Mega Box 2025, Bowman Draft Mega Box Baseball, Bowman Draft Mega Box, Bowman Draft Mega Baseball, Topps Bowman Draft Mega Box, Topps Bowman Draft Mega Box Baseball, Bowman Draft Mega Box checklist, Bowman Draft Mega checklist, 2025 Bowman Draft Mega Box checklist, Bowman Draft Mega 2025, 25 Bowman Draft Mega Box checklist",
+    "source_key": "2025"
+  },
+  "sources": {
+    "odds_source": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2025_Bowman_Draft_Baseball_Odds.pdf",
+    "serial_source": "Owner-reviewed serial list",
+    "checklist_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2025_Bowman_Draft_Baseball_Checklist_-_Mega_Box.pdf?v=1769610532",
+    "reviewed_date": "2026-12-01"
+  },
+  "method": {
+    "name": "single_format_anchor_estimate_v1",
+    "max_anchor_spread": 0.05,
+    "round_to": 5,
+    "assumptions": "Mega Box Exclusive odds column only. Mega pack count = median of subjects x serial x odds over serial anchors (odds >= 1:20). Unnumbered sets with printed Mega odds are estimated as packs / odds / subjects. Base Chrome Prospects Mojo has no printed Mega odds and is withheld."
+  },
+  "format": {
+    "name": "Mega Box"
+  },
+  "records": [
+    {
+      "id": "chrome-prospects-mojo-blue-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Chrome Prospects Mojo \u2014 Blue Mojo Refractor",
+      "subjects": 100,
+      "serial_limit": 150,
+      "odds_denominator": 24,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-mojo-green-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Chrome Prospects Mojo \u2014 Green Mojo Refractor",
+      "subjects": 100,
+      "serial_limit": 99,
+      "odds_denominator": 37,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-mojo-yellow-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Chrome Prospects Mojo \u2014 Yellow Mojo Refractor",
+      "subjects": 100,
+      "serial_limit": 75,
+      "odds_denominator": 48,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-mojo-gold-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Chrome Prospects Mojo \u2014 Gold Mojo Refractor",
+      "subjects": 100,
+      "serial_limit": 50,
+      "odds_denominator": 72,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-mojo-orange-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Chrome Prospects Mojo \u2014 Orange Mojo Refractor",
+      "subjects": 100,
+      "serial_limit": 25,
+      "odds_denominator": 143,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-mojo-black-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Chrome Prospects Mojo \u2014 Black Mojo Refractor",
+      "subjects": 100,
+      "serial_limit": 10,
+      "odds_denominator": 357,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-mojo-red-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Chrome Prospects Mojo \u2014 Red Mojo Refractor",
+      "subjects": 100,
+      "serial_limit": 5,
+      "odds_denominator": 715,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-mojo-rose-gold-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Chrome Prospects Mojo \u2014 Rose Gold Mojo Refractor",
+      "subjects": 100,
+      "serial_limit": 1,
+      "odds_denominator": 3588,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-image-variations-rose-gold-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Chrome Prospects Image Variations \u2014 Rose Gold Mojo Refractor",
+      "subjects": 10,
+      "serial_limit": 1,
+      "odds_denominator": 34081,
+      "anchor": true
+    },
+    {
+      "id": "bowman-prospect-mega-autographs-base",
+      "kind": "estimate",
+      "setType": "Auto",
+      "name": "Bowman Prospect Mega Autographs",
+      "subjects": 38,
+      "odds_denominator": 28,
+      "printRun": 335
+    },
+    {
+      "id": "bowman-prospect-mega-autographs-purple-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Bowman Prospect Mega Autographs \u2014 Purple Mojo Refractor",
+      "subjects": 38,
+      "serial_limit": 199,
+      "odds_denominator": 48,
+      "anchor": true
+    },
+    {
+      "id": "bowman-prospect-mega-autographs-blue-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Bowman Prospect Mega Autographs \u2014 Blue Mojo Refractor",
+      "subjects": 38,
+      "serial_limit": 150,
+      "odds_denominator": 64,
+      "anchor": true
+    },
+    {
+      "id": "bowman-prospect-mega-autographs-green-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Bowman Prospect Mega Autographs \u2014 Green Mojo Refractor",
+      "subjects": 38,
+      "serial_limit": 99,
+      "odds_denominator": 87,
+      "anchor": false,
+      "anchor_note": "Excluded: implies 8% fewer packs than the other 30 anchors (possible odds/serial typo)."
+    },
+    {
+      "id": "bowman-prospect-mega-autographs-gold-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Bowman Prospect Mega Autographs \u2014 Gold Mojo Refractor",
+      "subjects": 38,
+      "serial_limit": 50,
+      "odds_denominator": 184,
+      "anchor": true
+    },
+    {
+      "id": "bowman-prospect-mega-autographs-orange-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Bowman Prospect Mega Autographs \u2014 Orange Mojo Refractor",
+      "subjects": 38,
+      "serial_limit": 25,
+      "odds_denominator": 365,
+      "anchor": true
+    },
+    {
+      "id": "bowman-prospect-mega-autographs-black-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Bowman Prospect Mega Autographs \u2014 Black Mojo Refractor",
+      "subjects": 38,
+      "serial_limit": 10,
+      "odds_denominator": 912,
+      "anchor": true
+    },
+    {
+      "id": "bowman-prospect-mega-autographs-red-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Bowman Prospect Mega Autographs \u2014 Red Mojo Refractor",
+      "subjects": 38,
+      "serial_limit": 5,
+      "odds_denominator": 1813,
+      "anchor": true
+    },
+    {
+      "id": "bowman-prospect-mega-autographs-rose-gold-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Bowman Prospect Mega Autographs \u2014 Rose Gold Mojo Refractor",
+      "subjects": 38,
+      "serial_limit": 1,
+      "odds_denominator": 8969,
+      "anchor": true
+    },
+    {
+      "id": "mega-image-var-autos",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Mega Box Image Variations Autographs",
+      "subjects": 7,
+      "serial_limit": 25,
+      "odds_denominator": 1970,
+      "anchor": true
+    },
+    {
+      "id": "bowman-in-action-mojo-base",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Bowman In Action Mojo",
+      "subjects": 25,
+      "odds_denominator": 6,
+      "printRun": 2385
+    },
+    {
+      "id": "bowman-in-action-mojo-pink-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Insert",
+      "name": "Bowman In Action Mojo \u2014 Pink Mojo Refractor",
+      "subjects": 25,
+      "serial_limit": 199,
+      "odds_denominator": 72,
+      "anchor": true
+    },
+    {
+      "id": "bowman-in-action-mojo-blue-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Insert",
+      "name": "Bowman In Action Mojo \u2014 Blue Mojo Refractor",
+      "subjects": 25,
+      "serial_limit": 150,
+      "odds_denominator": 96,
+      "anchor": true
+    },
+    {
+      "id": "bowman-in-action-mojo-green-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Insert",
+      "name": "Bowman In Action Mojo \u2014 Green Mojo Refractor",
+      "subjects": 25,
+      "serial_limit": 99,
+      "odds_denominator": 145,
+      "anchor": true
+    },
+    {
+      "id": "bowman-in-action-mojo-gold-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Insert",
+      "name": "Bowman In Action Mojo \u2014 Gold Mojo Refractor",
+      "subjects": 25,
+      "serial_limit": 50,
+      "odds_denominator": 286,
+      "anchor": true
+    },
+    {
+      "id": "bowman-in-action-mojo-orange-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Insert",
+      "name": "Bowman In Action Mojo \u2014 Orange Mojo Refractor",
+      "subjects": 25,
+      "serial_limit": 25,
+      "odds_denominator": 571,
+      "anchor": true
+    },
+    {
+      "id": "bowman-in-action-mojo-red-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Insert",
+      "name": "Bowman In Action Mojo \u2014 Red Mojo Refractor",
+      "subjects": 25,
+      "serial_limit": 5,
+      "odds_denominator": 2864,
+      "anchor": true
+    },
+    {
+      "id": "bowman-in-action-mojo-rose-gold-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Insert",
+      "name": "Bowman In Action Mojo \u2014 Rose Gold Mojo Refractor",
+      "subjects": 25,
+      "serial_limit": 1,
+      "odds_denominator": 14200,
+      "anchor": true
+    },
+    {
+      "id": "prized-prospects-mojo-base",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Prized Prospects Mojo",
+      "subjects": 15,
+      "odds_denominator": 2,
+      "printRun": 11915
+    },
+    {
+      "id": "prized-prospects-mojo-pink-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Insert",
+      "name": "Prized Prospects Mojo \u2014 Pink Mojo Refractor",
+      "subjects": 15,
+      "serial_limit": 199,
+      "odds_denominator": 120,
+      "anchor": true
+    },
+    {
+      "id": "prized-prospects-mojo-blue-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Insert",
+      "name": "Prized Prospects Mojo \u2014 Blue Mojo Refractor",
+      "subjects": 15,
+      "serial_limit": 150,
+      "odds_denominator": 159,
+      "anchor": true
+    },
+    {
+      "id": "prized-prospects-mojo-green-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Insert",
+      "name": "Prized Prospects Mojo \u2014 Green Mojo Refractor",
+      "subjects": 15,
+      "serial_limit": 99,
+      "odds_denominator": 241,
+      "anchor": true
+    },
+    {
+      "id": "prized-prospects-mojo-gold-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Insert",
+      "name": "Prized Prospects Mojo \u2014 Gold Mojo Refractor",
+      "subjects": 15,
+      "serial_limit": 50,
+      "odds_denominator": 477,
+      "anchor": true
+    },
+    {
+      "id": "prized-prospects-mojo-orange-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Insert",
+      "name": "Prized Prospects Mojo \u2014 Orange Mojo Refractor",
+      "subjects": 15,
+      "serial_limit": 25,
+      "odds_denominator": 952,
+      "anchor": true
+    },
+    {
+      "id": "prized-prospects-mojo-red-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Insert",
+      "name": "Prized Prospects Mojo \u2014 Red Mojo Refractor",
+      "subjects": 15,
+      "serial_limit": 5,
+      "odds_denominator": 4734,
+      "anchor": true
+    },
+    {
+      "id": "prized-prospects-mojo-rose-gold-mojo-refractor",
+      "kind": "serial_limit",
+      "setType": "Insert",
+      "name": "Prized Prospects Mojo \u2014 Rose Gold Mojo Refractor",
+      "subjects": 15,
+      "serial_limit": 1,
+      "odds_denominator": 22720,
+      "anchor": true
+    }
+  ]
+}
