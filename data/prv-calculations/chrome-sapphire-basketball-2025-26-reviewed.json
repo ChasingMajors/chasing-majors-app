@@ -1,0 +1,465 @@
+{
+  "schema_version": 5,
+  "code": "2025_26_topps_chrome_sapphire_basketball",
+  "meta": {
+    "code": "2025_26_topps_chrome_sapphire_basketball",
+    "displayName": "2025-26 Topps Chrome Sapphire Basketball",
+    "year": "2025-26",
+    "sport": "basketball",
+    "manufacturer": "Topps",
+    "product": "Chrome Sapphire",
+    "keywords": "2025-26 Topps Chrome Sapphire Basketball, 2025 Topps Chrome Sapphire Basketball, 2026 Topps Chrome Sapphire Basketball, Topps Chrome Sapphire Basketball 2025-26, Topps Chrome Sapphire Basketball 2025, Topps Chrome Sapphire Basketball 2026, 2025-26 Topps Chrome Sapphire cards, Topps Chrome Sapphire basketball cards 2025, Topps Chrome Sapphire basketball cards 2026, Chrome Sapphire basketball cards 2025-26, Topps Sapphire basketball cards 2025-26, Sapphire basketball rookies 2025-26, Sapphire basketball autos 2025-26, Sapphire basketball parallels 2025-26, Sapphire basketball refractors 2025-26, Topps Chrome Sapphire Basketball checklist 2025-26, Topps Sapphire checklist",
+    "source_key": "2025-26"
+  },
+  "sources": {
+    "odds_source": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2025-26_Topps_Chrome_Basketball_Sapphire_Odds.pdf",
+    "serial_source": "Owner-reviewed checklist and serials",
+    "checklist_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2025-26_Topps_Chrome_Basketball_Sapphire_Checklist.pdf?v=1768338554",
+    "reviewed_date": "2026-12-01"
+  },
+  "method": {
+    "name": "single_format_anchor_estimate_v1",
+    "max_anchor_spread": 0.05,
+    "round_to": 5,
+    "assumptions": "One Hobby format (4 cards/pack, 20 packs/box, 12 boxes/case). Pack count = median of base and Sapphire Selections serial anchors with odds >= 1:20. Base Purple /15 (1:22, +18%) and all autograph parallels excluded as anchors; autograph odds imply ~1.6x more packs than base. Base Sapphire is 3 per pack (odds sheet)."
+  },
+  "format": {
+    "name": "Hobby",
+    "cards_per_pack": 4,
+    "packs_per_box": 20,
+    "boxes_per_case": 12
+  },
+  "records": [
+    {
+      "id": "base",
+      "kind": "estimate",
+      "setType": "Base",
+      "name": "Base Sapphire",
+      "subjects": 300,
+      "per_pack": 3,
+      "printRun": 835
+    },
+    {
+      "id": "base-sapphire-gold-sapphire",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Sapphire \u2014 Gold Sapphire",
+      "subjects": 300,
+      "serial_limit": 50,
+      "odds_denominator": 6,
+      "anchor": false
+    },
+    {
+      "id": "base-sapphire-orange-sapphire",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Sapphire \u2014 Orange Sapphire",
+      "subjects": 300,
+      "serial_limit": 25,
+      "odds_denominator": 12,
+      "anchor": false
+    },
+    {
+      "id": "base-sapphire-black-sapphire",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Sapphire \u2014 Black Sapphire",
+      "subjects": 300,
+      "serial_limit": 10,
+      "odds_denominator": 28,
+      "anchor": true
+    },
+    {
+      "id": "base-sapphire-red-sapphire",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Sapphire \u2014 Red Sapphire",
+      "subjects": 300,
+      "serial_limit": 5,
+      "odds_denominator": 56,
+      "anchor": true
+    },
+    {
+      "id": "base-sapphire-padparadscha-sapphire",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Sapphire \u2014 Padparadscha Sapphire",
+      "subjects": 300,
+      "serial_limit": 1,
+      "odds_denominator": 278,
+      "anchor": true
+    },
+    {
+      "id": "base-sapphire-purple-sapphire",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base Sapphire \u2014 Purple Sapphire",
+      "subjects": 300,
+      "serial_limit": 15,
+      "odds_denominator": 22,
+      "anchor": false
+    },
+    {
+      "id": "infinite",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Infinite Sapphire",
+      "subjects": 20,
+      "odds_denominator": 160,
+      "printRun": 25
+    },
+    {
+      "id": "selections",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Sapphire Selections",
+      "subjects": 20,
+      "odds_denominator": 11,
+      "printRun": 380
+    },
+    {
+      "id": "sapphire-selections-gold-sapphire",
+      "kind": "serial_limit",
+      "setType": "Insert",
+      "name": "Sapphire Selections \u2014 Gold Sapphire",
+      "subjects": 20,
+      "serial_limit": 50,
+      "odds_denominator": 84,
+      "anchor": true
+    },
+    {
+      "id": "sapphire-selections-orange-sapphire",
+      "kind": "serial_limit",
+      "setType": "Insert",
+      "name": "Sapphire Selections \u2014 Orange Sapphire",
+      "subjects": 20,
+      "serial_limit": 25,
+      "odds_denominator": 167,
+      "anchor": true
+    },
+    {
+      "id": "sapphire-selections-red-sapphire",
+      "kind": "serial_limit",
+      "setType": "Insert",
+      "name": "Sapphire Selections \u2014 Red Sapphire",
+      "subjects": 20,
+      "serial_limit": 5,
+      "odds_denominator": 833,
+      "anchor": true
+    },
+    {
+      "id": "sapphire-selections-superfractor",
+      "kind": "serial_limit",
+      "setType": "Insert",
+      "name": "Sapphire Selections \u2014 SuperFractor",
+      "subjects": 20,
+      "serial_limit": 1,
+      "odds_denominator": 4040,
+      "anchor": true
+    },
+    {
+      "id": "topps-chrome-autographs-sapphire-gold-sapphire",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Topps Chrome Autographs Sapphire \u2014 Gold Sapphire",
+      "subjects": 26,
+      "serial_limit": 50,
+      "odds_denominator": 108,
+      "anchor": false
+    },
+    {
+      "id": "topps-chrome-autographs-sapphire-orange-sapphire",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Topps Chrome Autographs Sapphire \u2014 Orange Sapphire",
+      "subjects": 26,
+      "serial_limit": 25,
+      "odds_denominator": 216,
+      "anchor": false
+    },
+    {
+      "id": "topps-chrome-autographs-sapphire-black-sapphire",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Topps Chrome Autographs Sapphire \u2014 Black Sapphire",
+      "subjects": 26,
+      "serial_limit": 10,
+      "odds_denominator": 539,
+      "anchor": false
+    },
+    {
+      "id": "topps-chrome-autographs-sapphire-red-sapphire",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Topps Chrome Autographs Sapphire \u2014 Red Sapphire",
+      "subjects": 26,
+      "serial_limit": 5,
+      "odds_denominator": 1078,
+      "anchor": false
+    },
+    {
+      "id": "topps-chrome-autographs-sapphire-padparadscha-sapphire",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Topps Chrome Autographs Sapphire \u2014 Padparadscha Sapphire",
+      "subjects": 26,
+      "serial_limit": 1,
+      "odds_denominator": 5387,
+      "anchor": false
+    },
+    {
+      "id": "topps-chrome-autograph-rookies-sapphire-gold-sapphire",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Topps Chrome Autograph Rookies Sapphire \u2014 Gold Sapphire",
+      "subjects": 40,
+      "serial_limit": 50,
+      "odds_denominator": 68,
+      "anchor": false
+    },
+    {
+      "id": "topps-chrome-autograph-rookies-sapphire-orange-sapphire",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Topps Chrome Autograph Rookies Sapphire \u2014 Orange Sapphire",
+      "subjects": 40,
+      "serial_limit": 25,
+      "odds_denominator": 135,
+      "anchor": false
+    },
+    {
+      "id": "topps-chrome-autograph-rookies-sapphire-black-sapphire",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Topps Chrome Autograph Rookies Sapphire \u2014 Black Sapphire",
+      "subjects": 40,
+      "serial_limit": 10,
+      "odds_denominator": 337,
+      "anchor": false
+    },
+    {
+      "id": "topps-chrome-autograph-rookies-sapphire-red-sapphire",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Topps Chrome Autograph Rookies Sapphire \u2014 Red Sapphire",
+      "subjects": 40,
+      "serial_limit": 5,
+      "odds_denominator": 674,
+      "anchor": false
+    },
+    {
+      "id": "topps-chrome-autograph-rookies-sapphire-padparadscha-sapphire",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Topps Chrome Autograph Rookies Sapphire \u2014 Padparadscha Sapphire",
+      "subjects": 40,
+      "serial_limit": 1,
+      "odds_denominator": 3367,
+      "anchor": false
+    },
+    {
+      "id": "next-stop-signatures-sapphire-gold-sapphire",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Next Stop Signatures Sapphire \u2014 Gold Sapphire",
+      "subjects": 30,
+      "serial_limit": 50,
+      "odds_denominator": 90,
+      "anchor": false
+    },
+    {
+      "id": "next-stop-signatures-sapphire-orange-sapphire",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Next Stop Signatures Sapphire \u2014 Orange Sapphire",
+      "subjects": 30,
+      "serial_limit": 25,
+      "odds_denominator": 180,
+      "anchor": false
+    },
+    {
+      "id": "next-stop-signatures-sapphire-black-sapphire",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Next Stop Signatures Sapphire \u2014 Black Sapphire",
+      "subjects": 30,
+      "serial_limit": 10,
+      "odds_denominator": 449,
+      "anchor": false
+    },
+    {
+      "id": "next-stop-signatures-sapphire-red-sapphire",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Next Stop Signatures Sapphire \u2014 Red Sapphire",
+      "subjects": 30,
+      "serial_limit": 5,
+      "odds_denominator": 898,
+      "anchor": false
+    },
+    {
+      "id": "next-stop-signatures-sapphire-padparadscha-sapphire",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Next Stop Signatures Sapphire \u2014 Padparadscha Sapphire",
+      "subjects": 30,
+      "serial_limit": 1,
+      "odds_denominator": 4489,
+      "anchor": false
+    },
+    {
+      "id": "signature-style-sapphire-gold-sapphire",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Signature Style Sapphire \u2014 Gold Sapphire",
+      "subjects": 37,
+      "serial_limit": 50,
+      "odds_denominator": 213,
+      "anchor": false
+    },
+    {
+      "id": "signature-style-sapphire-orange-sapphire",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Signature Style Sapphire \u2014 Orange Sapphire",
+      "subjects": 37,
+      "serial_limit": 25,
+      "odds_denominator": 135,
+      "anchor": false
+    },
+    {
+      "id": "signature-style-sapphire-black-sapphire",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Signature Style Sapphire \u2014 Black Sapphire",
+      "subjects": 37,
+      "serial_limit": 10,
+      "odds_denominator": 337,
+      "anchor": false
+    },
+    {
+      "id": "signature-style-sapphire-red-sapphire",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Signature Style Sapphire \u2014 Red Sapphire",
+      "subjects": 37,
+      "serial_limit": 5,
+      "odds_denominator": 674,
+      "anchor": false
+    },
+    {
+      "id": "signature-style-sapphire-padparadscha-sapphire",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Signature Style Sapphire \u2014 Padparadscha Sapphire",
+      "subjects": 37,
+      "serial_limit": 1,
+      "odds_denominator": 3367,
+      "anchor": false
+    },
+    {
+      "id": "sky-write-signatures-sapphire-gold-sapphire",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Sky-Write Signatures Sapphire \u2014 Gold Sapphire",
+      "subjects": 33,
+      "serial_limit": 50,
+      "odds_denominator": 77,
+      "anchor": false
+    },
+    {
+      "id": "sky-write-signatures-sapphire-orange-sapphire",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Sky-Write Signatures Sapphire \u2014 Orange Sapphire",
+      "subjects": 33,
+      "serial_limit": 25,
+      "odds_denominator": 154,
+      "anchor": false
+    },
+    {
+      "id": "sky-write-signatures-sapphire-black-sapphire",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Sky-Write Signatures Sapphire \u2014 Black Sapphire",
+      "subjects": 33,
+      "serial_limit": 10,
+      "odds_denominator": 385,
+      "anchor": false
+    },
+    {
+      "id": "sky-write-signatures-sapphire-red-sapphire",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Sky-Write Signatures Sapphire \u2014 Red Sapphire",
+      "subjects": 33,
+      "serial_limit": 5,
+      "odds_denominator": 770,
+      "anchor": false
+    },
+    {
+      "id": "sky-write-signatures-sapphire-padparadscha-sapphire",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Sky-Write Signatures Sapphire \u2014 Padparadscha Sapphire",
+      "subjects": 33,
+      "serial_limit": 1,
+      "odds_denominator": 3848,
+      "anchor": false
+    },
+    {
+      "id": "topps-autograph-issue-rookies-sapphire-gold-sapphire",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Topps Autograph Issue Rookies Sapphire \u2014 Gold Sapphire",
+      "subjects": 30,
+      "serial_limit": 50,
+      "odds_denominator": 90,
+      "anchor": false
+    },
+    {
+      "id": "topps-autograph-issue-rookies-sapphire-orange-sapphire",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Topps Autograph Issue Rookies Sapphire \u2014 Orange Sapphire",
+      "subjects": 30,
+      "serial_limit": 25,
+      "odds_denominator": 180,
+      "anchor": false
+    },
+    {
+      "id": "topps-autograph-issue-rookies-sapphire-black-sapphire",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Topps Autograph Issue Rookies Sapphire \u2014 Black Sapphire",
+      "subjects": 30,
+      "serial_limit": 10,
+      "odds_denominator": 449,
+      "anchor": false
+    },
+    {
+      "id": "topps-autograph-issue-rookies-sapphire-red-sapphire",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Topps Autograph Issue Rookies Sapphire \u2014 Red Sapphire",
+      "subjects": 30,
+      "serial_limit": 5,
+      "odds_denominator": 898,
+      "anchor": false
+    },
+    {
+      "id": "topps-autograph-issue-rookies-sapphire-padparadscha-sapphire",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Topps Autograph Issue Rookies Sapphire \u2014 Padparadscha Sapphire",
+      "subjects": 30,
+      "serial_limit": 1,
+      "odds_denominator": 4489,
+      "anchor": false
+    }
+  ],
+  "replaces_source": {
+    "reason": "Owner-reviewed full checklist and box odds; base estimate recomputed from serial anchors (legacy 950 inconsistent with the same rows 25 and 380).",
+    "source_fingerprint": "5c451629a173976695ca4b1a54b7df1709ce7ab57c80e749f6b0a4476ef938f2"
+  }
+}
