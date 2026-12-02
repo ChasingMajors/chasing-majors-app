@@ -1,0 +1,362 @@
+{
+  "schema_version": 3,
+  "code": "2025_topps_dynasty_baseball",
+  "meta": {
+    "code": "2025_topps_dynasty_baseball",
+    "displayName": "2025 Topps Dynasty Baseball",
+    "year": "2025",
+    "sport": "baseball",
+    "manufacturer": "Topps",
+    "product": "Dynasty",
+    "keywords": "2025 Topps Dynasty Baseball, 2025 Topps Dynasty Baseball checklist, 2025 Topps Dynasty Baseball cards, 2025 Topps Dynasty Baseball parallels, 2025 Topps Dynasty Baseball autographs, Topps Dynasty baseball, Dynasty baseball checklist",
+    "source_key": "2025"
+  },
+  "sources": {
+    "odds_url": "https://www.topps.com/pages/checklists",
+    "checklist_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/CheckList_25TDBB.pdf?v=1779119079",
+    "serial_reference_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/CheckList_25TDBB.pdf?v=1779119079",
+    "reviewed_date": "2026-12-01"
+  },
+  "method": {
+    "name": "reviewed_serial_limits_v1",
+    "assumptions": "Owner-reviewed serial ceilings and Hobby box odds; checklist counts from the official Topps checklist. Every card is serial-numbered, so no production estimates."
+  },
+  "records": [
+    {
+      "id": "dyn-1",
+      "name": "Dynasty Autograph Patch",
+      "subjects": 617,
+      "category": "Autographs",
+      "serial_limit": 10,
+      "odds_label": "Dynasty Autograph Patch",
+      "odds_denominator": null,
+      "page": null
+    },
+    {
+      "id": "dyn-2",
+      "name": "Dynasty Autograph Patch \u2014 Silver",
+      "subjects": 617,
+      "category": "Autographs",
+      "serial_limit": 5,
+      "odds_label": "Dynasty Autograph Patch Silver",
+      "odds_denominator": 6,
+      "page": null
+    },
+    {
+      "id": "dyn-3",
+      "name": "Dynasty Autograph Patch \u2014 Gold",
+      "subjects": 617,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "Dynasty Autograph Patch Gold",
+      "odds_denominator": 27,
+      "page": null
+    },
+    {
+      "id": "dyn-4",
+      "name": "Dynasty Autograph Patch Design B",
+      "subjects": 318,
+      "category": "Autographs",
+      "serial_limit": 10,
+      "odds_label": "Dynasty Autograph Patch Design B",
+      "odds_denominator": null,
+      "page": null
+    },
+    {
+      "id": "dyn-5",
+      "name": "Dynasty Autograph Patch Design B \u2014 Silver",
+      "subjects": 318,
+      "category": "Autographs",
+      "serial_limit": 5,
+      "odds_label": "Dynasty Autograph Patch Design B Silver",
+      "odds_denominator": 11,
+      "page": null
+    },
+    {
+      "id": "dyn-6",
+      "name": "Dynasty Autograph Patch Design B \u2014 Gold",
+      "subjects": 318,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "Dynasty Autograph Patch Design B Gold",
+      "odds_denominator": 52,
+      "page": null
+    },
+    {
+      "id": "dyn-7",
+      "name": "Dynasty Autographed Batting Glove",
+      "subjects": 40,
+      "category": "Autographs",
+      "serial_limit": 5,
+      "odds_label": "Dynasty Autographed Batting Glove",
+      "odds_denominator": 83,
+      "page": null
+    },
+    {
+      "id": "dyn-8",
+      "name": "Dynasty Autograph Batting Glove Jumbo Logo Variation",
+      "subjects": 39,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "Dynasty Autograph Batting Glove Jumbo Logo Variation",
+      "odds_denominator": 423,
+      "page": null
+    },
+    {
+      "id": "dyn-9",
+      "name": "Dynasty Autographed Dual Relics",
+      "subjects": 47,
+      "category": "Autographs",
+      "serial_limit": 5,
+      "odds_label": "Dynasty Autographed Dual Relics",
+      "odds_denominator": null,
+      "page": null
+    },
+    {
+      "id": "dyn-10",
+      "name": "Dynasty Autographed Dual Relics \u2014 Gold",
+      "subjects": 47,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "Dynasty Autographed Dual Relics Gold",
+      "odds_denominator": 348,
+      "page": null
+    },
+    {
+      "id": "dyn-11",
+      "name": "Dynasty Autographed Jumbo Patch",
+      "subjects": 43,
+      "category": "Autographs",
+      "serial_limit": 10,
+      "odds_label": "Dynasty Autographed Jumbo Patch",
+      "odds_denominator": null,
+      "page": null
+    },
+    {
+      "id": "dyn-12",
+      "name": "Dynasty Autographed Jumbo Patch \u2014 Gold",
+      "subjects": 43,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "Dynasty Autographed Jumbo Patch Gold",
+      "odds_denominator": 382,
+      "page": null
+    },
+    {
+      "id": "dyn-13",
+      "name": "Dynasty Autographed MLB Logo Patch",
+      "subjects": 87,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "Dynasty Autographed MLB Logo Patch",
+      "odds_denominator": null,
+      "page": null
+    },
+    {
+      "id": "dyn-14",
+      "name": "Dynasty Autographed Special Event Baseball Leather",
+      "subjects": 36,
+      "category": "Autographs",
+      "serial_limit": 5,
+      "odds_label": "Dynasty Autographed Special Event Baseball Leather",
+      "odds_denominator": null,
+      "page": null
+    },
+    {
+      "id": "dyn-15",
+      "name": "Dynasty Autographed Special Event Baseball Leather \u2014 Gold Jumbo Variation",
+      "subjects": 36,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "Dynasty Autographed Special Event Baseball Leather Gold Jumbo Variation",
+      "odds_denominator": 472,
+      "page": null
+    },
+    {
+      "id": "dyn-16",
+      "name": "Dynasty Dual Autographed Batting Glove",
+      "subjects": 12,
+      "category": "Autographs",
+      "serial_limit": 5,
+      "odds_label": "Dynasty Dual Autographed Batting Glove",
+      "odds_denominator": null,
+      "page": null
+    },
+    {
+      "id": "dyn-17",
+      "name": "Dynasty Dual Autographed Batting Glove \u2014 Gold",
+      "subjects": 12,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "Dynasty Dual Autographed Batting Glove Gold",
+      "odds_denominator": 2674,
+      "page": null
+    },
+    {
+      "id": "dyn-18",
+      "name": "Dynasty Dual Autographed MLB Logo Patch",
+      "subjects": 50,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "Dynasty Dual Autographed MLB Logo Patch",
+      "odds_denominator": null,
+      "page": null
+    },
+    {
+      "id": "dyn-19",
+      "name": "Dynasty Dual Autographed Patch",
+      "subjects": 56,
+      "category": "Autographs",
+      "serial_limit": 5,
+      "odds_label": "Dynasty Dual Autographed Patch",
+      "odds_denominator": null,
+      "page": null
+    },
+    {
+      "id": "dyn-20",
+      "name": "Dynasty Dual Autographed Patch \u2014 Gold",
+      "subjects": 56,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "Dynasty Dual Autographed Patch Gold",
+      "odds_denominator": 595,
+      "page": null
+    },
+    {
+      "id": "dyn-21",
+      "name": "Dynasty On This Day Autographed Patch",
+      "subjects": 19,
+      "category": "Autographs",
+      "serial_limit": 5,
+      "odds_label": "Dynasty On This Day Autographed Patch",
+      "odds_denominator": null,
+      "page": null
+    },
+    {
+      "id": "dyn-22",
+      "name": "Dynasty On This Day Autographed Patch \u2014 Gold",
+      "subjects": 19,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "Dynasty On This Day Autographed Patch Gold",
+      "odds_denominator": 845,
+      "page": null
+    },
+    {
+      "id": "dyn-23",
+      "name": "Dynasty Special Event Autographed Patch",
+      "subjects": 11,
+      "category": "Autographs",
+      "serial_limit": 5,
+      "odds_label": "Dynasty Special Event Autographed Patch",
+      "odds_denominator": null,
+      "page": null
+    },
+    {
+      "id": "dyn-24",
+      "name": "Dynasty Special Event Autographed Patch \u2014 Gold",
+      "subjects": 11,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "Dynasty Special Event Autographed Patch Gold",
+      "odds_denominator": 1459,
+      "page": null
+    },
+    {
+      "id": "dyn-25",
+      "name": "Dynasty Sponsor Patch Autograph",
+      "subjects": 43,
+      "category": "Autographs",
+      "serial_limit": 5,
+      "odds_label": "Dynasty Sponsor Patch Autograph",
+      "odds_denominator": null,
+      "page": null
+    },
+    {
+      "id": "dyn-26",
+      "name": "Dynasty Sponsor Patch Autograph \u2014 Gold",
+      "subjects": 43,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "Dynasty Sponsor Patch Autograph Gold",
+      "odds_denominator": 382,
+      "page": null
+    },
+    {
+      "id": "dyn-27",
+      "name": "Dynasty Triple Autographed Patch",
+      "subjects": 39,
+      "category": "Autographs",
+      "serial_limit": 5,
+      "odds_label": "Dynasty Triple Autographed Patch",
+      "odds_denominator": null,
+      "page": null
+    },
+    {
+      "id": "dyn-28",
+      "name": "Dynasty Triple Autographed Patch \u2014 Gold",
+      "subjects": 39,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "Dynasty Triple Autographed Patch Gold",
+      "odds_denominator": 1234,
+      "page": null
+    },
+    {
+      "id": "dyn-29",
+      "name": "Dynasty Cut Signatures",
+      "subjects": 67,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "Dynasty Cut Signatures",
+      "odds_denominator": null,
+      "page": null
+    },
+    {
+      "id": "dyn-30",
+      "name": "Dynasty Dual Relic Cut Signatures",
+      "subjects": 5,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "Dynasty Dual Relic Cut Signatures",
+      "odds_denominator": null,
+      "page": null
+    },
+    {
+      "id": "dyn-31",
+      "name": "Dynasty Dual Autographs Cut Signatures",
+      "subjects": 16,
+      "category": "Autographs",
+      "serial_limit": 1,
+      "odds_label": "Dynasty Dual Autographs Cut Signatures",
+      "odds_denominator": null,
+      "page": null
+    }
+  ],
+  "checklist_counts": {
+    "Dynasty Autograph Patch": 617,
+    "Dynasty Autograph Patch Design B": 318,
+    "Dynasty Autographed Batting Glove": 40,
+    "Dynasty Autograph Batting Glove Jumbo Logo Variation": 39,
+    "Dynasty Autographed Dual Relics": 47,
+    "Dynasty Autographed Jumbo Patch": 43,
+    "Dynasty Autographed MLB Logo Patch": 87,
+    "Dynasty Autographed Special Event Baseball Leather": 36,
+    "Dynasty Dual Autographed Batting Glove": 12,
+    "Dynasty Dual Autographed MLB Logo Patch": 50,
+    "Dynasty Dual Autographed Patch": 56,
+    "Dynasty On This Day Autographed Patch": 19,
+    "Dynasty Special Event Autographed Patch": 11,
+    "Dynasty Sponsor Patch Autograph": 43,
+    "Dynasty Triple Autographed Patch": 39,
+    "Dynasty Cut Signatures": 67,
+    "Dynasty Dual Relic Cut Signatures": 5,
+    "Dynasty Dual Autographs Cut Signatures": 16
+  },
+  "withheld": [
+    {
+      "group": "Batting Glove Wrist Strap 1/1 (1:412)",
+      "reason": "Subject count not separately listed in the checklist."
+    }
+  ]
+}
