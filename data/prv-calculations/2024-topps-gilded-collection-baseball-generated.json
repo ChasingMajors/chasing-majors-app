@@ -1,0 +1,172 @@
+{
+  "schema_version": 5,
+  "code": "2024_Topps_Gilded_Collection_Baseball",
+  "meta": {
+    "code": "2024_Topps_Gilded_Collection_Baseball",
+    "displayName": "2024 Topps Gilded Collection Baseball",
+    "year": "2024",
+    "sport": "baseball",
+    "manufacturer": "Topps",
+    "product": "Gilded Collection",
+    "keywords": "2024 Topps Gilded Collection Baseball, 2024 Topps Gilded Collection, 2024 Topps Gilded Baseball, 2024 Gilded Collection Baseball, 2024 Topps Gilded cards, 24 Topps Gilded Collection Baseball, 24 Topps Gilded Baseball, Topps Gilded Collection Baseball 2024, Topps Gilded Collection 2024, Topps Gilded Baseball 2024, Gilded Collection Baseball cards, Gilded Baseball cards, Topps Gilded Collection Baseball, Topps Gilded Collection, Topps Gilded Baseball, Topps Gilded checklist, Gilded Collection checklist, 2024 Topps Gilded checklist",
+    "source_key": "2024"
+  },
+  "sources": {
+    "odds_source": "Topps odds PDF 2024ToppsGildedCollectionBaseballOdds.pdf, HOBBY column",
+    "serial_source": "CV checklist parallels (serial_no)",
+    "checklist_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2024ToppsGildedCollectionBaseballOdds.pdf",
+    "reviewed_date": "2026-12-01",
+    "generated_by": "hermes-prv-generator-v1"
+  },
+  "method": {
+    "name": "single_format_anchor_estimate_v1",
+    "max_anchor_spread": 0.05,
+    "round_to": 5,
+    "assumptions": "HOBBY pack count = median of 5 serial anchors exclusive to HOBBY in non-hit sets. Only HOBBY-exclusive unnumbered parallels are estimated. Parallels shared with other formats are published as serial rows only; hit sets are never anchors or estimates. Excluded anchors: none."
+  },
+  "format": {
+    "name": "Hobby"
+  },
+  "records": [
+    {
+      "id": "gold-storm-superfractor",
+      "setType": "Insert",
+      "name": "Gold Storm — SuperFractor",
+      "subjects": 25,
+      "odds_denominator": 542,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "topps-gallery-of-gold-autographs-emerald",
+      "setType": "Auto",
+      "name": "Topps Gallery of Gold Autographs — Emerald",
+      "subjects": 45,
+      "odds_denominator": 13,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": false
+    },
+    {
+      "id": "topps-gallery-of-gold-autographs-onyx",
+      "setType": "Auto",
+      "name": "Topps Gallery of Gold Autographs — Onyx",
+      "subjects": 45,
+      "odds_denominator": 31,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": false
+    },
+    {
+      "id": "topps-gallery-of-gold-autographs-ruby",
+      "setType": "Auto",
+      "name": "Topps Gallery of Gold Autographs — Ruby",
+      "subjects": 45,
+      "odds_denominator": 63,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": false
+    },
+    {
+      "id": "topps-gallery-of-gold-autographs-platinum",
+      "setType": "Auto",
+      "name": "Topps Gallery of Gold Autographs — Platinum",
+      "subjects": 45,
+      "odds_denominator": 301,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "gilded-champions-emerald",
+      "setType": "Parallel",
+      "name": "Gilded Champions — Emerald",
+      "subjects": 34,
+      "odds_denominator": 17,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "gilded-champions-onyx",
+      "setType": "Parallel",
+      "name": "Gilded Champions — Onyx",
+      "subjects": 34,
+      "odds_denominator": 41,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": true
+    },
+    {
+      "id": "gilded-champions-ruby",
+      "setType": "Parallel",
+      "name": "Gilded Champions — Ruby",
+      "subjects": 34,
+      "odds_denominator": 82,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "gilded-champions-platinum",
+      "setType": "Parallel",
+      "name": "Gilded Champions — Platinum",
+      "subjects": 34,
+      "odds_denominator": 398,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "topps-chrome-gold-autographs-yellow-gold",
+      "setType": "Auto",
+      "name": "Topps Chrome Gold Autographs — Yellow/Gold",
+      "subjects": 67,
+      "odds_denominator": 4,
+      "kind": "serial_limit",
+      "serial_limit": 75,
+      "anchor": false
+    },
+    {
+      "id": "topps-chrome-gold-autographs-blue-gold",
+      "setType": "Auto",
+      "name": "Topps Chrome Gold Autographs — Blue/Gold",
+      "subjects": 67,
+      "odds_denominator": 5,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": false
+    },
+    {
+      "id": "topps-chrome-gold-autographs-rose-gold-gold",
+      "setType": "Auto",
+      "name": "Topps Chrome Gold Autographs — Rose Gold/Gold",
+      "subjects": 67,
+      "odds_denominator": 9,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": false
+    },
+    {
+      "id": "topps-chrome-gold-autographs-red-gold",
+      "setType": "Auto",
+      "name": "Topps Chrome Gold Autographs — Red/Gold",
+      "subjects": 67,
+      "odds_denominator": 42,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": false
+    },
+    {
+      "id": "topps-chrome-gold-autographs-superfractor",
+      "setType": "Auto",
+      "name": "Topps Chrome Gold Autographs — SuperFractor",
+      "subjects": 67,
+      "odds_denominator": 209,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    }
+  ]
+}

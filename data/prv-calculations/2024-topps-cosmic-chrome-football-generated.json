@@ -1,0 +1,132 @@
+{
+  "schema_version": 5,
+  "code": "2024-topps-cosmic-chrome-football",
+  "meta": {
+    "code": "2024-topps-cosmic-chrome-football",
+    "displayName": "2024 Topps Cosmic Chrome Football",
+    "year": "2024",
+    "sport": "football",
+    "manufacturer": "Topps",
+    "product": "Cosmic Chrome",
+    "keywords": "2024 Topps Cosmic Chrome Football, Topps Cosmic Chrome Football 2024, 2024 Topps Cosmic Chrome NFL cards, Topps Cosmic Chrome football cards 2024, 2024 Topps Cosmic Chrome cards, Cosmic Chrome football cards 2024, Topps Cosmic Chrome hobby box 2024, Topps Cosmic Chrome football box 2024, Topps Cosmic Chrome rookies 2024, Topps Cosmic Chrome rookie cards 2024, Topps Cosmic Chrome autos 2024, Topps Cosmic Chrome autographs 2024, Topps Cosmic Chrome parallels 2024, Topps Cosmic Chrome refractors 2024, Cosmic Chrome orbit parallels 2024, Topps Cosmic Chrome inserts 2024, Topps Cosmic Chrome Football checklist 2024, Cosmic Chrome checklist",
+    "source_key": "2024"
+  },
+  "sources": {
+    "odds_source": "Topps odds PDF 2024_Topps_Cosmic_Chrome_Football_Odds.pdf, HOBBY column",
+    "serial_source": "SuperFractor 1/1; other serials from prior year None",
+    "checklist_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/NFL2405-2024ToppsCosmicChromeChecklist_V2.pdf?v=1744134769",
+    "reviewed_date": "2026-12-01",
+    "generated_by": "hermes-prv-generator-v1"
+  },
+  "method": {
+    "name": "single_format_anchor_estimate_v1",
+    "max_anchor_spread": 0.05,
+    "round_to": 5,
+    "assumptions": "HOBBY pack count = median of 5 serial anchors exclusive to HOBBY in non-hit sets. Only HOBBY-exclusive unnumbered parallels are estimated. Parallels shared with other formats are published as serial rows only; hit sets are never anchors or estimates. Excluded anchors: star-clusters-superfractor."
+  },
+  "format": {
+    "name": "Hobby"
+  },
+  "records": [
+    {
+      "id": "base-superfractor",
+      "setType": "Parallel",
+      "name": "Base — Superfractor",
+      "subjects": 100,
+      "odds_denominator": 7288,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "base-rookies-superfractor",
+      "setType": "Parallel",
+      "name": "Base — Rookies Superfractor",
+      "subjects": 100,
+      "odds_denominator": 7288,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "galaxy-greats-superfractor",
+      "setType": "Insert",
+      "name": "Galaxy Greats — Superfractor",
+      "subjects": 35,
+      "odds_denominator": 20578,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "star-command-superfractor",
+      "setType": "Insert",
+      "name": "Star Command — Superfractor",
+      "subjects": 25,
+      "odds_denominator": 29152,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "launched-into-orbit-superfractor",
+      "setType": "Insert",
+      "name": "Launched Into Orbit — Superfractor",
+      "subjects": 25,
+      "odds_denominator": 29152,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "star-clusters-superfractor",
+      "setType": "Insert",
+      "name": "Star Clusters — Superfractor",
+      "subjects": 7,
+      "odds_denominator": 49975,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "cosmic-chrome-autograph-variation-refractor-superfractor",
+      "setType": "Auto",
+      "name": "Cosmic Chrome Autograph Variation — Refractor Superfractor",
+      "subjects": 88,
+      "odds_denominator": 18910,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "milky-way-marks-refractor-superfractor",
+      "setType": "Auto",
+      "name": "Milky Way Marks — Refractor Superfractor",
+      "subjects": 34,
+      "odds_denominator": 53819,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "equinox-autographs-refractor-superfractor",
+      "setType": "Auto",
+      "name": "Equinox Autographs — Refractor Superfractor",
+      "subjects": 32,
+      "odds_denominator": 53819,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "first-flight-signatures-refractor-superfractor",
+      "setType": "Auto",
+      "name": "First Flight Signatures — Refractor Superfractor",
+      "subjects": 29,
+      "odds_denominator": 58304,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    }
+  ]
+}

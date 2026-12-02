@@ -1,0 +1,347 @@
+{
+  "schema_version": 5,
+  "code": "2024-25_Topps_G-League_basketball",
+  "meta": {
+    "code": "2024-25_Topps_G-League_basketball",
+    "displayName": "2024-25 Topps G-League Basketball",
+    "year": "2024-25",
+    "sport": "basketball",
+    "manufacturer": "Topps",
+    "product": "G-League",
+    "keywords": "2024-25 Topps G-League Basketball, 2024-25 Topps G League Basketball, 2024-25 Topps GLeague Basketball, 2024-25 G-League Basketball cards, 2024-25 Topps G-League cards, 24-25 Topps G-League Basketball, 24-25 G-League Basketball, Topps G-League Basketball 2024-25, Topps G League Basketball 2024-25, G-League Basketball cards, G League Basketball cards, Topps G-League Basketball, Topps G League, G-League NBA cards, Topps G-League basketball cards, Topps G-League Basketball checklist, G-League checklist, 2024-25 Topps G-League checklist",
+    "source_key": "2024-25"
+  },
+  "sources": {
+    "odds_source": "Topps odds PDF 2024_25ToppsG-LeagueBasketballOdds.pdf, HOBBY column",
+    "serial_source": "CV checklist parallels (serial_no)",
+    "checklist_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2025G-LeagueCheckList_25GLBK_VERSION3.pdf?v=1750108035",
+    "reviewed_date": "2026-12-01",
+    "generated_by": "hermes-prv-generator-v1"
+  },
+  "method": {
+    "name": "single_format_anchor_estimate_v1",
+    "max_anchor_spread": 0.05,
+    "round_to": 5,
+    "assumptions": "HOBBY pack count = median of 22 serial anchors exclusive to HOBBY in non-hit sets. Only HOBBY-exclusive unnumbered parallels are estimated. Parallels shared with other formats are published as serial rows only; hit sets are never anchors or estimates. Excluded anchors: base-orange, marksman-platinum, take-it-to-the-rack-platinum, ankle-breaker-platinum, team-logo-platinum."
+  },
+  "format": {
+    "name": "Hobby"
+  },
+  "records": [
+    {
+      "id": "base-blue",
+      "setType": "Parallel",
+      "name": "Base — Blue",
+      "subjects": 100,
+      "odds_denominator": 3,
+      "kind": "estimate",
+      "printRun": 320
+    },
+    {
+      "id": "base-bronze",
+      "setType": "Parallel",
+      "name": "Base — Bronze",
+      "subjects": 100,
+      "odds_denominator": 5,
+      "kind": "serial_limit",
+      "serial_limit": 199,
+      "anchor": true
+    },
+    {
+      "id": "base-orange",
+      "setType": "Parallel",
+      "name": "Base — Orange",
+      "subjects": 100,
+      "odds_denominator": 7,
+      "kind": "serial_limit",
+      "serial_limit": 149,
+      "anchor": false
+    },
+    {
+      "id": "base-green",
+      "setType": "Parallel",
+      "name": "Base — Green",
+      "subjects": 100,
+      "odds_denominator": 10,
+      "kind": "serial_limit",
+      "serial_limit": 99,
+      "anchor": true
+    },
+    {
+      "id": "base-gold",
+      "setType": "Parallel",
+      "name": "Base — Gold",
+      "subjects": 100,
+      "odds_denominator": 19,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": true
+    },
+    {
+      "id": "base-pink",
+      "setType": "Parallel",
+      "name": "Base — Pink",
+      "subjects": 100,
+      "odds_denominator": 38,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "base-black",
+      "setType": "Parallel",
+      "name": "Base — Black",
+      "subjects": 100,
+      "odds_denominator": 95,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": true
+    },
+    {
+      "id": "base-platinum",
+      "setType": "Parallel",
+      "name": "Base — Platinum",
+      "subjects": 100,
+      "odds_denominator": 952,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "marksman-blue",
+      "setType": "Insert",
+      "name": "Marksman — Blue",
+      "subjects": 25,
+      "odds_denominator": 16,
+      "kind": "estimate",
+      "printRun": 240
+    },
+    {
+      "id": "take-it-to-the-rack-blue",
+      "setType": "Insert",
+      "name": "Take it to the Rack — Blue",
+      "subjects": 25,
+      "odds_denominator": 16,
+      "kind": "estimate",
+      "printRun": 240
+    },
+    {
+      "id": "ankle-breaker-blue",
+      "setType": "Insert",
+      "name": "Ankle Breaker — Blue",
+      "subjects": 25,
+      "odds_denominator": 16,
+      "kind": "estimate",
+      "printRun": 240
+    },
+    {
+      "id": "team-logo-blue",
+      "setType": "Insert",
+      "name": "Team Logo — Blue",
+      "subjects": 25,
+      "odds_denominator": 16,
+      "kind": "estimate",
+      "printRun": 240
+    },
+    {
+      "id": "marksman-green",
+      "setType": "Insert",
+      "name": "Marksman — Green",
+      "subjects": 25,
+      "odds_denominator": 39,
+      "kind": "serial_limit",
+      "serial_limit": 99,
+      "anchor": true
+    },
+    {
+      "id": "take-it-to-the-rack-green",
+      "setType": "Insert",
+      "name": "Take it to the Rack — Green",
+      "subjects": 25,
+      "odds_denominator": 39,
+      "kind": "serial_limit",
+      "serial_limit": 99,
+      "anchor": true
+    },
+    {
+      "id": "ankle-breaker-green",
+      "setType": "Insert",
+      "name": "Ankle Breaker — Green",
+      "subjects": 25,
+      "odds_denominator": 39,
+      "kind": "serial_limit",
+      "serial_limit": 99,
+      "anchor": true
+    },
+    {
+      "id": "team-logo-green",
+      "setType": "Insert",
+      "name": "Team Logo — Green",
+      "subjects": 25,
+      "odds_denominator": 39,
+      "kind": "serial_limit",
+      "serial_limit": 99,
+      "anchor": true
+    },
+    {
+      "id": "marksman-gold",
+      "setType": "Insert",
+      "name": "Marksman — Gold",
+      "subjects": 25,
+      "odds_denominator": 76,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": true
+    },
+    {
+      "id": "take-it-to-the-rack-gold",
+      "setType": "Insert",
+      "name": "Take it to the Rack — Gold",
+      "subjects": 25,
+      "odds_denominator": 76,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": true
+    },
+    {
+      "id": "ankle-breaker-gold",
+      "setType": "Insert",
+      "name": "Ankle Breaker — Gold",
+      "subjects": 25,
+      "odds_denominator": 76,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": true
+    },
+    {
+      "id": "team-logo-gold",
+      "setType": "Insert",
+      "name": "Team Logo — Gold",
+      "subjects": 25,
+      "odds_denominator": 76,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": true
+    },
+    {
+      "id": "marksman-pink",
+      "setType": "Insert",
+      "name": "Marksman — Pink",
+      "subjects": 25,
+      "odds_denominator": 153,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "take-it-to-the-rack-pink",
+      "setType": "Insert",
+      "name": "Take it to the Rack — Pink",
+      "subjects": 25,
+      "odds_denominator": 153,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "ankle-breaker-pink",
+      "setType": "Insert",
+      "name": "Ankle Breaker — Pink",
+      "subjects": 25,
+      "odds_denominator": 153,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "team-logo-pink",
+      "setType": "Insert",
+      "name": "Team Logo — Pink",
+      "subjects": 25,
+      "odds_denominator": 153,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "marksman-black",
+      "setType": "Insert",
+      "name": "Marksman — Black",
+      "subjects": 25,
+      "odds_denominator": 381,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": true
+    },
+    {
+      "id": "take-it-to-the-rack-black",
+      "setType": "Insert",
+      "name": "Take it to the Rack — Black",
+      "subjects": 25,
+      "odds_denominator": 381,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": true
+    },
+    {
+      "id": "ankle-breaker-black",
+      "setType": "Insert",
+      "name": "Ankle Breaker — Black",
+      "subjects": 25,
+      "odds_denominator": 381,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": true
+    },
+    {
+      "id": "team-logo-black",
+      "setType": "Insert",
+      "name": "Team Logo — Black",
+      "subjects": 25,
+      "odds_denominator": 381,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": true
+    },
+    {
+      "id": "marksman-platinum",
+      "setType": "Insert",
+      "name": "Marksman — Platinum",
+      "subjects": 25,
+      "odds_denominator": 4153,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "take-it-to-the-rack-platinum",
+      "setType": "Insert",
+      "name": "Take it to the Rack — Platinum",
+      "subjects": 25,
+      "odds_denominator": 4153,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "ankle-breaker-platinum",
+      "setType": "Insert",
+      "name": "Ankle Breaker — Platinum",
+      "subjects": 25,
+      "odds_denominator": 4153,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "team-logo-platinum",
+      "setType": "Insert",
+      "name": "Team Logo — Platinum",
+      "subjects": 25,
+      "odds_denominator": 4153,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    }
+  ]
+}

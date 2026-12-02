@@ -1,0 +1,351 @@
+{
+  "schema_version": 5,
+  "code": "2024-25_Topps_Inception_basketball",
+  "meta": {
+    "code": "2024-25_Topps_Inception_basketball",
+    "displayName": "2024-25 Topps Inception Basketball",
+    "year": "2024-25",
+    "sport": "basketball",
+    "manufacturer": "Topps",
+    "product": "Inception",
+    "keywords": "2024-25 Topps Inception Basketball, 2024-25 Topps Inception, 2024-25 Inception Basketball, 2024-25 Topps Inception cards, 24-25 Topps Inception Basketball, 24-25 Inception Basketball, Topps Inception Basketball 2024-25, Topps Inception 2024-25, Inception Basketball cards, Inception Basketball, Topps Inception Basketball, Topps Inception, Inception NBA, Topps Inception basketball cards, Topps Inception Basketball checklist, Inception checklist, 2024-25 Topps Inception checklist",
+    "source_key": "2024-25"
+  },
+  "sources": {
+    "odds_source": "Topps odds PDF 2024_25_Topps_Inception_Basketball_Odds.pdf, HOBBY column",
+    "serial_source": "CV checklist parallels (serial_no)",
+    "checklist_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2024-25_Topps_Inception_Basketball_Checklist.pdf?v=1755011938",
+    "reviewed_date": "2026-12-01",
+    "generated_by": "hermes-prv-generator-v1"
+  },
+  "method": {
+    "name": "single_format_anchor_estimate_v1",
+    "max_anchor_spread": 0.05,
+    "round_to": 5,
+    "assumptions": "HOBBY pack count = median of 4 serial anchors exclusive to HOBBY in non-hit sets. Only HOBBY-exclusive unnumbered parallels are estimated. Parallels shared with other formats are published as serial rows only; hit sets are never anchors or estimates. Excluded anchors: base-pink, base-purple, base-red."
+  },
+  "format": {
+    "name": "Hobby"
+  },
+  "records": [
+    {
+      "id": "base-green",
+      "setType": "Parallel",
+      "name": "Base — Green",
+      "subjects": 100,
+      "odds_denominator": 2,
+      "kind": "estimate",
+      "printRun": 200
+    },
+    {
+      "id": "base-purple",
+      "setType": "Parallel",
+      "name": "Base — Purple",
+      "subjects": 100,
+      "odds_denominator": 3,
+      "kind": "serial_limit",
+      "serial_limit": 150,
+      "anchor": false
+    },
+    {
+      "id": "base-pink",
+      "setType": "Parallel",
+      "name": "Base — Pink",
+      "subjects": 100,
+      "odds_denominator": 5,
+      "kind": "serial_limit",
+      "serial_limit": 99,
+      "anchor": false
+    },
+    {
+      "id": "base-red",
+      "setType": "Parallel",
+      "name": "Base — Red",
+      "subjects": 100,
+      "odds_denominator": 6,
+      "kind": "serial_limit",
+      "serial_limit": 75,
+      "anchor": false
+    },
+    {
+      "id": "base-holo-gold",
+      "setType": "Parallel",
+      "name": "Base — Holo Gold",
+      "subjects": 100,
+      "odds_denominator": 8,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": true
+    },
+    {
+      "id": "base-blue",
+      "setType": "Parallel",
+      "name": "Base — Blue",
+      "subjects": 100,
+      "odds_denominator": 16,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "base-camo",
+      "setType": "Parallel",
+      "name": "Base — Camo",
+      "subjects": 100,
+      "odds_denominator": 40,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": true
+    },
+    {
+      "id": "base-inception",
+      "setType": "Parallel",
+      "name": "Base — Inception",
+      "subjects": 100,
+      "odds_denominator": 395,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "rookie-jumbo-relic-autographs-pink",
+      "setType": "Auto",
+      "name": "Rookie Jumbo Relic Autographs — Pink",
+      "subjects": 29,
+      "odds_denominator": 17,
+      "kind": "serial_limit",
+      "serial_limit": 99,
+      "anchor": false
+    },
+    {
+      "id": "rookie-jumbo-relic-autographs-red",
+      "setType": "Auto",
+      "name": "Rookie Jumbo Relic Autographs — Red",
+      "subjects": 29,
+      "odds_denominator": 19,
+      "kind": "serial_limit",
+      "serial_limit": 75,
+      "anchor": false
+    },
+    {
+      "id": "rookie-jumbo-relic-autographs-holo-gold",
+      "setType": "Auto",
+      "name": "Rookie Jumbo Relic Autographs — Holo Gold",
+      "subjects": 29,
+      "odds_denominator": 27,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": false
+    },
+    {
+      "id": "rookie-jumbo-relic-autographs-blue",
+      "setType": "Auto",
+      "name": "Rookie Jumbo Relic Autographs — Blue",
+      "subjects": 29,
+      "odds_denominator": 58,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": false
+    },
+    {
+      "id": "rookie-jumbo-relic-autographs-camo",
+      "setType": "Auto",
+      "name": "Rookie Jumbo Relic Autographs — Camo",
+      "subjects": 29,
+      "odds_denominator": 134,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": false
+    },
+    {
+      "id": "rookie-jumbo-relic-autographs-inception",
+      "setType": "Auto",
+      "name": "Rookie Jumbo Relic Autographs — Inception",
+      "subjects": 29,
+      "odds_denominator": 1333,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "rookie-autographs-pink",
+      "setType": "Auto",
+      "name": "Rookie Autographs — Pink",
+      "subjects": 40,
+      "odds_denominator": 10,
+      "kind": "serial_limit",
+      "serial_limit": 99,
+      "anchor": false
+    },
+    {
+      "id": "rookie-autographs-red",
+      "setType": "Auto",
+      "name": "Rookie Autographs — Red",
+      "subjects": 40,
+      "odds_denominator": 14,
+      "kind": "serial_limit",
+      "serial_limit": 75,
+      "anchor": false
+    },
+    {
+      "id": "rookie-autographs-holo-gold",
+      "setType": "Auto",
+      "name": "Rookie Autographs — Holo Gold",
+      "subjects": 40,
+      "odds_denominator": 20,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": false
+    },
+    {
+      "id": "rookie-autographs-blue",
+      "setType": "Auto",
+      "name": "Rookie Autographs — Blue",
+      "subjects": 40,
+      "odds_denominator": 40,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": false
+    },
+    {
+      "id": "rookie-autographs-camo",
+      "setType": "Auto",
+      "name": "Rookie Autographs — Camo",
+      "subjects": 40,
+      "odds_denominator": 98,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": false
+    },
+    {
+      "id": "rookie-autographs-inception",
+      "setType": "Auto",
+      "name": "Rookie Autographs — Inception",
+      "subjects": 40,
+      "odds_denominator": 967,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "memory-lane-marks-autographs-pink",
+      "setType": "Auto",
+      "name": "Memory Lane Marks Autographs — Pink",
+      "subjects": 50,
+      "odds_denominator": 13,
+      "kind": "serial_limit",
+      "serial_limit": 99,
+      "anchor": false
+    },
+    {
+      "id": "memory-lane-marks-autographs-red",
+      "setType": "Auto",
+      "name": "Memory Lane Marks Autographs — Red",
+      "subjects": 50,
+      "odds_denominator": 18,
+      "kind": "serial_limit",
+      "serial_limit": 75,
+      "anchor": false
+    },
+    {
+      "id": "memory-lane-marks-autographs-holo-gold",
+      "setType": "Auto",
+      "name": "Memory Lane Marks Autographs — Holo Gold",
+      "subjects": 50,
+      "odds_denominator": 16,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": false
+    },
+    {
+      "id": "memory-lane-marks-autographs-blue",
+      "setType": "Auto",
+      "name": "Memory Lane Marks Autographs — Blue",
+      "subjects": 50,
+      "odds_denominator": 32,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": false
+    },
+    {
+      "id": "memory-lane-marks-autographs-camo",
+      "setType": "Auto",
+      "name": "Memory Lane Marks Autographs — Camo",
+      "subjects": 50,
+      "odds_denominator": 79,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": false
+    },
+    {
+      "id": "memory-lane-marks-autographs-inception",
+      "setType": "Auto",
+      "name": "Memory Lane Marks Autographs — Inception",
+      "subjects": 50,
+      "odds_denominator": 773,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "grail-chasing-signatures-pink",
+      "setType": "Auto",
+      "name": "Grail Chasing Signatures — Pink",
+      "subjects": 50,
+      "odds_denominator": 44,
+      "kind": "serial_limit",
+      "serial_limit": 99,
+      "anchor": false
+    },
+    {
+      "id": "grail-chasing-signatures-red",
+      "setType": "Auto",
+      "name": "Grail Chasing Signatures — Red",
+      "subjects": 50,
+      "odds_denominator": 58,
+      "kind": "serial_limit",
+      "serial_limit": 75,
+      "anchor": false
+    },
+    {
+      "id": "grail-chasing-signatures-holo-gold",
+      "setType": "Auto",
+      "name": "Grail Chasing Signatures — Holo Gold",
+      "subjects": 50,
+      "odds_denominator": 16,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": false
+    },
+    {
+      "id": "grail-chasing-signatures-blue",
+      "setType": "Auto",
+      "name": "Grail Chasing Signatures — Blue",
+      "subjects": 50,
+      "odds_denominator": 32,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": false
+    },
+    {
+      "id": "grail-chasing-signatures-camo",
+      "setType": "Auto",
+      "name": "Grail Chasing Signatures — Camo",
+      "subjects": 50,
+      "odds_denominator": 79,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": false
+    },
+    {
+      "id": "grail-chasing-signatures-inception",
+      "setType": "Auto",
+      "name": "Grail Chasing Signatures — Inception",
+      "subjects": 50,
+      "odds_denominator": 773,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    }
+  ]
+}
