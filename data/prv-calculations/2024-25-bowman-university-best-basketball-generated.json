@@ -1,0 +1,372 @@
+{
+  "schema_version": 5,
+  "code": "2024-25_Bowman_University Best_basketball",
+  "meta": {
+    "code": "2024-25_Bowman_University Best_basketball",
+    "displayName": "2024-25 Bowman University Best Basketball",
+    "year": "2024-25",
+    "sport": "basketball",
+    "manufacturer": "Bowman",
+    "product": "University Best",
+    "keywords": "2024-25 Bowman University Best Basketball, 2024 25 Bowman University Best Basketball, 2024-25 Bowman Best University Basketball, 2024-25 Bowman University Best, 2024 Bowman University Best Basketball, 2025 Bowman University Best Basketball, 24-25 Bowman University Best Basketball, 24 25 Bowman University Best Basketball, Bowman University Best Basketball, Bowman University Best, Bowman Best University Basketball, Bowman Best Basketball college, Bowman University Basketball cards, Bowman University checklist, Bowman University Best checklist, 2024-25 Bowman University Best checklist, 2024 Bowman University Best checklist, 2025 Bowman University Best checklist",
+    "source_key": "2024-25"
+  },
+  "sources": {
+    "odds_source": "Topps odds PDF 202425BowmanUBestBasketballOdds.pdf, HOBBY column",
+    "serial_source": "CV checklist parallels (serial_no)",
+    "checklist_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/NIL2504-CheckList_25BUBB_VERSION4.pdf?v=1746025195",
+    "reviewed_date": "2026-12-01",
+    "generated_by": "hermes-prv-generator-v1"
+  },
+  "method": {
+    "name": "single_format_anchor_estimate_v1",
+    "max_anchor_spread": 0.05,
+    "round_to": 5,
+    "assumptions": "Breaker's/other format odds are a fixed multiple of HOBBY odds for every row used, so one serial parallel gives the combined print volume. Pack count is HOBBY-equivalent packs (all formats combined) = median of 6 serial anchors in non-hit sets sharing that fixed ratio. Only unnumbered parallels with the same formats and ratio (within 5%) are estimated. Excluded anchors: base-purple-refractor, base-blue-refractor, base-green-mini-diamond-refractor."
+  },
+  "format": {
+    "name": "Hobby-equivalent packs (Breaker Delight + Hobby, fixed odds ratio)"
+  },
+  "records": [
+    {
+      "id": "base-purple-refractor",
+      "setType": "Parallel",
+      "name": "Base — Purple Refractor",
+      "subjects": 100,
+      "odds_denominator": 6,
+      "kind": "serial_limit",
+      "serial_limit": 250,
+      "anchor": false
+    },
+    {
+      "id": "base-blue-refractor",
+      "setType": "Parallel",
+      "name": "Base — Blue Refractor",
+      "subjects": 100,
+      "odds_denominator": 10,
+      "kind": "serial_limit",
+      "serial_limit": 150,
+      "anchor": false
+    },
+    {
+      "id": "base-green-mini-diamond-refractor",
+      "setType": "Parallel",
+      "name": "Base — Green Mini-Diamond Refractor",
+      "subjects": 100,
+      "odds_denominator": 15,
+      "kind": "serial_limit",
+      "serial_limit": 99,
+      "anchor": false
+    },
+    {
+      "id": "base-yellow-lazer-refractor",
+      "setType": "Parallel",
+      "name": "Base — Yellow Lazer Refractor",
+      "subjects": 100,
+      "odds_denominator": 19,
+      "kind": "serial_limit",
+      "serial_limit": 75,
+      "anchor": true
+    },
+    {
+      "id": "base-gold-refractor",
+      "setType": "Parallel",
+      "name": "Base — Gold Refractor",
+      "subjects": 100,
+      "odds_denominator": 28,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": true
+    },
+    {
+      "id": "base-orange-mini-diamond-refractor",
+      "setType": "Parallel",
+      "name": "Base — Orange Mini-Diamond Refractor",
+      "subjects": 100,
+      "odds_denominator": 56,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "base-black-refractor",
+      "setType": "Parallel",
+      "name": "Base — Black Refractor",
+      "subjects": 100,
+      "odds_denominator": 140,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": true
+    },
+    {
+      "id": "base-red-refractor",
+      "setType": "Parallel",
+      "name": "Base — Red Refractor",
+      "subjects": 100,
+      "odds_denominator": 280,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "base-superfractor",
+      "setType": "Parallel",
+      "name": "Base — SuperFractor",
+      "subjects": 100,
+      "odds_denominator": 1396,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "flight-club-superfractor",
+      "setType": "Parallel",
+      "name": "Flight Club — SuperFractor",
+      "subjects": 15,
+      "odds_denominator": 6732,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "prospect-jumbo-relic-autographs-gold-refractor",
+      "setType": "Auto",
+      "name": "Prospect Jumbo Relic Autographs — Gold Refractor",
+      "subjects": 39,
+      "odds_denominator": 52,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": false
+    },
+    {
+      "id": "prospect-dual-relic-autographs-gold-refractor",
+      "setType": "Auto",
+      "name": "Prospect Dual Relic Autographs — Gold Refractor",
+      "subjects": 39,
+      "odds_denominator": 52,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": false
+    },
+    {
+      "id": "let-it-rain-relic-autographs-gold-refractor",
+      "setType": "Auto",
+      "name": "Let It Rain Relic Autographs — Gold Refractor",
+      "subjects": 20,
+      "odds_denominator": 103,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": false
+    },
+    {
+      "id": "prospect-jumbo-relic-autographs-orange-mini-diamond-refractor",
+      "setType": "Auto",
+      "name": "Prospect Jumbo Relic Autographs — Orange Mini-Diamond Refractor",
+      "subjects": 39,
+      "odds_denominator": 100,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": false
+    },
+    {
+      "id": "prospect-dual-relic-autographs-orange-mini-diamond-refractor",
+      "setType": "Auto",
+      "name": "Prospect Dual Relic Autographs — Orange Mini-Diamond Refractor",
+      "subjects": 39,
+      "odds_denominator": 100,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": false
+    },
+    {
+      "id": "let-it-rain-relic-autographs-orange-mini-diamond-refractor",
+      "setType": "Auto",
+      "name": "Let It Rain Relic Autographs — Orange Mini-Diamond Refractor",
+      "subjects": 20,
+      "odds_denominator": 195,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": false
+    },
+    {
+      "id": "prospect-jumbo-relic-autographs-black-refractor",
+      "setType": "Auto",
+      "name": "Prospect Jumbo Relic Autographs — Black Refractor",
+      "subjects": 39,
+      "odds_denominator": 250,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": false
+    },
+    {
+      "id": "prospect-dual-relic-autographs-black-refractor",
+      "setType": "Auto",
+      "name": "Prospect Dual Relic Autographs — Black Refractor",
+      "subjects": 39,
+      "odds_denominator": 250,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": false
+    },
+    {
+      "id": "let-it-rain-relic-autographs-black-refractor",
+      "setType": "Auto",
+      "name": "Let It Rain Relic Autographs — Black Refractor",
+      "subjects": 20,
+      "odds_denominator": 489,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": false
+    },
+    {
+      "id": "prospect-jumbo-relic-autographs-red-refractor",
+      "setType": "Auto",
+      "name": "Prospect Jumbo Relic Autographs — Red Refractor",
+      "subjects": 39,
+      "odds_denominator": 500,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": false
+    },
+    {
+      "id": "prospect-dual-relic-autographs-red-refractor",
+      "setType": "Auto",
+      "name": "Prospect Dual Relic Autographs — Red Refractor",
+      "subjects": 39,
+      "odds_denominator": 500,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": false
+    },
+    {
+      "id": "let-it-rain-relic-autographs-red-refractor",
+      "setType": "Auto",
+      "name": "Let It Rain Relic Autographs — Red Refractor",
+      "subjects": 20,
+      "odds_denominator": 975,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": false
+    },
+    {
+      "id": "prospect-jumbo-relic-autographs-superfractor",
+      "setType": "Auto",
+      "name": "Prospect Jumbo Relic Autographs — SuperFractor",
+      "subjects": 39,
+      "odds_denominator": 2499,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "prospect-dual-relic-autographs-superfractor",
+      "setType": "Auto",
+      "name": "Prospect Dual Relic Autographs — SuperFractor",
+      "subjects": 39,
+      "odds_denominator": 2499,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "let-it-rain-relic-autographs-superfractor",
+      "setType": "Auto",
+      "name": "Let It Rain Relic Autographs — SuperFractor",
+      "subjects": 20,
+      "odds_denominator": 4872,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "prospect-jumbo-relic-autographs-brand-logo",
+      "setType": "Auto",
+      "name": "Prospect Jumbo Relic Autographs — Brand Logo",
+      "subjects": 39,
+      "odds_denominator": 1680,
+      "kind": "serial_limit",
+      "serial_limit": 2,
+      "anchor": false
+    },
+    {
+      "id": "prospect-dual-relic-autographs-brand-logo",
+      "setType": "Auto",
+      "name": "Prospect Dual Relic Autographs — Brand Logo",
+      "subjects": 39,
+      "odds_denominator": 1740,
+      "kind": "serial_limit",
+      "serial_limit": 2,
+      "anchor": false
+    },
+    {
+      "id": "let-it-rain-relic-autographs-brand-logo",
+      "setType": "Auto",
+      "name": "Let It Rain Relic Autographs — Brand Logo",
+      "subjects": 20,
+      "odds_denominator": 3248,
+      "kind": "serial_limit",
+      "serial_limit": 2,
+      "anchor": false
+    },
+    {
+      "id": "prospect-jumbo-relic-autographs-brand-logo-tag",
+      "setType": "Auto",
+      "name": "Prospect Jumbo Relic Autographs — Brand Logo Tag",
+      "subjects": 39,
+      "odds_denominator": 1572,
+      "kind": "serial_limit",
+      "serial_limit": 2,
+      "anchor": false
+    },
+    {
+      "id": "prospect-dual-relic-autographs-brand-logo-tag",
+      "setType": "Auto",
+      "name": "Prospect Dual Relic Autographs — Brand Logo Tag",
+      "subjects": 39,
+      "odds_denominator": 1572,
+      "kind": "serial_limit",
+      "serial_limit": 2,
+      "anchor": false
+    },
+    {
+      "id": "let-it-rain-relic-autographs-brand-logo-tag",
+      "setType": "Auto",
+      "name": "Let It Rain Relic Autographs — Brand Logo Tag",
+      "subjects": 20,
+      "odds_denominator": 3045,
+      "kind": "serial_limit",
+      "serial_limit": 2,
+      "anchor": false
+    },
+    {
+      "id": "prospect-jumbo-relic-autographs-special-patch",
+      "setType": "Auto",
+      "name": "Prospect Jumbo Relic Autographs — Special Patch",
+      "subjects": 39,
+      "odds_denominator": 9744,
+      "kind": "serial_limit",
+      "serial_limit": 2,
+      "anchor": false
+    },
+    {
+      "id": "prospect-dual-relic-autographs-special-patch",
+      "setType": "Auto",
+      "name": "Prospect Dual Relic Autographs — Special Patch",
+      "subjects": 39,
+      "odds_denominator": 9744,
+      "kind": "serial_limit",
+      "serial_limit": 2,
+      "anchor": false
+    },
+    {
+      "id": "let-it-rain-relic-autographs-special-patch",
+      "setType": "Auto",
+      "name": "Let It Rain Relic Autographs — Special Patch",
+      "subjects": 20,
+      "odds_denominator": 24360,
+      "kind": "serial_limit",
+      "serial_limit": 2,
+      "anchor": false
+    }
+  ]
+}

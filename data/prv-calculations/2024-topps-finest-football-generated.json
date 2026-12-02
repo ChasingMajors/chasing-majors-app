@@ -1,0 +1,210 @@
+{
+  "schema_version": 5,
+  "code": "2024-topps-finest-football",
+  "meta": {
+    "code": "2024-topps-finest-football",
+    "displayName": "2024 Topps Finest Football",
+    "year": "2024",
+    "sport": "football",
+    "manufacturer": "Topps",
+    "product": "Finest",
+    "keywords": "2024 Topps Finest Football, Topps Finest Football 2024, 2024 Topps Finest NFL cards, Topps Finest football cards 2024, 2024 Topps Finest cards, Finest football cards 2024, Topps Finest football hobby box 2024, Topps Finest football box 2024, Topps Finest rookies 2024, Topps Finest rookie cards 2024, Topps Finest autos 2024, Topps Finest autographs 2024, Topps Finest parallels 2024, Topps Finest refractors 2024, Topps Finest superfractor 2024, Topps Finest inserts 2024, Topps Finest Football checklist 2024, Topps Finest checklist",
+    "source_key": "2024"
+  },
+  "sources": {
+    "odds_source": "Topps odds PDF 2024_Finest_Football_Odds.pdf, HOBBY column",
+    "serial_source": "SuperFractor 1/1; standard Topps color ladder",
+    "checklist_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/NFL2403-CheckList_24FFBL_VERSION5.pdf?v=1741700513",
+    "reviewed_date": "2026-12-01",
+    "generated_by": "hermes-prv-generator-v1"
+  },
+  "method": {
+    "name": "single_format_anchor_estimate_v1",
+    "max_anchor_spread": 0.05,
+    "round_to": 5,
+    "assumptions": "Breaker's/other format odds are a fixed multiple of HOBBY odds for every row used, so one serial parallel gives the combined print volume. Pack count is HOBBY-equivalent packs (all formats combined) = median of 11 serial anchors in non-hit sets sharing that fixed ratio. Only unnumbered parallels with the same formats and ratio (within 5%) are estimated. Excluded anchors: team-finest-black-refractor, dynamos-black-refractor, field-generals-black-refractor, debut-black-refractor, dynamos-blue-refractor, field-generals-blue-refractor, debut-blue-refractor, team-finest-blue-refractor, team-finest-green, dynamos-green-refractor, field-generals-green-refractor, debut-green-refractor."
+  },
+  "format": {
+    "name": "Hobby-equivalent packs (Breaker Delight + Hobby, fixed odds ratio)"
+  },
+  "records": [
+    {
+      "id": "dynamos-gold-refractor",
+      "setType": "Insert",
+      "name": "Dynamos — Gold Refractor",
+      "subjects": 30,
+      "odds_denominator": 413,
+      "source_note": "Serial from standard Topps color ladder (Red /5, Black /10, Orange /25, Gold /50, Green /99, Blue /150); confirmed only by anchor agreement.",
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": true
+    },
+    {
+      "id": "dynamos-red-refractor",
+      "setType": "Insert",
+      "name": "Dynamos — Red Refractor",
+      "subjects": 30,
+      "odds_denominator": 4127,
+      "source_note": "Serial from standard Topps color ladder (Red /5, Black /10, Orange /25, Gold /50, Green /99, Blue /150); confirmed only by anchor agreement.",
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "dynamos-superfractor",
+      "setType": "Insert",
+      "name": "Dynamos — Superfractor",
+      "subjects": 30,
+      "odds_denominator": 20634,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "field-generals-gold-refractor",
+      "setType": "Insert",
+      "name": "Field Generals — Gold Refractor",
+      "subjects": 30,
+      "odds_denominator": 413,
+      "source_note": "Serial from standard Topps color ladder (Red /5, Black /10, Orange /25, Gold /50, Green /99, Blue /150); confirmed only by anchor agreement.",
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": true
+    },
+    {
+      "id": "field-generals-red-refractor",
+      "setType": "Insert",
+      "name": "Field Generals — Red Refractor",
+      "subjects": 30,
+      "odds_denominator": 4127,
+      "source_note": "Serial from standard Topps color ladder (Red /5, Black /10, Orange /25, Gold /50, Green /99, Blue /150); confirmed only by anchor agreement.",
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "field-generals-superfractor",
+      "setType": "Insert",
+      "name": "Field Generals — Superfractor",
+      "subjects": 30,
+      "odds_denominator": 20634,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "debut-gold-refractor",
+      "setType": "Insert",
+      "name": "Debut — Gold Refractor",
+      "subjects": 30,
+      "odds_denominator": 413,
+      "source_note": "Serial from standard Topps color ladder (Red /5, Black /10, Orange /25, Gold /50, Green /99, Blue /150); confirmed only by anchor agreement.",
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": true
+    },
+    {
+      "id": "debut-red-refractor",
+      "setType": "Insert",
+      "name": "Debut — Red Refractor",
+      "subjects": 30,
+      "odds_denominator": 4127,
+      "source_note": "Serial from standard Topps color ladder (Red /5, Black /10, Orange /25, Gold /50, Green /99, Blue /150); confirmed only by anchor agreement.",
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "debut-superfractor",
+      "setType": "Insert",
+      "name": "Debut — Superfractor",
+      "subjects": 30,
+      "odds_denominator": 20634,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "team-finest-gold-refractor",
+      "setType": "Insert",
+      "name": "Team Finest — Gold Refractor",
+      "subjects": 10,
+      "odds_denominator": 1235,
+      "source_note": "Serial from standard Topps color ladder (Red /5, Black /10, Orange /25, Gold /50, Green /99, Blue /150); confirmed only by anchor agreement.",
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": true
+    },
+    {
+      "id": "team-finest-red-refractor",
+      "setType": "Insert",
+      "name": "Team Finest — Red Refractor",
+      "subjects": 10,
+      "odds_denominator": 12037,
+      "source_note": "Serial from standard Topps color ladder (Red /5, Black /10, Orange /25, Gold /50, Green /99, Blue /150); confirmed only by anchor agreement.",
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "team-finest-superfractor",
+      "setType": "Insert",
+      "name": "Team Finest — Superfractor",
+      "subjects": 10,
+      "odds_denominator": 57776,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "finest-autographs-superfractor",
+      "setType": "Auto",
+      "name": "Finest Autographs — Superfractor",
+      "subjects": 50,
+      "odds_denominator": 7617,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "rookie-finest-autographs-superfractor",
+      "setType": "Auto",
+      "name": "Rookie Finest Autographs — Superfractor",
+      "subjects": 44,
+      "odds_denominator": 7617,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "flashback-autographs-superfractor",
+      "setType": "Auto",
+      "name": "Flashback Autographs — Superfractor",
+      "subjects": 48,
+      "odds_denominator": 7236,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "prodigies-autographs-superfractor",
+      "setType": "Auto",
+      "name": "Prodigies — Autographs Superfractor",
+      "subjects": 9,
+      "odds_denominator": 36180,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "finest-greats-autographs-superfractor",
+      "setType": "Auto",
+      "name": "Finest Greats — Autographs Superfractor",
+      "subjects": 39,
+      "odds_denominator": 8771,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    }
+  ]
+}

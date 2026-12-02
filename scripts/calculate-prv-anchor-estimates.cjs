@@ -2,7 +2,46 @@
 // estimated from the anchor-implied pack count. CI recomputes every estimate from the inputs.
 const model=require('../shared/vault-model.js');
 const median=a=>{const s=[...a].sort((x,y)=>x-y),m=s.length>>1;return s.length%2?s[m]:(s[m-1]+s[m])/2;};
+// Multi-format: each format's pack count = median of serial anchors exclusive to that format;
+// estimates sum copies over formats. Shared serial rows are reported against the model.
+function calculateMulti(input){
+ const m=input.method,F=input.formats;
+ if(!Array.isArray(F)||F.length<2||F.some(x=>typeof x!=='string'||!x))throw Error('Formats required');
+ if(!input.sources?.odds_source||!input.sources?.checklist_url||!/^\d{4}-\d{2}-\d{2}$/.test(input.sources.reviewed_date||''))throw Error('Source provenance required');
+ const ok=o=>Array.isArray(o)&&o.length===F.length&&o.every(d=>d===null||(Number.isInteger(d)&&d>0))&&o.some(d=>d!==null);
+ const seen=new Set();
+ for(const r of input.records){if(!r.id||seen.has(r.id))throw Error('Duplicate record');seen.add(r.id);
+  if(!r.name||!Number.isInteger(r.subjects)||r.subjects<=0||!['serial_limit','estimate'].includes(r.kind)||!ok(r.odds_by_format))throw Error('Invalid record '+r.id);
+  if(r.kind==='serial_limit'&&!(Number.isInteger(r.serial_limit)&&r.serial_limit>0))throw Error('Invalid serial '+r.id);}
+ const packs=F.map((_,i)=>{
+  const ex=input.records.filter(r=>r.kind==='serial_limit'&&r.anchor===true&&r.odds_by_format.every((d,j)=>j===i?d!==null:d===null));
+  if(ex.length<3)throw Error('At least three exclusive anchors required for '+F[i]);
+  const v=ex.map(r=>r.subjects*r.serial_limit*r.odds_by_format[i]),p=median(v);
+  if(ex.some(r=>Math.abs(r.subjects*r.serial_limit*r.odds_by_format[i]/p-1)>m.max_anchor_spread))throw Error('Anchors disagree beyond tolerance for '+F[i]);
+  return p;});
+ const copies=r=>r.odds_by_format.reduce((s,d,i)=>s+(d===null?0:packs[i]/d),0);
+ const checks=input.records.filter(r=>r.kind==='serial_limit'&&r.odds_by_format.filter(d=>d!==null).length>1&&r.odds_by_format.every(d=>d===null||d>=20)).map(r=>({id:r.id,model_vs_serial:Math.round((copies(r)/(r.subjects*r.serial_limit)-1)*1000)/1000}));
+ // Shared serial parallels validate the per-format pack counts: summed copies must land on the serial.
+ if(!(m.max_shared_spread>0))throw Error('max_shared_spread required');
+ if(input.records.some(r=>r.kind==='estimate'&&r.odds_by_format.filter(d=>d!==null).length>1)&&checks.length<2)throw Error('At least two shared serial checks required for cross-format estimates');
+ const bad=checks.filter(c=>Math.abs(c.model_vs_serial)>m.max_shared_spread);
+ if(bad.length)throw Error('Shared serial check failed for '+bad.map(c=>c.id+' ('+c.model_vs_serial+')').join(', '));
+ const rows=input.records.map((r,i)=>{
+  let value,notes;
+  if(r.kind==='serial_limit'){value=r.serial_limit;notes=value>1?'Serial-numbered per card.':'One-of-one per card.';}
+  else{value=Math.max(1,Math.round(copies(r)/r.subjects/(m.round_to||1))*(m.round_to||1));
+   if(r.printRun!==value)throw Error('Estimate does not match recomputation for '+r.id+' (expected '+value+')');
+   notes='Estimated copies per card across '+F.filter((_,j)=>r.odds_by_format[j]!==null).join(' + ')+' packs ('+F.map((x,j)=>x+' '+Math.round(packs[j])).join(', ')+').';}
+  const raw={code:input.code,setType:r.setType,setLine:r.name,printRun:value,serial:r.kind==='serial_limit'?(r.serial_limit===1?'1/1':'/'+r.serial_limit):'',subSetSize:r.subjects,notes,cmURL:input.sources.cm_url||''};
+  const row=model.row(raw,input.code,i+1);row.id=input.code+':anchor:'+r.id;row.category=r.setType;
+  row.measurement={value,kind:r.kind,unit:'cards',scope:'per_card'};
+  row.calculation={method:m.name,subjects:r.subjects,odds_by_format:r.odds_by_format,implied_packs:packs.map(Math.round),unrounded_estimate:null};
+  row.source={odds_source:input.sources.odds_source,checklist_url:input.sources.checklist_url,serial_source:input.sources.serial_source};
+  return row;});
+ return {schema_version:2,meta:input.meta,rows,calculation_provenance:{method:m,formats:F,implied_packs:packs.map(Math.round),shared_checks:checks,sources:input.sources,withheld:input.withheld}};
+}
 function calculate(input){
+ if(input.schema_version===5&&input.method?.name==='multi_format_exclusive_anchor_v1'&&input.code&&input.meta?.code===input.code)return calculateMulti(input);
  const f=input.format||{},m=input.method||{};
  if(input.schema_version!==5||!input.code||input.meta?.code!==input.code||m.name!=='single_format_anchor_estimate_v1')throw Error('Invalid anchor-estimate input');
  if(!f.name)throw Error('Pack format required');
