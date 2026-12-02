@@ -1,0 +1,511 @@
+{
+  "schema_version": 5,
+  "code": "2025_26_topps_chrome_cactus_jack_basketball",
+  "meta": {
+    "code": "2025_26_topps_chrome_cactus_jack_basketball",
+    "displayName": "2025-26 Topps Chrome Cactus Jack Basketball",
+    "year": "2025-26",
+    "sport": "basketball",
+    "manufacturer": "Topps",
+    "product": "Chrome Cactus Jack",
+    "keywords": "2025-26 Topps Chrome Cactus Jack Basketball",
+    "source_key": "2025-26"
+  },
+  "sources": {
+    "odds_source": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2025-26_Topps_Chrome_Cactus_Jack_Basketball_Odds.pdf",
+    "serial_source": "SuperFractor 1/1 designations; other parallels estimated from odds",
+    "checklist_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2025-26_Topps_Chrome_Cactus_Jack_Basketball_Checklist.pdf?v=1777925174",
+    "reviewed_date": "2026-12-01"
+  },
+  "method": {
+    "name": "single_format_anchor_estimate_v1",
+    "max_anchor_spread": 0.05,
+    "round_to": 1,
+    "assumptions": "Pack count = median of SuperFractor 1/1 anchors for Base, Utopia Highlights, Jacked Up and La Flame Legends. All other parallels are estimated copies per card from odds (serial numbers not printed in official documents). Astrovision/Cactus Mode SuperFractors (+12%) and autograph SuperFractors (~1.7x, separate pool) excluded as anchors; autograph non-SF parallels and autograph base withheld."
+  },
+  "format": {
+    "name": "Hobby"
+  },
+  "records": [
+    {
+      "id": "base",
+      "kind": "estimate",
+      "setType": "Base",
+      "name": "Base",
+      "subjects": 100,
+      "per_pack": 4,
+      "printRun": 30619
+    },
+    {
+      "id": "base-white-refractor",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base \u2014 White Refractor",
+      "subjects": 100,
+      "odds_denominator": 7,
+      "printRun": 1094
+    },
+    {
+      "id": "base-refractor",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base \u2014 Refractor",
+      "subjects": 100,
+      "odds_denominator": 10,
+      "printRun": 765
+    },
+    {
+      "id": "base-logofractor",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base \u2014 LogoFractor",
+      "subjects": 100,
+      "odds_denominator": 20,
+      "printRun": 383
+    },
+    {
+      "id": "base-teal-speckle-refractor",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base \u2014 Teal Speckle Refractor",
+      "subjects": 100,
+      "odds_denominator": 26,
+      "printRun": 294
+    },
+    {
+      "id": "base-pink-refractor",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base \u2014 Pink Refractor",
+      "subjects": 100,
+      "odds_denominator": 31,
+      "printRun": 247
+    },
+    {
+      "id": "base-aqua-shimmer-refractor",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base \u2014 Aqua Shimmer Refractor",
+      "subjects": 100,
+      "odds_denominator": 38,
+      "printRun": 201
+    },
+    {
+      "id": "base-lasers-refractor",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base \u2014 Lasers Refractor",
+      "subjects": 100,
+      "odds_denominator": 44,
+      "printRun": 174
+    },
+    {
+      "id": "base-blue-refractor",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base \u2014 Blue Refractor",
+      "subjects": 100,
+      "odds_denominator": 51,
+      "printRun": 150
+    },
+    {
+      "id": "base-sonar-refractor",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base \u2014 Sonar Refractor",
+      "subjects": 100,
+      "odds_denominator": 61,
+      "printRun": 125
+    },
+    {
+      "id": "base-green-refractor",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base \u2014 Green Refractor",
+      "subjects": 100,
+      "odds_denominator": 77,
+      "printRun": 99
+    },
+    {
+      "id": "base-purple-mini-diamond-refractor",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base \u2014 Purple Mini-Diamond Refractor",
+      "subjects": 100,
+      "odds_denominator": 101,
+      "printRun": 76
+    },
+    {
+      "id": "base-gold-refractor",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base \u2014 Gold Refractor",
+      "subjects": 100,
+      "odds_denominator": 151,
+      "printRun": 51
+    },
+    {
+      "id": "base-cactus-jack-refractor",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base \u2014 Cactus Jack Refractor",
+      "subjects": 100,
+      "odds_denominator": 184,
+      "printRun": 42
+    },
+    {
+      "id": "base-orange-refractor",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base \u2014 Orange Refractor",
+      "subjects": 100,
+      "odds_denominator": 302,
+      "printRun": 25
+    },
+    {
+      "id": "base-black-refractor",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base \u2014 Black Refractor",
+      "subjects": 100,
+      "odds_denominator": 754,
+      "printRun": 10
+    },
+    {
+      "id": "base-red-refractor",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base \u2014 Red Refractor",
+      "subjects": 100,
+      "odds_denominator": 1509,
+      "printRun": 5
+    },
+    {
+      "id": "base-red-mini-diamond-refractor",
+      "kind": "estimate",
+      "setType": "Parallel",
+      "name": "Base \u2014 Red Mini-Diamond Refractor",
+      "subjects": 100,
+      "odds_denominator": 1509,
+      "printRun": 5
+    },
+    {
+      "id": "base-sf",
+      "kind": "serial_limit",
+      "setType": "Parallel",
+      "name": "Base \u2014 SuperFractor",
+      "subjects": 100,
+      "serial_limit": 1,
+      "odds_denominator": 7575,
+      "anchor": true
+    },
+    {
+      "id": "utopia-highlights-base",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Utopia Highlights",
+      "subjects": 40,
+      "odds_denominator": 8,
+      "printRun": 2392
+    },
+    {
+      "id": "utopia-highlights-blue-refractor",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Utopia Highlights \u2014 Blue Refractor",
+      "subjects": 40,
+      "odds_denominator": 126,
+      "printRun": 152
+    },
+    {
+      "id": "utopia-highlights-green-refractor",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Utopia Highlights \u2014 Green Refractor",
+      "subjects": 40,
+      "odds_denominator": 191,
+      "printRun": 100
+    },
+    {
+      "id": "utopia-highlights-purple-mini-diamond",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Utopia Highlights \u2014 Purple Mini-Diamond",
+      "subjects": 40,
+      "odds_denominator": 252,
+      "printRun": 76
+    },
+    {
+      "id": "utopia-highlights-gold-refractor",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Utopia Highlights \u2014 Gold Refractor",
+      "subjects": 40,
+      "odds_denominator": 377,
+      "printRun": 51
+    },
+    {
+      "id": "utopia-highlights-orange-refractor",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Utopia Highlights \u2014 Orange Refractor",
+      "subjects": 40,
+      "odds_denominator": 754,
+      "printRun": 25
+    },
+    {
+      "id": "utopia-highlights-black-refractor",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Utopia Highlights \u2014 Black Refractor",
+      "subjects": 40,
+      "odds_denominator": 1884,
+      "printRun": 10
+    },
+    {
+      "id": "utopia-highlights-red-refractor",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Utopia Highlights \u2014 Red Refractor",
+      "subjects": 40,
+      "odds_denominator": 3768,
+      "printRun": 5
+    },
+    {
+      "id": "utopia-highlights-sf",
+      "kind": "serial_limit",
+      "setType": "Insert",
+      "name": "Utopia Highlights \u2014 SuperFractor",
+      "subjects": 40,
+      "serial_limit": 1,
+      "odds_denominator": 19137,
+      "anchor": true
+    },
+    {
+      "id": "jacked-up-base",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Jacked Up",
+      "subjects": 40,
+      "odds_denominator": 8,
+      "printRun": 2392
+    },
+    {
+      "id": "jacked-up-blue-refractor",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Jacked Up \u2014 Blue Refractor",
+      "subjects": 40,
+      "odds_denominator": 126,
+      "printRun": 152
+    },
+    {
+      "id": "jacked-up-green-refractor",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Jacked Up \u2014 Green Refractor",
+      "subjects": 40,
+      "odds_denominator": 191,
+      "printRun": 100
+    },
+    {
+      "id": "jacked-up-purple-mini-diamond",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Jacked Up \u2014 Purple Mini-Diamond",
+      "subjects": 40,
+      "odds_denominator": 252,
+      "printRun": 76
+    },
+    {
+      "id": "jacked-up-gold-refractor",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Jacked Up \u2014 Gold Refractor",
+      "subjects": 40,
+      "odds_denominator": 377,
+      "printRun": 51
+    },
+    {
+      "id": "jacked-up-orange-refractor",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Jacked Up \u2014 Orange Refractor",
+      "subjects": 40,
+      "odds_denominator": 754,
+      "printRun": 25
+    },
+    {
+      "id": "jacked-up-black-refractor",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Jacked Up \u2014 Black Refractor",
+      "subjects": 40,
+      "odds_denominator": 1884,
+      "printRun": 10
+    },
+    {
+      "id": "jacked-up-red-refractor",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Jacked Up \u2014 Red Refractor",
+      "subjects": 40,
+      "odds_denominator": 3768,
+      "printRun": 5
+    },
+    {
+      "id": "jacked-up-sf",
+      "kind": "serial_limit",
+      "setType": "Insert",
+      "name": "Jacked Up \u2014 SuperFractor",
+      "subjects": 40,
+      "serial_limit": 1,
+      "odds_denominator": 19137,
+      "anchor": true
+    },
+    {
+      "id": "la-flame-legends-base",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "La Flame Legends",
+      "subjects": 20,
+      "odds_denominator": 15,
+      "printRun": 2552
+    },
+    {
+      "id": "la-flame-legends-blue-refractor",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "La Flame Legends \u2014 Blue Refractor",
+      "subjects": 20,
+      "odds_denominator": 252,
+      "printRun": 152
+    },
+    {
+      "id": "la-flame-legends-green-refractor",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "La Flame Legends \u2014 Green Refractor",
+      "subjects": 20,
+      "odds_denominator": 381,
+      "printRun": 100
+    },
+    {
+      "id": "la-flame-legends-purple-mini-diamond",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "La Flame Legends \u2014 Purple Mini-Diamond",
+      "subjects": 20,
+      "odds_denominator": 503,
+      "printRun": 76
+    },
+    {
+      "id": "la-flame-legends-gold-refractor",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "La Flame Legends \u2014 Gold Refractor",
+      "subjects": 20,
+      "odds_denominator": 754,
+      "printRun": 51
+    },
+    {
+      "id": "la-flame-legends-orange-refractor",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "La Flame Legends \u2014 Orange Refractor",
+      "subjects": 20,
+      "odds_denominator": 1509,
+      "printRun": 25
+    },
+    {
+      "id": "la-flame-legends-black-refractor",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "La Flame Legends \u2014 Black Refractor",
+      "subjects": 20,
+      "odds_denominator": 3768,
+      "printRun": 10
+    },
+    {
+      "id": "la-flame-legends-red-refractor",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "La Flame Legends \u2014 Red Refractor",
+      "subjects": 20,
+      "odds_denominator": 7575,
+      "printRun": 5
+    },
+    {
+      "id": "la-flame-legends-sf",
+      "kind": "serial_limit",
+      "setType": "Insert",
+      "name": "La Flame Legends \u2014 SuperFractor",
+      "subjects": 20,
+      "serial_limit": 1,
+      "odds_denominator": 38274,
+      "anchor": true
+    },
+    {
+      "id": "astrovision-base",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Astrovision",
+      "subjects": 20,
+      "odds_denominator": 305,
+      "printRun": 125
+    },
+    {
+      "id": "astrovision-sf",
+      "kind": "serial_limit",
+      "setType": "Insert",
+      "name": "Astrovision \u2014 SuperFractor",
+      "subjects": 20,
+      "serial_limit": 1,
+      "odds_denominator": 42777,
+      "anchor": false
+    },
+    {
+      "id": "cactus-mode-base",
+      "kind": "estimate",
+      "setType": "Insert",
+      "name": "Cactus Mode",
+      "subjects": 20,
+      "odds_denominator": 1200,
+      "printRun": 32
+    },
+    {
+      "id": "cactus-mode-sf",
+      "kind": "serial_limit",
+      "setType": "Insert",
+      "name": "Cactus Mode \u2014 SuperFractor",
+      "subjects": 20,
+      "serial_limit": 1,
+      "odds_denominator": 42777,
+      "anchor": false
+    },
+    {
+      "id": "base-autograph-variation-sf",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Base Autograph Variation \u2014 SuperFractor",
+      "subjects": 48,
+      "serial_limit": 1,
+      "odds_denominator": 26934,
+      "anchor": false
+    },
+    {
+      "id": "cactus-ink-sf",
+      "kind": "serial_limit",
+      "setType": "Auto",
+      "name": "Cactus Ink \u2014 SuperFractor",
+      "subjects": 49,
+      "serial_limit": 1,
+      "odds_denominator": 26934,
+      "anchor": false
+    }
+  ],
+  "replaces_source": {
+    "reason": "Full official checklist and odds; supersedes partial legacy rows.",
+    "source_fingerprint": "85f36e49ee6585825609aa09d2dd63edba49b0b20384a46212cbe880becf9f76"
+  }
+}
