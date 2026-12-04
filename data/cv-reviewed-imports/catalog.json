@@ -9742,6 +9742,17 @@
         "CAPTAIN AMERICA BROOKLYN STATUE": 5
       },
       "content_sha256": "ebf4f9a9591d9bfe47b9fa5a35c8c128c6531d1f72ca26eab8ef8510ad03ff7f"
+    },
+    {
+      "code": "2025_topps_archives_signature_series_active_player_edition_baseball",
+      "file": "2025_topps_archives_signature_series_active_player_edition_baseball.json",
+      "mode": "fill_empty",
+      "sport": "baseball",
+      "expected_rows": 125,
+      "expected_subset_counts": {
+        "Autograph Cards I": 125
+      },
+      "content_sha256": "8fc2c879002236c8478b5deb1d2ea10275156980c4debcc5df30499afc03380a"
     }
   ],
   "patches": [

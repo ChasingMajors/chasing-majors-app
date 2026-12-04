@@ -311,6 +311,16 @@
       "product": "Brooklyn Collection",
       "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Topps_Brooklyn_Collection_Checklist.pdf?v=1772572812",
       "identity_only": true
+    },
+    {
+      "Code": "2025_topps_archives_signature_series_active_player_edition_baseball",
+      "DisplayName": "2025 Topps Archives Signature Series Active Player Edition Baseball",
+      "year": "2025",
+      "sport": "baseball",
+      "manufacturer": "Topps",
+      "product": "Archives Signature Series Active Player Edition",
+      "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2025_Archives_Signature_Series_Active_Checklist.pdf?v=1751898115",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [
