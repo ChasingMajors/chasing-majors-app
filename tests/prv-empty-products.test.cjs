@@ -31,6 +31,7 @@ const IS_EMPTY=sliceFn('isEmptyProduct_');
 const FIND_BEST=sliceFn('findBestMatch');
 const RESOLVE_CODE=sliceFn('resolveByCode_');
 const RENDER_RESULTS=sliceFn('renderResults');
+const GROUP_HELPERS=script.slice(script.indexOf('// Owner display order'),script.indexOf('function renderResults('));
 // The typeahead handler is an inline event listener block.
 const TYPEAHEAD=sliceBetween('// ---------------- TYPEAHEAD ----------------','// ---------------- BUTTONS ----------------');
 
@@ -138,7 +139,7 @@ test('renderResults with no rows shows a Data unavailable card, not the old stri
     activeProduct:{checklist:{code:'CV1',sport:'baseball'}},
     selected:{DisplayName:'Topps Finest'},
   });
-  vm.runInContext(ESC+'\n'+RENDER_RESULTS,c);
+  vm.runInContext(ESC+'\n'+GROUP_HELPERS+'\n'+RENDER_RESULTS,c);
   c.renderResults({year:'2024',sport:'Baseball',manufacturer:'Topps',displayName:'Topps Finest'},[]);
   assert.match(el.innerHTML,/Data unavailable/);
   assert.match(el.innerHTML,/Print-run data isn't available/);
@@ -166,7 +167,7 @@ test('renderResults with rows renders the entries card (populated path)',()=>{
     renderPopInsights:()=>'',
     renderEntries(){},
   });
-  vm.runInContext(ESC+'\n'+RENDER_RESULTS,c);
+  vm.runInContext(ESC+'\n'+GROUP_HELPERS+'\n'+RENDER_RESULTS,c);
   c.renderResults({year:'2024',sport:'Baseball',manufacturer:'Topps',displayName:'Topps Chrome'},rows);
   assert.match(el.innerHTML,/entriesCard/);
   assert.match(el.innerHTML,/<strong>1<\/strong> entries/);
