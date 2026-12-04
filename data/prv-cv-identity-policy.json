@@ -211,6 +211,16 @@
       "product": "Bowman U Signature",
       "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/CheckList_26BUSF.pdf?v=1793639514",
       "identity_only": true
+    },
+    {
+      "Code": "2025_26_topps_chrome_updates_sapphire_basketball",
+      "DisplayName": "2025-26 Topps Chrome Updates Sapphire Basketball",
+      "year": "2025-26",
+      "sport": "basketball",
+      "manufacturer": "Topps",
+      "product": "Chrome Updates Sapphire",
+      "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/CheckList_26CUBK_SAPPHIRE_FINAL.pdf?v=1787941231",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [

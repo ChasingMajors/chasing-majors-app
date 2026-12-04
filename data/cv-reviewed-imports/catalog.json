@@ -9556,6 +9556,23 @@
         "SIGNATURE TRIBUTE TOM BRADY RELIC AUTOGRAPHS": 1
       },
       "content_sha256": "e32ccff70bcdc0370159d10007c713b18a16594258215a3d307cd812737fd481"
+    },
+    {
+      "code": "2025_26_topps_chrome_updates_sapphire_basketball",
+      "file": "2025_26_topps_chrome_updates_sapphire_basketball.json",
+      "mode": "fill_empty",
+      "sport": "basketball",
+      "expected_rows": 397,
+      "expected_subset_counts": {
+        "BASE CARDS": 200,
+        "SAPPHIRE SELECTIONS": 20,
+        "INFINITE SAPPHIRE": 20,
+        "TOPPS CHROME AUTOGRAPHS": 78,
+        "HAVOC MARKS": 21,
+        "1980 81 TOPPS BASKETBALL AUTOGRAPHS": 43,
+        "FUTURE STARS AUTOGRAPHS": 15
+      },
+      "content_sha256": "008af4b9df89aae0de633983a7f7769ad5e8b4904b24ce326b6e6e7ee2f5ab4e"
     }
   ],
   "patches": [
