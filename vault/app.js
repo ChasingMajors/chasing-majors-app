@@ -963,7 +963,7 @@ function renderResults(meta, rows) {
       <div class="productStats"><span><strong>${rows.length}</strong> entries</span>
       ${cv ? `<a href="/checklists/?code=${encodeURIComponent(cv.code)}&sport=${encodeURIComponent(cv.sport)}&type=product">Open checklist ↗</a>` : ''}</div>
     </section>
-    <section class="card entriesCard" aria-label="Print-run entries">
+    <section class="card entriesCard hideSerial" id="entriesCard" aria-label="Print-run entries">
       <div class="entryTools">
         <label>Find an entry<input id="entryQuery" type="search" placeholder="Refractor, autograph, gold…"></label>
         <label>Category<select id="entryCategory"><option value="">All categories</option>${categories.map(c=>`<option value="${esc(c)}">${esc(GROUP_TITLES[c])}</option>`).join('')}</select></label>
@@ -983,23 +983,9 @@ function renderResults(meta, rows) {
       <div id="entryList"></div>
       <button id="showMore" class="clearBtn" type="button" hidden>Show more entries</button>
     </section>
-    <details class="card" id="popDetails"><summary>Grading &amp; population insights</summary><div id="popInsightsCard"><p class="muted">Open to load grading data.</p></div></details>`;
+`;
   for (const id of ['entryQuery','entryCategory','entrySort','entrySerials']) document.getElementById(id).addEventListener(id==='entryQuery'?'input':'change',()=>{visibleLimit=60;renderEntries();});
   document.getElementById('showMore').onclick=()=>{visibleLimit+=60;renderEntries();};
-  const generation = searchGeneration;
-  const details = document.getElementById('popDetails');
-  details.addEventListener('toggle',async()=>{
-    if (!details.open || details.dataset.loaded) return;
-    details.dataset.loaded='1';
-    const target = document.getElementById('popInsightsCard');
-    target.innerHTML='<p role="status">Loading grading data…</p>';
-    try {
-      const data = await getStaticPopSummary_(meta.sport || selected.sport,selected.Code);
-      if (generation===searchGeneration) target.innerHTML=renderPopInsights(data);
-    } catch {
-      if (generation===searchGeneration) {target.innerHTML='<p>Grading data could not load. Close and reopen to retry.</p>';delete details.dataset.loaded;}
-    }
-  });
   renderEntries();
 }
 function renderEntries() {
@@ -1007,6 +993,7 @@ function renderEntries() {
   const category = document.getElementById('entryCategory').value;
   const sort = document.getElementById('entrySort').value;
   const showSerial=document.getElementById('entrySerials')?.checked===true;
+  document.getElementById('entriesCard')?.classList?.toggle('hideSerial',!showSerial);
   const matching=activeProduct.rows.filter(r=>(!category || entryGroup(r)===category) && `${r.set_name} ${r.section}`.toLowerCase().includes(query));
   const hiddenSerial=showSerial?0:matching.filter(r=>r.serial_limit!==null).length;
   let rows = orderEntries(matching.filter(r=>showSerial||r.serial_limit===null));
