@@ -261,6 +261,16 @@
       "product": "Alliance of American",
       "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/CheckList_19AAFB_VERSION1.pdf",
       "identity_only": true
+    },
+    {
+      "Code": "2021_22_topps_bowman_university_basketball",
+      "DisplayName": "2021-22 Topps Bowman University Basketball",
+      "year": "2021-22",
+      "sport": "basketball",
+      "manufacturer": "Topps",
+      "product": "Bowman University",
+      "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/BowmanUBasketballChecklist.pdf",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [

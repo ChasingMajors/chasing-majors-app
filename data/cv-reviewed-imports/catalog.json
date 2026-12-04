@@ -9634,6 +9634,30 @@
         "AUTOGRAPH CARDS": 104
       },
       "content_sha256": "990c8fa6af17247a52bbd52d2ca7fbe3d2adc6487213de03b7b476cf140d1566"
+    },
+    {
+      "code": "2021_22_topps_bowman_university_basketball",
+      "file": "2021_22_topps_bowman_university_basketball.json",
+      "mode": "fill_empty",
+      "sport": "basketball",
+      "expected_rows": 473,
+      "expected_subset_counts": {
+        "BOWMAN CHROME PROSPECTS": 100,
+        "BOWMAN PAPER PROSPECTS": 100,
+        "BOWMAN U SHORT PRINT IMAGE VARIATIONS": 10,
+        "2003 BOWMAN": 30,
+        "HEAT CHECK": 15,
+        "THE BIG KAHUNA": 25,
+        "BOWMAN INVICTA": 20,
+        "BOWMAN U SHORT PRINT IMAGE VARIATIONS AUTOGRAPH PARALLEL": 5,
+        "THE BIG KAHUNA AUTOGRAPH PARALLEL": 15,
+        "BOWMAN CHROME PROSPECT AUTOGRAPHS": 88,
+        "PRIME CHROME SIGNATURES": 30,
+        "BOWMAN INVICTA AUTOGRAPHS": 10,
+        "HEAT CHECK AUTOGRAPHS": 10,
+        "2003 BOWMAN AUTOGRAPHS": 15
+      },
+      "content_sha256": "4625302798c2d67c289f4f776f31a3ad09cd92a3be96051585d75546c02ccc5c"
     }
   ],
   "patches": [
