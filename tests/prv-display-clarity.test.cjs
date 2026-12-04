@@ -21,6 +21,8 @@ function sliceFn(name){
 
 const ESC=sliceFn('esc');
 const RENDER_ENTRIES=sliceFn('renderEntries');
+// Category grouping helpers used by renderEntries/renderResults (top-level consts and functions).
+const GROUP_HELPERS=script.slice(script.indexOf('// Owner display order'),script.indexOf('function renderResults('));
 
 // Render renderEntries against a single-row fixture and return the produced
 // entryList innerHTML.
@@ -41,7 +43,7 @@ function renderRow(row){
     fmtNum:x=>String(x),
   };
   vm.createContext(c);
-  vm.runInContext(ESC+'\n'+RENDER_ENTRIES,c);
+  vm.runInContext(ESC+'\n'+GROUP_HELPERS+'\n'+RENDER_ENTRIES,c);
   c.renderEntries();
   return nodes.entryList.innerHTML;
 }
