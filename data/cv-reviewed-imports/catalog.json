@@ -9573,6 +9573,18 @@
         "FUTURE STARS AUTOGRAPHS": 15
       },
       "content_sha256": "008af4b9df89aae0de633983a7f7769ad5e8b4904b24ce326b6e6e7ee2f5ab4e"
+    },
+    {
+      "code": "2026_topps_collector_kit_baseball",
+      "file": "2026_topps_collector_kit_baseball.json",
+      "mode": "fill_empty",
+      "sport": "baseball",
+      "expected_rows": 10,
+      "expected_subset_counts": {
+        "COLLECTOR KIT CARDS BASEBALL": 5,
+        "COLLECTOR KIT CARDS BASKETBALL": 5
+      },
+      "content_sha256": "0c7735c292708f017758196f84f0f519a1fdb891235e8afef58ff5657e9fe1aa"
     }
   ],
   "patches": [

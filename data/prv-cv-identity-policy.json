@@ -221,6 +221,16 @@
       "product": "Chrome Updates Sapphire",
       "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/CheckList_26CUBK_SAPPHIRE_FINAL.pdf?v=1787941231",
       "identity_only": true
+    },
+    {
+      "Code": "2026_topps_collector_kit_baseball",
+      "DisplayName": "2026 Topps Collector Kit Baseball",
+      "year": "2026",
+      "sport": "baseball",
+      "manufacturer": "Topps",
+      "product": "Collector Kit",
+      "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/Collector_Kit_1.pdf?v=1774449045",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [
