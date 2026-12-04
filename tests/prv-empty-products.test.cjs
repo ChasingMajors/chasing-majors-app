@@ -170,7 +170,7 @@ test('renderResults with rows renders the entries card (populated path)',()=>{
   vm.runInContext(ESC+'\n'+GROUP_HELPERS+'\n'+RENDER_RESULTS,c);
   c.renderResults({year:'2024',sport:'Baseball',manufacturer:'Topps',displayName:'Topps Chrome'},rows);
   assert.match(el.innerHTML,/entriesCard/);
-  assert.match(el.innerHTML,/<strong>1<\/strong> entries/);
+  assert.match(el.innerHTML,/<strong>1<\/strong> checklist entries/);
   assert.doesNotMatch(el.innerHTML,/Data unavailable/);
 });
 

@@ -960,7 +960,7 @@ function renderResults(meta, rows) {
     <section class="card productHeader">
       <div class="eyebrow">${[meta.year,meta.sport,meta.manufacturer].filter(Boolean).map(esc).join(' · ')}</div>
       <h2>${esc(meta.displayName || selected.DisplayName)}</h2>
-      <div class="productStats"><span><strong>${rows.length}</strong> entries</span>
+      <div class="productStats"><span><strong>${rows.length}</strong> checklist entries</span>
       ${cv ? `<a href="/checklists/?code=${encodeURIComponent(cv.code)}&sport=${encodeURIComponent(cv.sport)}&type=product">Open checklist ↗</a>` : ''}</div>
     </section>
     <section class="card entriesCard hideSerial" id="entriesCard" aria-label="Print-run entries">
@@ -979,7 +979,7 @@ function renderResults(meta, rows) {
           <dt>Checklist size</dt><dd>How many distinct cards make up this subset.</dd>
         </dl>
       </details>
-      <div class="entryColumns" aria-hidden="true"><span title="Estimated or reported copies produced">Set / parallel</span><span title="Estimated or reported copies produced">Print run</span><span title="Serial limit stamped per card (e.g. /25) — a ceiling, not a total made">Numbered</span><span title="Distinct cards in this subset">Checklist size</span></div>
+      <div id="entryColumnsTop"></div>
       <div id="entryList"></div>
       <button id="showMore" class="clearBtn" type="button" hidden>Show more entries</button>
     </section>
@@ -1002,8 +1002,10 @@ function renderEntries() {
   const labels={estimate:'Estimated',average:'Average',lower_bound:'At least',upper_bound:'Up to',reported:'Reported',serial_limit:'Numbered',unknown:'Print run unknown'};
   document.getElementById('entryCount').textContent=`${rows.length ? Math.min(rows.length,visibleLimit) : 0} of ${rows.length} entries${category || query ? ' matching filters' : ''}${hiddenSerial?` · ${hiddenSerial} serial-numbered hidden`:''}`;
   const grouped=sort==='source';let lastGroup=null;
+  const COLS=`<div class="entryColumns" aria-hidden="true"><span title="Estimated or reported copies produced">Set / parallel</span><span title="Estimated or reported copies produced">Print run</span><span title="Serial limit stamped per card (e.g. /25) — a ceiling, not a total made">Numbered</span><span title="Distinct cards in this subset">Checklist size</span></div>`;
+  const top=document.getElementById('entryColumnsTop');if(top)top.innerHTML=grouped?'':COLS;
   document.getElementById('entryList').innerHTML=rows.slice(0,visibleLimit).map(r=>{
-    const g=entryGroup(r),head=grouped&&g!==lastGroup?`<h3 class="entryGroup">${esc(GROUP_TITLES[g])}<span>${rows.filter(x=>entryGroup(x)===g).length}</span></h3>`:'';lastGroup=g;
+    const g=entryGroup(r),hid=hiddenSerial?matching.filter(x=>x.serial_limit!==null&&entryGroup(x)===g).length:0,head=grouped&&g!==lastGroup?`<h3 class="entryGroup">${esc(GROUP_TITLES[g])}<span>${rows.filter(x=>entryGroup(x)===g).length}${hid?` (${hid} SN’d hidden)`:''}</span></h3>${COLS}`:'';lastGroup=g;
     const m=r.measurement;
     const numberedOnly=r.serial_limit!==null;
     const whole=v=>v>0&&v<1?'<1':fmtNum(Math.round(v));
