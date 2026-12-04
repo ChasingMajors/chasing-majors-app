@@ -9621,6 +9621,19 @@
         "2009 BOWMAN AUTOGRAPH PARALLEL": 15
       },
       "content_sha256": "093aa35228d5c039b6713be504ef50951aa165f6d07432b571a1f45391e46ea6"
+    },
+    {
+      "code": "2019_topps_alliance_of_american_football",
+      "file": "2019_topps_alliance_of_american_football.json",
+      "mode": "fill_empty",
+      "sport": "football",
+      "expected_rows": 304,
+      "expected_subset_counts": {
+        "Base Cards": 175,
+        "FUTURE STARS": 25,
+        "AUTOGRAPH CARDS": 104
+      },
+      "content_sha256": "990c8fa6af17247a52bbd52d2ca7fbe3d2adc6487213de03b7b476cf140d1566"
     }
   ],
   "patches": [

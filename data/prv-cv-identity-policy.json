@@ -251,6 +251,16 @@
       "product": "Bowman University Chrome",
       "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2023BowmanUChromeBasketballChecklist.pdf",
       "identity_only": true
+    },
+    {
+      "Code": "2019_topps_alliance_of_american_football",
+      "DisplayName": "2019 Topps Alliance of American Football",
+      "year": "2019",
+      "sport": "football",
+      "manufacturer": "Topps",
+      "product": "Alliance of American",
+      "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/CheckList_19AAFB_VERSION1.pdf",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [
