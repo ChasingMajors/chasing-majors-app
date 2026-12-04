@@ -1034,7 +1034,7 @@ function renderEntries() {
   if (sort==='name') rows.sort((a,b)=>a.set_name.localeCompare(b.set_name));
   const labels={estimate:'Estimated',average:'Average',lower_bound:'At least',upper_bound:'Up to',reported:'Reported',serial_limit:'Numbered',unknown:'Print run unknown'};
   document.getElementById('entryCount').textContent=`${rows.length ? Math.min(rows.length,visibleLimit) : 0} of ${rows.length} entries${category || query ? ' matching filters' : ''}${hiddenSerial?` · ${hiddenSerial} serial-numbered hidden`:''}`;
-  const grouped=sort==='source';let lastGroup=null;
+  const grouped=sort==='source';let lastGroup=null,lastSubset=null;
   const COLS=`<div class="entryColumns" aria-hidden="true"><span title="Estimated or reported copies produced">Set / parallel</span><span title="Estimated or reported copies produced">Print run</span><span title="Serial limit stamped per card (e.g. /25) — a ceiling, not a total made">Numbered</span><span title="Distinct cards in this subset">Checklist size</span></div>`;
   const top=document.getElementById('entryColumnsTop');if(top)top.innerHTML=grouped?'':COLS;
   document.getElementById('entryList').innerHTML=rows.slice(0,visibleLimit).map(r=>{
@@ -1045,11 +1045,14 @@ function renderEntries() {
     const qualifier=(numberedOnly?'No print-run estimate':labels[m.kind])+(m.scope==='per_card'?' · per card':'');
     const prefix={lower_bound:'≥',upper_bound:'≤'}[m.kind] || '';
     const srNumber=numberedOnly?`No known print run; serial limit /${esc(r.serial_limit)}`:m.value===null?'Print run unknown':`${qualifier} print run ${whole(m.value)}`;
-    return head+`<div class="entry"><div class="entryRow">
-      <span class="entryName"><strong>${esc(r.set_name)}</strong></span>
-      <span class="entryNumber"><span class="srOnly">${esc(srNumber)}</span>${(()=>{const shown=numberedOnly||m.value===null?'—':prefix+whole(m.value),lab=activeProduct.calculation_provenance?.lab_provenance,rid=String(r.id||'').split(':print-run-lab:')[1];return lab&&rid&&shown!=='—'?`<button type="button" class="prLink" data-lab-row="${esc(rid)}" aria-label="${esc(srNumber)}. Show pack odds"><strong aria-hidden="true">${shown}</strong></button>`:`<strong aria-hidden="true">${shown}</strong>`;})()}</span>
+    // Checklist size repeats for every parallel of a subset: show it on the subset's first row only (grouped view).
+    const sub=g+'\0'+entrySubset(r),firstOfSubset=!grouped||sub!==lastSubset;lastSubset=sub;
+    const sizeText=firstOfSubset&&r.checklist_size!==null?fmtNum(r.checklist_size):'';
+    return head+`<div class="entry${firstOfSubset?'':' entryCont'}"><div class="entryRow">
+      <span class="entryName"><strong>${esc(r.set_name)}</strong>${sizeText?`<small class="entrySizeInline">${sizeText} cards</small>`:''}</span>
+      <span class="entryNumber${numberedOnly?' isSerial':''}"><span class="srOnly">${esc(srNumber)}</span>${numberedOnly?`<strong class="mobileSerial" aria-hidden="true">/${esc(r.serial_limit)}</strong>`:''}${(()=>{const shown=numberedOnly||m.value===null?'—':prefix+whole(m.value),lab=activeProduct.calculation_provenance?.lab_provenance,rid=String(r.id||'').split(':print-run-lab:')[1];return lab&&rid&&shown!=='—'?`<button type="button" class="prLink" data-lab-row="${esc(rid)}" aria-label="${esc(srNumber)}. Show pack odds"><strong aria-hidden="true">${shown}</strong></button>`:`<strong aria-hidden="true">${shown}</strong>`;})()}</span>
       <span class="entrySerial"><span class="mobileLabel">Numbered </span>${r.serial_limit===null?'—':'/'+esc(r.serial_limit)}</span>
-      <span class="entrySize"><span class="srOnly">Checklist size: </span><span class="mobileLabel" aria-hidden="true">Checklist size </span>${r.checklist_size===null?'—':fmtNum(r.checklist_size)}</span>
+      <span class="entrySize"><span class="srOnly">Checklist size: </span><span class="mobileLabel" aria-hidden="true">Checklist size </span>${firstOfSubset?(r.checklist_size===null?'—':fmtNum(r.checklist_size)):''}</span>
       </div></div>`;
   }).join('') || '<p class="emptyEntries">No entries match these filters.</p>';
   document.getElementById('showMore').hidden=rows.length<=visibleLimit;
