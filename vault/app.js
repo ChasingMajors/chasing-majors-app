@@ -915,6 +915,31 @@ function injectScrollTopButton() {
 }
 
 // ---------------- RENDER ----------------
+// Owner display order: Base, Variations, Inserts, Autographs (incl. autographed relics), Relics/Memorabilia, Other.
+const ENTRY_GROUPS=['Base','Variations','Inserts','Autographs','Relics','Other'];
+const GROUP_TITLES={Base:'Base',Variations:'Variations',Inserts:'Inserts',Autographs:'Autographs',Relics:'Relics & Memorabilia',Other:'Other'};
+function entryGroup(r){
+  const c=String(r.category||'').toLowerCase(),sec=String(r.section||'').toLowerCase(),name=String(r.set_name||''),all=`${c} ${sec} ${name}`.toLowerCase();
+  if(/\b(auto(graph)?s?|auto\.|signatures?|signed|signings?)\b/.test(all)&&!/facsimile/.test(all))return 'Autographs';
+  if(/^relics?$/.test(c)||/^relic/.test(sec)||/\b(relics?|memorabilia|patch(es)?|jerseys?|fabrics?|swatch(es)?|remnants?|bat knobs?|shoes?|game[- ]used|game[- ]worn)\b/i.test(name))return 'Relics';
+  if(/^variations?$/.test(c)||/^variation/.test(sec)||/\bvariations?\b/i.test(name))return 'Variations';
+  if(/^base$/.test(c)||/^base/.test(sec)||(/^parallels?$/.test(c)&&/^base\b/i.test(name)))return 'Base';
+  if(/^inserts?$/.test(c)||/^insert/.test(sec)||/^parallels?$/.test(c))return 'Inserts';
+  return 'Other';
+}
+const entrySubset=r=>String(r.set_name||'').split(/ — | - /)[0].trim();
+const entryCount=r=>r.measurement?.value??r.serial_limit??-1;
+function orderEntries(rows){
+  const groups=new Map(ENTRY_GROUPS.map(g=>[g,new Map()]));
+  for(const r of rows){const g=groups.get(entryGroup(r)),k=entrySubset(r);if(!g.has(k))g.set(k,[]);g.get(k).push(r);}
+  const out=[];
+  for(const g of ENTRY_GROUPS){
+    const subsets=[...groups.get(g).values()].map(list=>list.sort((a,b)=>entryCount(b)-entryCount(a)));
+    subsets.sort((a,b)=>entryCount(b[0])-entryCount(a[0])||entrySubset(a[0]).localeCompare(entrySubset(b[0])));
+    for(const list of subsets)out.push(...list);
+  }
+  return out;
+}
 function renderResults(meta, rows) {
   if (!rows.length) {
     const cv = activeProduct && activeProduct.checklist;
@@ -928,7 +953,7 @@ function renderResults(meta, rows) {
     </section>`;
     return;
   }
-  const categories = [...new Set(rows.map(r => r.category))].sort();
+  const categories = ENTRY_GROUPS.filter(g=>rows.some(r=>entryGroup(r)===g));
   const cv = activeProduct.checklist;
   elResults.innerHTML = `
     <section class="card productHeader">
@@ -940,8 +965,8 @@ function renderResults(meta, rows) {
     <section class="card entriesCard" aria-label="Print-run entries">
       <div class="entryTools">
         <label>Find an entry<input id="entryQuery" type="search" placeholder="Refractor, autograph, gold…"></label>
-        <label>Category<select id="entryCategory"><option value="">All categories</option>${categories.map(c=>`<option>${esc(c)}</option>`).join('')}</select></label>
-        <label>Sort<select id="entrySort"><option value="source">Default order</option><option value="low">Count: low to high</option><option value="name">Name: A–Z</option></select></label>
+        <label>Category<select id="entryCategory"><option value="">All categories</option>${categories.map(c=>`<option value="${esc(c)}">${esc(GROUP_TITLES[c])}</option>`).join('')}</select></label>
+        <label>Sort<select id="entrySort"><option value="source">Category order · highest first</option><option value="low">Count: low to high</option><option value="name">Name: A–Z</option></select></label>
       </div>
       <div id="entryCount" class="muted" role="status"></div>
       <details class="entryLegend">
@@ -979,12 +1004,14 @@ function renderEntries() {
   const query = document.getElementById('entryQuery').value.toLowerCase().trim();
   const category = document.getElementById('entryCategory').value;
   const sort = document.getElementById('entrySort').value;
-  let rows = activeProduct.rows.filter(r=>(!category || r.category===category) && `${r.set_name} ${r.section}`.toLowerCase().includes(query));
+  let rows = orderEntries(activeProduct.rows.filter(r=>(!category || entryGroup(r)===category) && `${r.set_name} ${r.section}`.toLowerCase().includes(query)));
   if (sort==='low') rows.sort((a,b)=>(a.measurement.value??Infinity)-(b.measurement.value??Infinity));
   if (sort==='name') rows.sort((a,b)=>a.set_name.localeCompare(b.set_name));
   const labels={estimate:'Estimated',average:'Average',lower_bound:'At least',upper_bound:'Up to',reported:'Reported',serial_limit:'Numbered',unknown:'Print run unknown'};
   document.getElementById('entryCount').textContent=`${rows.length ? Math.min(rows.length,visibleLimit) : 0} of ${rows.length} entries${category || query ? ' matching filters' : ''}`;
+  const grouped=sort==='source';let lastGroup=null;
   document.getElementById('entryList').innerHTML=rows.slice(0,visibleLimit).map(r=>{
+    const g=entryGroup(r),head=grouped&&g!==lastGroup?`<h3 class="entryGroup">${esc(GROUP_TITLES[g])}<span>${rows.filter(x=>entryGroup(x)===g).length}</span></h3>`:'';lastGroup=g;
     const m=r.measurement;
     const numberedOnly=m.value===null&&r.serial_limit!==null;
     const qualifier=(numberedOnly?'No print-run estimate':labels[m.kind])+(m.scope==='per_card'?' · per card':'');
@@ -992,7 +1019,7 @@ function renderEntries() {
     const srNumber=m.value===null
       ? (numberedOnly?`No known print run; serial limit /${esc(r.serial_limit)}`:'Print run unknown')
       : `${qualifier} print run ${fmtNum(m.value)}`;
-    return `<div class="entry"><div class="entryRow">
+    return head+`<div class="entry"><div class="entryRow">
       <span class="entryName"><strong>${esc(r.set_name)}</strong></span>
       <span class="entryNumber"><span class="srOnly">${esc(srNumber)}</span><strong aria-hidden="true">${m.value===null?'—':prefix+fmtNum(m.value)}</strong></span>
       <span class="entrySerial"><span class="mobileLabel">Numbered </span>${r.serial_limit===null?'—':'/'+esc(r.serial_limit)}</span>
