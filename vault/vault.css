@@ -154,3 +154,23 @@ html[data-theme="dark"] .entry{border-bottom-color:rgba(255,255,255,.08)}
 @media(max-width:600px){.oddsInner{padding:18px 16px}.oddsTable th,.oddsTable td{padding:8px}}
 .oddsTable .short{display:none}
 @media(max-width:600px){.oddsTable .long{display:none}.oddsTable .short{display:inline}.oddsTable{font-size:13px}.oddsTable th{font-size:11px}}
+/* Checklist size: first row of each subset; inline under the name on phones. */
+.entrySizeInline,.mobileSerial{display:none}
+.entryCont .entryRow{padding-top:10px;padding-bottom:10px}
+@media(max-width:820px){
+  .entryRow,.hideSerial .entryRow{grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:12px 4px}
+  .entrySerial,.entrySize{display:none!important}
+  .entrySizeInline{display:block;margin-top:3px;font-size:12px;color:var(--sub)}
+  .entryNumber{text-align:right}
+  .entryNumber.isSerial>strong:not(.mobileSerial){display:none}
+  .entryNumber.isSerial .mobileSerial{display:inline;color:var(--num)}
+  .entryName strong{font-size:15px}
+  .entryGroup{font-size:18px;padding:0 4px 8px;flex-wrap:wrap;gap:4px 8px}
+  .entryColumns{display:none!important}
+  .resultsWrap .card{padding:18px 14px}
+  .productHeader h2{font-size:26px}
+  .appTitle{font-size:34px}
+  .heroText{font-size:17px;margin-bottom:18px}
+  .entryTools{gap:10px}
+}
+@media(max-width:820px){.siteNav{justify-content:flex-start;overflow-x:auto;gap:22px;padding:0 16px;scrollbar-width:none}.siteNav::-webkit-scrollbar{display:none}}
