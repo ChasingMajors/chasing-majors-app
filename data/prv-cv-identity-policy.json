@@ -291,6 +291,16 @@
       "product": "Chrome McDonald's All American",
       "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2022McDonaldsAllAmericanChecklist.pdf",
       "identity_only": true
+    },
+    {
+      "Code": "2026_topps_national_sports_collectors_convention_baseball",
+      "DisplayName": "2026 Topps National Sports Collectors Convention Baseball",
+      "year": "2026",
+      "sport": "baseball",
+      "manufacturer": "Topps",
+      "product": "National Sports Collectors Convention",
+      "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_National_Sports_Collectors_Convention_26NSCC_-_Checklist_1.pdf?v=1785264843",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [
