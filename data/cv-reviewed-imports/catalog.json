@@ -9753,6 +9753,24 @@
         "Autograph Cards I": 125
       },
       "content_sha256": "8fc2c879002236c8478b5deb1d2ea10275156980c4debcc5df30499afc03380a"
+    },
+    {
+      "code": "2025_topps_welcome_to_the_club_baseball",
+      "file": "2025_topps_welcome_to_the_club_baseball.json",
+      "mode": "fill_empty",
+      "sport": "baseball",
+      "expected_rows": 74,
+      "expected_subset_counts": {
+        "Base Cards": 36,
+        "DUAL-SUBJECT INSERTS": 11,
+        "OHTANI KANJI LANGUAGE VARIATION": 3,
+        "3x MVP CLUB ART CARD SSP": 1,
+        "SINGLE-SUBJECT ON-CARD AUTOGRAPHS": 6,
+        "SINGLE-SUBJECT CUT SIGNATURES": 6,
+        "DUAL-SUBJECT ON-CARD AUTOGRAPHS": 5,
+        "DUAL-SUBJECT ON-CARD AUTOGRAPHS + CUT SIGNATURES": 6
+      },
+      "content_sha256": "b11fd18deea1fbe2dddda2c6d22200bbf2b4bbd4bfc6bd78af176c9841ce8e2a"
     }
   ],
   "patches": [

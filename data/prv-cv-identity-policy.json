@@ -321,6 +321,16 @@
       "product": "Archives Signature Series Active Player Edition",
       "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2025_Archives_Signature_Series_Active_Checklist.pdf?v=1751898115",
       "identity_only": true
+    },
+    {
+      "Code": "2025_topps_welcome_to_the_club_baseball",
+      "DisplayName": "2025 Topps Welcome to the Club Baseball",
+      "year": "2025",
+      "sport": "baseball",
+      "manufacturer": "Topps",
+      "product": "Welcome to the Club",
+      "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2025_Welcome_to_the_Club_3x_MVP_Checklist_2cebca46-6143-4bb6-8b2d-91f504915119.pdf?v=1768251162",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [
