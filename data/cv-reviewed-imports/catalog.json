@@ -9658,6 +9658,23 @@
         "2003 BOWMAN AUTOGRAPHS": 15
       },
       "content_sha256": "4625302798c2d67c289f4f776f31a3ad09cd92a3be96051585d75546c02ccc5c"
+    },
+    {
+      "code": "2021_22_topps_overtime_elite_chrome_basketball",
+      "file": "2021_22_topps_overtime_elite_chrome_basketball.json",
+      "mode": "fill_empty",
+      "sport": "basketball",
+      "expected_rows": 237,
+      "expected_subset_counts": {
+        "Base Cards": 100,
+        "BASE CARD FUTURE SO BRIGHT IMAGE VARIATION": 10,
+        "LEVITATE": 15,
+        "FUTURE PROBLEMS": 13,
+        "1969 TOPPS BASKETBALL": 24,
+        "SUPERFLY": 24,
+        "CHROME AUTOGRAPHS VARIATION": 51
+      },
+      "content_sha256": "57673b414115dbaa5177ab4e1411330ce6d76e325546eb81a4f59ab65a34cb00"
     }
   ],
   "patches": [
