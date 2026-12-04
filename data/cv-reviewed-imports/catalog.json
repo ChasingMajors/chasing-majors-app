@@ -9722,6 +9722,26 @@
         "THE NATIONAL COLLECTION": 30
       },
       "content_sha256": "d4e1c3d4bc55c327461ebeed3b449537edc44abddeea01a70f146c9df3db60fc"
+    },
+    {
+      "code": "2026_topps_brooklyn_collection_baseball",
+      "file": "2026_topps_brooklyn_collection_baseball.json",
+      "mode": "fill_empty",
+      "sport": "baseball",
+      "expected_rows": 199,
+      "expected_subset_counts": {
+        "BASE CARDS": 39,
+        "40 M.O.D.O.K.": 10,
+        "NEW YORKS HEROES": 25,
+        "CAPTAIN AMERICA WELCOME TO BROOKLYN POSTCARD": 25,
+        "TEAM CAP": 25,
+        "LIVING LEGEND": 25,
+        "TOPPS DISTINGUISHED SERVICE": 25,
+        "CAPTAIN AMERICA YOU ARE WORTHY PETG CARD": 10,
+        "BORN ON THE 4TH OF JULY": 10,
+        "CAPTAIN AMERICA BROOKLYN STATUE": 5
+      },
+      "content_sha256": "ebf4f9a9591d9bfe47b9fa5a35c8c128c6531d1f72ca26eab8ef8510ad03ff7f"
     }
   ],
   "patches": [
