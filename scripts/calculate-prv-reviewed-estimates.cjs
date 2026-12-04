@@ -1,6 +1,6 @@
 'use strict';
 const model=require('../shared/vault-model.js');
-const method='reviewed_creator_estimates_v1';
+const method='reviewed_creator_estimates_v1',LAB='print_run_lab_estimates_v1';
 function validateTarget(input,cv){
  const matches=cv.filter(p=>p.Code===input.code);
  if(matches.length!==1)throw Error('Reviewed estimate requires one existing exact CV identity');
@@ -14,7 +14,8 @@ function sourceURL(value){
  return url.href;
 }
 function calculate(input){
- if(input.schema_version!==4||input.method?.name!==method||!input.code||input.meta?.code!==input.code||!input.meta?.displayName||!input.meta?.sport)throw Error('Invalid reviewed estimate identity or method');
+ const lab=input.method?.name===LAB;
+ if(input.schema_version!==4||![method,LAB].includes(input.method?.name)||!input.code||input.meta?.code!==input.code||!input.meta?.displayName||!input.meta?.sport)throw Error('Invalid reviewed estimate identity or method');
  if(input.anchors!==undefined||input.formats!==undefined||input.odds_rows!==undefined||input.estimated_packs!==undefined||input.method.round_estimates_to!==undefined)throw Error('Direct estimates cannot use odds calibration or rounding');
  const url=sourceURL(input.sources?.estimate_url),date=input.sources?.reviewed_date;
  if(!/^\d{4}-\d{2}-\d{2}$/.test(date||'')||!Number.isFinite(Date.parse(date))||new Date(date).toISOString().slice(0,10)!==date)throw Error('Valid estimate review date required');
@@ -23,20 +24,36 @@ function calculate(input){
  const rows=input.records.map((r,i)=>{
   if(typeof r.id!=='string'||!r.id||seen.has(r.id))throw Error('Duplicate or missing reviewed estimate ID');seen.add(r.id);
   if(typeof r.name!=='string'||!r.name.trim()||!Object.hasOwn(types,r.category)||!Number.isInteger(r.subjects)||r.subjects<0)throw Error('Invalid reviewed estimate label or checklist size');
-  if(r.kind!=='estimate'||!Number.isFinite(r.estimate)||r.estimate<=0||r.estimate>Number.MAX_SAFE_INTEGER||r.serial_limit!==null)throw Error('Reviewed estimates must stay unnumbered estimates');
+  const serialRow=lab&&r.kind==='serial';
+  if(serialRow){if(!Number.isInteger(r.serial_limit)||r.serial_limit<=0||r.estimate!==undefined||typeof r.serial_source!=='string'||!r.serial_source)throw Error('Print Run Lab serial rows need a sourced serial limit and no estimate');}
+  else if(r.kind!=='estimate'||!Number.isFinite(r.estimate)||r.estimate<=0||r.estimate>Number.MAX_SAFE_INTEGER||r.serial_limit!==null)throw Error('Reviewed estimates must stay unnumbered estimates');
   if(['odds','odds_denominator','odds_by_format','proof','round_to'].some(k=>r[k]!==undefined))throw Error('Direct estimates cannot invent odds, proofs or rounding');
   if(r.parallel!==undefined&&typeof r.parallel!=='string')throw Error('Invalid reviewed estimate parallel');
   const group=JSON.stringify([r.category,r.name.trim(),r.parallel||'']);if(groups.has(group))throw Error('Duplicate reviewed estimate subset');groups.add(group);
-  const notes='Unverified creator estimate of copies per card; not manufacturer-confirmed. Source-reported estimate retained exactly, without rounding.';
+  const notes=lab?'Print Run Lab estimate of copies per card (weighted fit of the official odds to numbered anchors; passed the leave-one-anchor-out stability rule). Not manufacturer-confirmed.':'Unverified creator estimate of copies per card; not manufacturer-confirmed. Source-reported estimate retained exactly, without rounding.';
+  if(serialRow){
+   const v=r.serial_limit,raw={code:input.code,setType:types[r.category],setLine:r.name.trim(),parallel:r.parallel||'',printRun:v,serial:'/'+v,subSetSize:r.subjects||'',
+    notes:v>1?'Serial-numbered parallel: at most '+v+' copies of each card ('+r.serial_source+'). Not an estimate.':'One-of-one serial designation per card ('+r.serial_source+').',cmURL:url};
+   const row=model.row(raw,input.code,i+1);row.id=input.code+':print-run-lab:'+r.id;
+   row.measurement={value:v,kind:v>1?'upper_bound':'serial_limit',unit:'cards',scope:'per_card',basis:'nominal_serial_ceiling',upper_bound:v};
+   row.source={url,reviewed_date:date,serial_source:r.serial_source};row.estimate_provenance={method:input.method.name,serial_only:true,source_page:r.page??null};
+   return row;
+  }
   const raw={code:input.code,setType:types[r.category],setLine:r.name.trim(),parallel:r.parallel||'',printRun:r.estimate,serial:'',subSetSize:r.subjects||'',notes,cmURL:url};
   const row=model.row(raw,input.code,i+1);
   if(row.serial_limit!==null)throw Error('Reviewed estimate label cannot claim a serial limit');
-  row.id=input.code+':reviewed-estimate:'+r.id;
-  row.measurement={value:r.estimate,kind:'estimate',unit:'cards',scope:'per_card',basis:'reviewed_creator_estimate',verified:false};
+  row.id=input.code+(lab?':print-run-lab:':':reviewed-estimate:')+r.id;
+  row.measurement={value:r.estimate,kind:'estimate',unit:'cards',scope:'per_card',basis:lab?'print_run_lab_estimate':'reviewed_creator_estimate',verified:false};
   row.source={url,reviewed_date:date};
-  row.estimate_provenance={method,reported_value:r.estimate,rounded:false,source_page:r.page??null};
+  row.estimate_provenance={method:input.method.name,reported_value:r.estimate,rounded:false,source_page:r.page??null};
   return row;
  });
- return {schema_version:2,meta:input.meta,rows,calculation_provenance:{method:input.method,sources:input.sources,basis:'reviewed_creator_estimate',verified:false}};
+ // Print Run Lab inputs may carry the product's reviewed serial-ceiling input (schema 3) so those rows are kept.
+ if(lab&&input.numbered_input!==undefined){
+  const n=input.numbered_input;if(n.code!==input.code)throw Error('Numbered input must be for the same product');
+  const extra=require('./calculate-prv-numbered.cjs').calculate(n).rows;
+  for(const r of extra){if(rows.some(x=>x.id===r.id))throw Error('Duplicate PRV row id');rows.push(r);}
+ }
+ return {schema_version:2,meta:input.meta,rows,calculation_provenance:{method:input.method,sources:input.sources,basis:lab?'print_run_lab_estimate':'reviewed_creator_estimate',verified:false,...(lab?{lab_provenance:input.lab_provenance,numbered_method:input.numbered_input?.method??null}:{})}};
 }
 module.exports={calculate,validateTarget};
