@@ -121,3 +121,7 @@ html[data-theme="dark"] .entry{border-bottom-color:rgba(255,255,255,.08)}
 @media(max-width:820px){.resultsWrap .card{padding:20px 18px;border-radius:16px}}
 .searchCard{background:transparent!important;box-shadow:none!important;border:0}
 .eyebrow{text-transform:capitalize}
+.entryGroup{display:flex;align-items:baseline;gap:10px;margin:28px 0 4px;padding:0 12px 8px;font-size:20px;font-weight:600;letter-spacing:-.015em;border-bottom:1px solid var(--line)}
+.entryGroup span{font-size:13px;font-weight:500;color:var(--sub)}
+#entryList>.entryGroup:first-child{margin-top:8px}
+.entryGroup{scroll-margin-top:64px}
