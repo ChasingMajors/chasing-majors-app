@@ -281,6 +281,16 @@
       "product": "Overtime Elite Chrome",
       "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/202122ToppsChromeOvertimeEliteBasketballChecklist.pdf",
       "identity_only": true
+    },
+    {
+      "Code": "2022_topps_chrome_mcdonald_s_all_american_basketball",
+      "DisplayName": "2022 Topps Chrome McDonald's All American Basketball",
+      "year": "2022",
+      "sport": "basketball",
+      "manufacturer": "Topps",
+      "product": "Chrome McDonald's All American",
+      "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2022McDonaldsAllAmericanChecklist.pdf",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [

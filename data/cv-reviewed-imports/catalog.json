@@ -9675,6 +9675,24 @@
         "CHROME AUTOGRAPHS VARIATION": 51
       },
       "content_sha256": "57673b414115dbaa5177ab4e1411330ce6d76e325546eb81a4f59ab65a34cb00"
+    },
+    {
+      "code": "2022_topps_chrome_mcdonald_s_all_american_basketball",
+      "file": "2022_topps_chrome_mcdonald_s_all_american_basketball.json",
+      "mode": "fill_empty",
+      "sport": "basketball",
+      "expected_rows": 275,
+      "expected_subset_counts": {
+        "Base Cards": 100,
+        "BASE CARD IMAGE VARIATIONS": 10,
+        "HOOPERS": 20,
+        "FUTURE STARS": 15,
+        "2006 TOPPS MCDONALDS ALL AMERICAN": 25,
+        "2022 MCDONALDS ALL AMERICAN RED N GOLD VIBRATIONS": 20,
+        "CHROME AUTOGRAPHS VARIATION": 44,
+        "PAPER AUTOGRAPHS": 41
+      },
+      "content_sha256": "ef7a5a3af2466981c7946becf405619b06e5c90bf7afe6197023cd251eddc1eb"
     }
   ],
   "patches": [
