@@ -241,6 +241,16 @@
       "product": "Collector Kit Wave 2",
       "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Collector_Kit_Wave_2_Checklist.pdf?v=1790604076",
       "identity_only": true
+    },
+    {
+      "Code": "2022_23_bowman_university_chrome_basketball",
+      "DisplayName": "2022-23 Bowman University Chrome Basketball",
+      "year": "2022-23",
+      "sport": "basketball",
+      "manufacturer": "Topps",
+      "product": "Bowman University Chrome",
+      "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2023BowmanUChromeBasketballChecklist.pdf",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [

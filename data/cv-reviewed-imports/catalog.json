@@ -9597,6 +9597,30 @@
         "COLLECTOR KIT CARDS WAVE 2 FOOTBALL": 5
       },
       "content_sha256": "c4bd5a4a48b6c0b38d14c6244e7fcdfed9b80766eb4c30a2dc9e38b35f1ab230"
+    },
+    {
+      "code": "2022_23_bowman_university_chrome_basketball",
+      "file": "2022_23_bowman_university_chrome_basketball.json",
+      "mode": "fill_empty",
+      "sport": "basketball",
+      "expected_rows": 388,
+      "expected_subset_counts": {
+        "BOWMAN CHROME PROSPECTS": 100,
+        "EXTENDED SET BOWMAN CHROME PROSPECTS SHORT PRINT": 1,
+        "BOWMAN U SHORT PRINT IMAGE VARIATIONS": 10,
+        "2009 BOWMAN": 30,
+        "SKYSCRAPING": 15,
+        "THE BIG KAHUNA": 25,
+        "BOWMAN INVICTA": 20,
+        "BOWMAN U SHORT PRINT IMAGE VARIATIONS AUTOGRAPH PARALLEL": 5,
+        "BOWMAN CHROME PROSPECTS AUTOGRAPH PARALLEL": 102,
+        "PRIME CHROME SIGNATURES": 30,
+        "THE BIG KAHUNA AUTOGRAPH PARALLEL": 15,
+        "BOWMAN INVICTA AUTOGRAPH PARALLEL": 10,
+        "SKYSCRAPING AUTOGRAPH PARALLEL": 10,
+        "2009 BOWMAN AUTOGRAPH PARALLEL": 15
+      },
+      "content_sha256": "093aa35228d5c039b6713be504ef50951aa165f6d07432b571a1f45391e46ea6"
     }
   ],
   "patches": [
