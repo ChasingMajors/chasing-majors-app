@@ -34,6 +34,7 @@ function renderRow(row){
     entryCount:{textContent:''},
     entryList:{innerHTML:''},
     showMore:{hidden:false},
+    entrySerials:{checked:true},
   };
   const c={
     console,String,Number,Array,Boolean,JSON,Math,Date,Object,encodeURIComponent,
@@ -77,7 +78,8 @@ test('lower_bound row shows an inline floor without a bubble',()=>{
 test('estimate uses an inline approximation and retains accessible per-card scope',()=>{
   const html=renderRow({...base,measurement:{value:12,kind:'estimate',scope:'per_card'},serial_limit:null,checklist_size:50});
   assert.doesNotMatch(html,/class="entryQualifier"/);
-  assert.match(html,/>≈12<\/strong>/);
+  assert.match(html,/>12<\/strong>/);
+  assert.doesNotMatch(html,/≈/);
   assert.match(html,/Estimated · per card print run 12/);
 });
 
@@ -104,4 +106,10 @@ test('serial and checklist cells keep srOnly / mobileLabel accessibility hooks',
   assert.match(html,/class="entrySerial"><span class="mobileLabel">Numbered <\/span>\/25/);
   assert.match(html,/<span class="srOnly">Checklist size: <\/span>/);
   assert.match(html,/<span class="mobileLabel" aria-hidden="true">Checklist size <\/span>/);
+});
+
+test('estimates are whole numbers; serial-numbered rows show only the serial and hide by default',()=>{
+  assert.match(renderRow({...base,measurement:{value:26409.704,kind:'estimate',scope:'per_card'},serial_limit:null,checklist_size:300}),/>26410<\/strong>/);
+  const sn=renderRow({...base,measurement:{value:275,kind:'upper_bound',scope:'per_card'},serial_limit:275,checklist_size:300});
+  assert.match(sn,/<strong[^>]*>—<\/strong>/);assert.match(sn,/\/275/);assert.doesNotMatch(sn,/≤275/);
 });

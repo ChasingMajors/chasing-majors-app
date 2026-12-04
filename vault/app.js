@@ -935,7 +935,8 @@ function orderEntries(rows){
   const out=[];
   for(const g of ENTRY_GROUPS){
     const subsets=[...groups.get(g).values()].map(list=>list.sort((a,b)=>entryCount(b)-entryCount(a)));
-    subsets.sort((a,b)=>entryCount(b[0])-entryCount(a[0])||entrySubset(a[0]).localeCompare(entrySubset(b[0])));
+    const main=list=>g==='Base'&&/^(\[?base\]?|base cards|base set)$/i.test(entrySubset(list[0]))?1:0;
+    subsets.sort((a,b)=>main(b)-main(a)||entryCount(b[0])-entryCount(a[0])||entrySubset(a[0]).localeCompare(entrySubset(b[0])));
     for(const list of subsets)out.push(...list);
   }
   return out;
@@ -966,7 +967,8 @@ function renderResults(meta, rows) {
       <div class="entryTools">
         <label>Find an entry<input id="entryQuery" type="search" placeholder="Refractor, autograph, gold…"></label>
         <label>Category<select id="entryCategory"><option value="">All categories</option>${categories.map(c=>`<option value="${esc(c)}">${esc(GROUP_TITLES[c])}</option>`).join('')}</select></label>
-        <label>Sort<select id="entrySort"><option value="source">Category order · highest first</option><option value="low">Count: low to high</option><option value="name">Name: A–Z</option></select></label>
+        <label class="serialToggle"><input id="entrySerials" type="checkbox"> Show serial-numbered parallels</label>
+        <label>Sort<select id="entrySort"><option value="source">Highest first</option><option value="low">Count: low to high</option><option value="name">Name: A–Z</option></select></label>
       </div>
       <div id="entryCount" class="muted" role="status"></div>
       <details class="entryLegend">
@@ -982,7 +984,7 @@ function renderResults(meta, rows) {
       <button id="showMore" class="clearBtn" type="button" hidden>Show more entries</button>
     </section>
     <details class="card" id="popDetails"><summary>Grading &amp; population insights</summary><div id="popInsightsCard"><p class="muted">Open to load grading data.</p></div></details>`;
-  for (const id of ['entryQuery','entryCategory','entrySort']) document.getElementById(id).addEventListener(id==='entryQuery'?'input':'change',()=>{visibleLimit=60;renderEntries();});
+  for (const id of ['entryQuery','entryCategory','entrySort','entrySerials']) document.getElementById(id).addEventListener(id==='entryQuery'?'input':'change',()=>{visibleLimit=60;renderEntries();});
   document.getElementById('showMore').onclick=()=>{visibleLimit+=60;renderEntries();};
   const generation = searchGeneration;
   const details = document.getElementById('popDetails');
@@ -1004,24 +1006,26 @@ function renderEntries() {
   const query = document.getElementById('entryQuery').value.toLowerCase().trim();
   const category = document.getElementById('entryCategory').value;
   const sort = document.getElementById('entrySort').value;
-  let rows = orderEntries(activeProduct.rows.filter(r=>(!category || entryGroup(r)===category) && `${r.set_name} ${r.section}`.toLowerCase().includes(query)));
+  const showSerial=document.getElementById('entrySerials')?.checked===true;
+  const matching=activeProduct.rows.filter(r=>(!category || entryGroup(r)===category) && `${r.set_name} ${r.section}`.toLowerCase().includes(query));
+  const hiddenSerial=showSerial?0:matching.filter(r=>r.serial_limit!==null).length;
+  let rows = orderEntries(matching.filter(r=>showSerial||r.serial_limit===null));
   if (sort==='low') rows.sort((a,b)=>(a.measurement.value??Infinity)-(b.measurement.value??Infinity));
   if (sort==='name') rows.sort((a,b)=>a.set_name.localeCompare(b.set_name));
   const labels={estimate:'Estimated',average:'Average',lower_bound:'At least',upper_bound:'Up to',reported:'Reported',serial_limit:'Numbered',unknown:'Print run unknown'};
-  document.getElementById('entryCount').textContent=`${rows.length ? Math.min(rows.length,visibleLimit) : 0} of ${rows.length} entries${category || query ? ' matching filters' : ''}`;
+  document.getElementById('entryCount').textContent=`${rows.length ? Math.min(rows.length,visibleLimit) : 0} of ${rows.length} entries${category || query ? ' matching filters' : ''}${hiddenSerial?` · ${hiddenSerial} serial-numbered hidden`:''}`;
   const grouped=sort==='source';let lastGroup=null;
   document.getElementById('entryList').innerHTML=rows.slice(0,visibleLimit).map(r=>{
     const g=entryGroup(r),head=grouped&&g!==lastGroup?`<h3 class="entryGroup">${esc(GROUP_TITLES[g])}<span>${rows.filter(x=>entryGroup(x)===g).length}</span></h3>`:'';lastGroup=g;
     const m=r.measurement;
-    const numberedOnly=m.value===null&&r.serial_limit!==null;
+    const numberedOnly=r.serial_limit!==null;
+    const whole=v=>v>0&&v<1?'<1':fmtNum(Math.round(v));
     const qualifier=(numberedOnly?'No print-run estimate':labels[m.kind])+(m.scope==='per_card'?' · per card':'');
-    const prefix={estimate:'≈',average:'≈',lower_bound:'≥',upper_bound:'≤'}[m.kind] || '';
-    const srNumber=m.value===null
-      ? (numberedOnly?`No known print run; serial limit /${esc(r.serial_limit)}`:'Print run unknown')
-      : `${qualifier} print run ${fmtNum(m.value)}`;
+    const prefix={lower_bound:'≥',upper_bound:'≤'}[m.kind] || '';
+    const srNumber=numberedOnly?`No known print run; serial limit /${esc(r.serial_limit)}`:m.value===null?'Print run unknown':`${qualifier} print run ${whole(m.value)}`;
     return head+`<div class="entry"><div class="entryRow">
       <span class="entryName"><strong>${esc(r.set_name)}</strong></span>
-      <span class="entryNumber"><span class="srOnly">${esc(srNumber)}</span><strong aria-hidden="true">${m.value===null?'—':prefix+fmtNum(m.value)}</strong></span>
+      <span class="entryNumber"><span class="srOnly">${esc(srNumber)}</span><strong aria-hidden="true">${numberedOnly||m.value===null?'—':prefix+whole(m.value)}</strong></span>
       <span class="entrySerial"><span class="mobileLabel">Numbered </span>${r.serial_limit===null?'—':'/'+esc(r.serial_limit)}</span>
       <span class="entrySize"><span class="srOnly">Checklist size: </span><span class="mobileLabel" aria-hidden="true">Checklist size </span>${r.checklist_size===null?'—':fmtNum(r.checklist_size)}</span>
       </div></div>`;
