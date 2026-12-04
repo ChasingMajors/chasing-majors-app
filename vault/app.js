@@ -986,7 +986,40 @@ function renderResults(meta, rows) {
 `;
   for (const id of ['entryQuery','entryCategory','entrySort','entrySerials']) document.getElementById(id).addEventListener(id==='entryQuery'?'input':'change',()=>{visibleLimit=60;renderEntries();});
   document.getElementById('showMore').onclick=()=>{visibleLimit+=60;renderEntries();};
+  document.getElementById('entryList').addEventListener('click',e=>{const b=e.target.closest?.('.prLink');if(b)showLabOdds(b.dataset.labRow);});
   renderEntries();
+}
+// Print Run Lab pack odds for one row (loaded on demand from the published Lab project).
+const labCache=new Map();
+async function loadLabArtifact(lab){
+  const key=lab.project_id+'/'+lab.revision_id;if(labCache.has(key))return labCache.get(key);
+  const base='https://sentinel.chasingmajors.com/data/print-run-lab/v1/';
+  const p=(async()=>{const ix=await (await fetch(base+'index.json',{cache:'no-store'})).json();
+    const list=Array.isArray(ix)?ix:(ix.projects||ix.items||[]);const e=list.find(x=>x.id===lab.project_id);
+    if(!e)throw Error('Print Run Lab project not found');
+    return await (await fetch(base+e.path)).json();})();
+  labCache.set(key,p);p.catch(()=>labCache.delete(key));return p;
+}
+async function showLabOdds(rowId){
+  let dlg=document.getElementById('oddsDialog');
+  if(!dlg){dlg=document.createElement('dialog');dlg.id='oddsDialog';dlg.className='oddsDialog';document.body.appendChild(dlg);
+    dlg.addEventListener('click',e=>{if(e.target===dlg||e.target.closest('.oddsClose'))dlg.close();});}
+  const lab=activeProduct.calculation_provenance.lab_provenance,row=activeProduct.rows.find(r=>String(r.id).endsWith(':print-run-lab:'+rowId));
+  dlg.innerHTML=`<div class="oddsInner"><header><h3>${esc(row?.set_name||'')}</h3><button type="button" class="oddsClose" aria-label="Close">×</button></header><p class="muted" role="status">Loading pack odds…</p></div>`;
+  if(!dlg.open)dlg.showModal();
+  try{
+    const art=await loadLabArtifact(lab),proj=art.project,calc=art.calculation||{};
+    const src=proj.rows.find(x=>x.id===rowId),res=(calc.results||[]).find(x=>x.id===rowId);
+    if(!src)throw Error('row');
+    const count=res?.count||src.eligible||null,fmts=proj.formats,packs=calc.packTotals||[];
+    const ABBR=new Set(['FDI','HTA','VB','SE','EA','CEE','HH','UK','EU','NBA','NFL','MLB','MLS']);const tc=f=>String(f).split(/(\s+|-)/).map(w=>ABBR.has(w.toUpperCase())?w.toUpperCase():w.charAt(0).toUpperCase()+w.slice(1).toLowerCase()).join('');
+    const lines=fmts.map((f,i)=>{const o=src.odds?.[i];if(!o||o==='-')return '';const per=res?.byFormat?.[i]!=null&&count?res.byFormat[i]/count:null;
+      return `<tr><td>${esc(tc(f))}</td><td>${esc(o)}</td><td>${Number.isFinite(packs[i])&&packs[i]>0?fmtNum(Math.round(packs[i])):'—'}</td><td>${per!=null?(per>0&&per<1?'<1':fmtNum(Math.round(per))):'—'}</td></tr>`;}).join('');
+    dlg.querySelector('.oddsInner').innerHTML=`<header><h3>${esc(row?.set_name||src.name)}</h3><button type="button" class="oddsClose" aria-label="Close">×</button></header>
+      <p class="muted">Pack odds from the official odds sheet, by pack format. Estimated packs and copies come from Print Run Lab and are not manufacturer-confirmed.</p>
+      <div class="oddsTable"><table><thead><tr><th>Format</th><th>Pack odds</th><th>Est. packs<span class="short"></span></th><th><span class="long">Est. copies per card</span><span class="short">Per card</span></th></tr></thead><tbody>${lines||'<tr><td colspan="4">No pack odds listed for this row.</td></tr>'}</tbody></table></div>
+      <p class="muted">${count?fmtNum(count)+' cards in this subset · ':''}<a href="https://sentinel.chasingmajors.com/print-run-lab/" target="_blank" rel="noopener">Print Run Lab ↗</a></p>`;
+  }catch{dlg.querySelector('.oddsInner p').textContent='Pack odds could not load. Close and try again.';}
 }
 function renderEntries() {
   const query = document.getElementById('entryQuery').value.toLowerCase().trim();
@@ -1005,7 +1038,7 @@ function renderEntries() {
   const COLS=`<div class="entryColumns" aria-hidden="true"><span title="Estimated or reported copies produced">Set / parallel</span><span title="Estimated or reported copies produced">Print run</span><span title="Serial limit stamped per card (e.g. /25) — a ceiling, not a total made">Numbered</span><span title="Distinct cards in this subset">Checklist size</span></div>`;
   const top=document.getElementById('entryColumnsTop');if(top)top.innerHTML=grouped?'':COLS;
   document.getElementById('entryList').innerHTML=rows.slice(0,visibleLimit).map(r=>{
-    const g=entryGroup(r),hid=hiddenSerial?matching.filter(x=>x.serial_limit!==null&&entryGroup(x)===g).length:0,head=grouped&&g!==lastGroup?`<h3 class="entryGroup">${esc(GROUP_TITLES[g])}<span>${rows.filter(x=>entryGroup(x)===g).length}${hid?` (${hid} SN’d hidden)`:''}</span></h3>${COLS}`:'';lastGroup=g;
+    const g=entryGroup(r),hid=hiddenSerial?matching.filter(x=>x.serial_limit!==null&&entryGroup(x)===g).length:0,head=grouped&&g!==lastGroup?`<h3 class="entryGroup">${esc(GROUP_TITLES[g])}<span>${rows.filter(x=>entryGroup(x)===g).length}${hid?` (${hid} SN hidden)`:''}</span></h3>${COLS}`:'';lastGroup=g;
     const m=r.measurement;
     const numberedOnly=r.serial_limit!==null;
     const whole=v=>v>0&&v<1?'<1':fmtNum(Math.round(v));
@@ -1014,7 +1047,7 @@ function renderEntries() {
     const srNumber=numberedOnly?`No known print run; serial limit /${esc(r.serial_limit)}`:m.value===null?'Print run unknown':`${qualifier} print run ${whole(m.value)}`;
     return head+`<div class="entry"><div class="entryRow">
       <span class="entryName"><strong>${esc(r.set_name)}</strong></span>
-      <span class="entryNumber"><span class="srOnly">${esc(srNumber)}</span><strong aria-hidden="true">${numberedOnly||m.value===null?'—':prefix+whole(m.value)}</strong></span>
+      <span class="entryNumber"><span class="srOnly">${esc(srNumber)}</span>${(()=>{const shown=numberedOnly||m.value===null?'—':prefix+whole(m.value),lab=activeProduct.calculation_provenance?.lab_provenance,rid=String(r.id||'').split(':print-run-lab:')[1];return lab&&rid&&shown!=='—'?`<button type="button" class="prLink" data-lab-row="${esc(rid)}" aria-label="${esc(srNumber)}. Show pack odds"><strong aria-hidden="true">${shown}</strong></button>`:`<strong aria-hidden="true">${shown}</strong>`;})()}</span>
       <span class="entrySerial"><span class="mobileLabel">Numbered </span>${r.serial_limit===null?'—':'/'+esc(r.serial_limit)}</span>
       <span class="entrySize"><span class="srOnly">Checklist size: </span><span class="mobileLabel" aria-hidden="true">Checklist size </span>${r.checklist_size===null?'—':fmtNum(r.checklist_size)}</span>
       </div></div>`;
