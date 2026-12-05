@@ -371,6 +371,16 @@
       "product": "X Bob Ross The Joy of",
       "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/25-26_Bob_Basketball_Checklist_2.pdf",
       "identity_only": true
+    },
+    {
+      "Code": "2025_26_topps_merlin_uefa_club_competitions_soccer",
+      "DisplayName": "2025-26 Topps Merlin UEFA Club Competitions Soccer",
+      "year": "2025-26",
+      "sport": "soccer",
+      "manufacturer": "Topps",
+      "product": "Merlin UEFA Club Competitions",
+      "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/CheckList_26UCCM_SUBJECT_TO_CHANGE.pdf",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [

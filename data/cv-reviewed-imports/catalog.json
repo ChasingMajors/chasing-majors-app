@@ -9850,6 +9850,29 @@
         "Autograph Subjects": 74
       },
       "content_sha256": "bad6e5b66970c166f5a3e6ff350ded664547e3b1c5bb79bfef27c495430d1227"
+    },
+    {
+      "code": "2025_26_topps_merlin_uefa_club_competitions_soccer",
+      "file": "2025_26_topps_merlin_uefa_club_competitions_soccer.json",
+      "mode": "fill_empty",
+      "sport": "soccer",
+      "expected_rows": 772,
+      "expected_subset_counts": {
+        "VETERANS AND ROOKIES": 200,
+        "EXCLUSIVE TO HOBBY, VALUE AND BREAKER SKUS": 151,
+        "EXCLUSIVE TO VALUE SKU": 50,
+        "EXCLUSIVE TO MASTER AND APPRENTICE SKU": 55,
+        "RENAISSANCE": 24,
+        "RENAISSANCE STAINED GLASS": 24,
+        "EYE OF THE DRAGON": 20,
+        "MERLINS 1996 30TH ANNIVERSARY CARD": 10,
+        "ROOKIE IMAGE VARIATIONS": 15,
+        "THE SHINY": 30,
+        "EXCLUSIVE TO HOBBY SKU": 45,
+        "AUTOGRAPH CARDS": 129,
+        "EXCLUSIVE TO BREAKER SKU": 19
+      },
+      "content_sha256": "0a35047df4fb216f3377ca16cbf77be51e72f5fe4a943a6dfbb2b9ea4619efa1"
     }
   ],
   "patches": [
