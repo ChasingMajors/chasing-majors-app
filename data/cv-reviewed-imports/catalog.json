@@ -10151,6 +10151,27 @@
         "POLAROIDS": 41
       },
       "content_sha256": "1554d14b66997deae9d3d28cf0876656f29bf6654dc0caa38c0eaba2dd5cd417"
+    },
+    {
+      "code": "2026_topps_allen_ginter_x_baseball",
+      "file": "2026_topps_allen_ginter_x_baseball.json",
+      "mode": "fill_empty",
+      "sport": "baseball",
+      "expected_rows": 1206,
+      "expected_subset_counts": {
+        "BASE CARDS": 300,
+        "BASE CARDS MINI VARIATION": 300,
+        "BASE CARDS CHROME VARIATION": 100,
+        "BASE CARDS MINI CHROME VARIATION": 100,
+        "MINI 50 WAYS TO SAY HELLO": 50,
+        "ROOKIE DESIGN VARIATIONS": 20,
+        "N34": 50,
+        "N43": 20,
+        "WICKED POWER": 30,
+        "MINI BASEBALL AUTOGRAPHS": 177,
+        "MINI NON BASEBALL AUTOGRAPHS": 59
+      },
+      "content_sha256": "552274805b827e2ba5d91b88abf995437810cc5d4652c39ceae78c93db0a1532"
     }
   ],
   "patches": [
