@@ -391,6 +391,16 @@
       "product": "Stadium Club Chrome UEFA",
       "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/Stadium_Club_Chrome_UCL_SUBJECT_TO_CHANGE_v2.pdf",
       "identity_only": true
+    },
+    {
+      "Code": "2026_topps_black_and_white_mls_soccer",
+      "DisplayName": "2026 Topps Black and White MLS Soccer",
+      "year": "2026",
+      "sport": "soccer",
+      "manufacturer": "Topps",
+      "product": "Black and White MLS",
+      "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Topps_MLS_Black_and_White_-_Checklist_1.pdf",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [

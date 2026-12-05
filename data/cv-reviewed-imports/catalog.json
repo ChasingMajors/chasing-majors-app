@@ -9901,6 +9901,21 @@
         "STADIUM SPIRIT AUTOGRAPHED RELIC CARD": 10
       },
       "content_sha256": "60bdaa62cc8f0ab1edbb8ff2c0345d73c22756b22a55819941fc0e3e2a873149"
+    },
+    {
+      "code": "2026_topps_black_and_white_mls_soccer",
+      "file": "2026_topps_black_and_white_mls_soccer.json",
+      "mode": "fill_empty",
+      "sport": "soccer",
+      "expected_rows": 140,
+      "expected_subset_counts": {
+        "Base Cards": 80,
+        "Global Impact": 25,
+        "Developmental": 15,
+        "Golden Hour": 15,
+        "Flashpoint": 5
+      },
+      "content_sha256": "1473bd4287444416af4d4dc109b0c6a0aca38e3649c9c6c65d3e8b6314568669"
     }
   ],
   "patches": [
