@@ -381,6 +381,16 @@
       "product": "Merlin UEFA Club Competitions",
       "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/CheckList_26UCCM_SUBJECT_TO_CHANGE.pdf",
       "identity_only": true
+    },
+    {
+      "Code": "2025_26_topps_stadium_club_chrome_uefa_soccer",
+      "DisplayName": "2025-26 Topps Stadium Club Chrome UEFA Soccer",
+      "year": "2025-26",
+      "sport": "soccer",
+      "manufacturer": "Topps",
+      "product": "Stadium Club Chrome UEFA",
+      "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/Stadium_Club_Chrome_UCL_SUBJECT_TO_CHANGE_v2.pdf",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [

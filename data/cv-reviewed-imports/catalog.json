@@ -9873,6 +9873,34 @@
         "EXCLUSIVE TO BREAKER SKU": 19
       },
       "content_sha256": "0a35047df4fb216f3377ca16cbf77be51e72f5fe4a943a6dfbb2b9ea4619efa1"
+    },
+    {
+      "code": "2025_26_topps_stadium_club_chrome_uefa_soccer",
+      "file": "2025_26_topps_stadium_club_chrome_uefa_soccer.json",
+      "mode": "fill_empty",
+      "sport": "soccer",
+      "expected_rows": 459,
+      "expected_subset_counts": {
+        "BASE CARDS": 100,
+        "SAY CHEESE": 25,
+        "THAT UCL FEELING": 25,
+        "DEBUT SHOTS": 15,
+        "CUP HUNTERS": 35,
+        "WARP SPEED": 20,
+        "POSTCARD": 10,
+        "BEAM TEAM": 10,
+        "STAR ATTITUDE": 10,
+        "UCL FINAL STADIUM": 1,
+        "THE GRAIL": 1,
+        "CHROME AUTOGRAPH CARDS": 99,
+        "BEHIND THE LENS AUTOGRAPHS": 23,
+        "DUAL AUTOGRAPHS": 14,
+        "CLASSIC KITS AUTOGRAPH CARD": 43,
+        "MARKS OF EXCELLENCE": 8,
+        "STADIUM SPIRIT SEAT RELIC CARD": 10,
+        "STADIUM SPIRIT AUTOGRAPHED RELIC CARD": 10
+      },
+      "content_sha256": "60bdaa62cc8f0ab1edbb8ff2c0345d73c22756b22a55819941fc0e3e2a873149"
     }
   ],
   "patches": [
