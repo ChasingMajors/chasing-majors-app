@@ -421,6 +421,16 @@
       "product": "Chrome Platinum '54",
       "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/MLB2382-2023ChromePlatinumChecklist.pdf",
       "identity_only": true
+    },
+    {
+      "Code": "2023_24_topps_cosmic_chrome_basketball",
+      "DisplayName": "2023-24 Topps Cosmic Chrome Basketball",
+      "year": "2023-24",
+      "sport": "basketball",
+      "manufacturer": "Topps",
+      "product": "Cosmic Chrome",
+      "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/NBA2409-CheckList_24CCBK_VERSION4.pdf",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [

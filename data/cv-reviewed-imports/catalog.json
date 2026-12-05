@@ -9981,6 +9981,29 @@
         "AUTOGRAPH CARDS": 167
       },
       "content_sha256": "3f565fe1aa7d84e20480078c50f02129b05d1273952fe5ae0b026c7b44791ace"
+    },
+    {
+      "code": "2023_24_topps_cosmic_chrome_basketball",
+      "file": "2023_24_topps_cosmic_chrome_basketball.json",
+      "mode": "fill_empty",
+      "sport": "basketball",
+      "expected_rows": 645,
+      "expected_subset_counts": {
+        "BASE CARDS I": 100,
+        "BASE CARDS II": 100,
+        "GALAXY GREATS": 35,
+        "EXTRATERRESTRIAL TALENT": 25,
+        "LAUNCHED INTO ORBIT": 25,
+        "STAR CLUSTERS": 22,
+        "COSMIC HEROES": 20,
+        "COSMIC DUST": 20,
+        "PLANETARY PURSUIT": 100,
+        "COSMIC CHROME AUTOGRAPH VARIATION": 100,
+        "MILKY WAY MARKS REFRACTOR AUTOGRAPHS": 34,
+        "EQUINOX REFRACTOR AUTOGRAPHS": 35,
+        "FIRST FLIGHT SIGNATURES REFRACTOR": 29
+      },
+      "content_sha256": "56987bdd3f25cbcfc7435b26f41771b2d2d050d6b0861c14e21facf0225b2769"
     }
   ],
   "patches": [
