@@ -9771,6 +9771,24 @@
         "DUAL-SUBJECT ON-CARD AUTOGRAPHS + CUT SIGNATURES": 6
       },
       "content_sha256": "b11fd18deea1fbe2dddda2c6d22200bbf2b4bbd4bfc6bd78af176c9841ce8e2a"
+    },
+    {
+      "code": "2024_topps_transcendent_vip_baseball",
+      "file": "2024_topps_transcendent_vip_baseball.json",
+      "mode": "fill_empty",
+      "sport": "baseball",
+      "expected_rows": 590,
+      "expected_subset_counts": {
+        "BASE CARDS": 100,
+        "AUTOGRAPH CARDS": 51,
+        "GUEST A TRANSCENDENT CHROME CARD": 4,
+        "GUEST B TRANSCENDENT CHROME CARD": 2,
+        "THROUGH THE YEARS REPRODUCTION 2024 ROOKIES PATCH RELICS": 103,
+        "THROUGH THE YEARS REPRODUCTION DUAL PATCH RELICS": 5,
+        "THROUGH THE YEARS REPRODUCTION 2024 ROOKIES SET": 125,
+        "TRANSCENDENT VIP CHROME SUPERFRACTOR": 200
+      },
+      "content_sha256": "abf1758b02f2d14b8f77d3d04d42238d17bd571cd3e8b1da53beeaf68bd08bb2"
     }
   ],
   "patches": [
