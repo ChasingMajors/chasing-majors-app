@@ -431,16 +431,6 @@
       "product": "Cosmic Chrome",
       "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/NBA2409-CheckList_24CCBK_VERSION4.pdf",
       "identity_only": true
-    },
-    {
-      "Code": "2026_topps_chrome_update_series_baseball",
-      "DisplayName": "2026 Topps Chrome Update Series Baseball",
-      "year": "2026",
-      "sport": "baseball",
-      "manufacturer": "Topps",
-      "product": "Chrome Update Series",
-      "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Chrome_Updates_Checklist.pdf",
-      "identity_only": true
     }
   ],
   "reviewed_mappings": [
