@@ -9802,6 +9802,36 @@
         "\"Amundsen'S South Pole Expedition\" Ssp Cards": 1
       },
       "content_sha256": "b115711642903522e6f4514e4d2f524bf86843382e0b6e45be4909ac0953fb3b"
+    },
+    {
+      "code": "2026_topps_midnight_football",
+      "file": "2026_topps_midnight_football.json",
+      "mode": "fill_empty",
+      "sport": "football",
+      "expected_rows": 636,
+      "expected_subset_counts": {
+        "BASE CARDS": 100,
+        "CELESTIAL ROOTS": 25,
+        "CONSTELLATIONS": 15,
+        "DREAM LAND": 25,
+        "EARTHSHINE": 25,
+        "INSOMNIA": 30,
+        "NIGHT NIGHT": 25,
+        "NIGHTBALL": 30,
+        "TWILIGHT": 25,
+        "BASE CARDS AUTOGRAPHS": 75,
+        "COUNTDOWN CALLIGRAPHY": 36,
+        "DARK MATTER AUTOGRAPHS": 30,
+        "HORIZON SIGNATURES": 19,
+        "MIDNIGHT OIL MARKS": 28,
+        "ROOKIE HORIZON SIGNATURES": 35,
+        "STROKE OF MIDNIGHT AUTOGRAPHS": 15,
+        "TENEBROUS TRACES": 20,
+        "MOONLIT MATERIALS SIGNATURES": 24,
+        "REM RELIC AUTOGRAPHS": 23,
+        "ROOKIE JERSEY AUTOGRAPHS": 31
+      },
+      "content_sha256": "5e4e25072adb20fe27c10b38470dccdbdbe9017521303dd8798b870c0251f792"
     }
   ],
   "patches": [

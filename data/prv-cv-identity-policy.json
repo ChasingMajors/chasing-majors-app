@@ -351,6 +351,16 @@
       "product": "T205",
       "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_T205_Checklist.pdf",
       "identity_only": true
+    },
+    {
+      "Code": "2026_topps_midnight_football",
+      "DisplayName": "2026 Topps Midnight Football",
+      "year": "2026",
+      "sport": "football",
+      "manufacturer": "Topps",
+      "product": "Midnight",
+      "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Topps_Midnight_Football_checklist_ae614b15-64bd-4427-bebc-baa904c7368c.pdf",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [
