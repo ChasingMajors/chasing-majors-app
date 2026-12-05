@@ -341,6 +341,16 @@
       "product": "Transcendent VIP",
       "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2024_Transcendent_VIP_Checklist.pdf?v=1766091141",
       "identity_only": true
+    },
+    {
+      "Code": "2026_topps_t205_baseball",
+      "DisplayName": "2026 Topps T205 Baseball",
+      "year": "2026",
+      "sport": "baseball",
+      "manufacturer": "Topps",
+      "product": "T205",
+      "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_T205_Checklist.pdf",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [
