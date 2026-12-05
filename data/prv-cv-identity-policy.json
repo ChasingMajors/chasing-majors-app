@@ -401,6 +401,16 @@
       "product": "Black and White MLS",
       "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Topps_MLS_Black_and_White_-_Checklist_1.pdf",
       "identity_only": true
+    },
+    {
+      "Code": "2022_topps_heritage_milb_baseball",
+      "DisplayName": "2022 Topps Heritage MiLB Baseball",
+      "year": "2022",
+      "sport": "baseball",
+      "manufacturer": "Topps",
+      "product": "Heritage MiLB",
+      "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2022HeritageMinorLeagueBaseball_20-_20Checklist.pdf",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [

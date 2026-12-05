@@ -9939,6 +9939,35 @@
         "FINEST ORIGINALS AUTOGRAPHS": 6
       },
       "content_sha256": "f97802dddcd514d7729b60cd5506d21ec385e2fafa0ccb361cc8fd5ff1637fa0"
+    },
+    {
+      "code": "2022_topps_heritage_milb_baseball",
+      "file": "2022_topps_heritage_milb_baseball.json",
+      "mode": "fill_empty",
+      "sport": "baseball",
+      "expected_rows": 448,
+      "expected_subset_counts": {
+        "BASE CARDS": 169,
+        "LEAGUE LEADERS": 6,
+        "PLAYOFFS FINAL STRETCH": 10,
+        "BOYHOOD PHOTOS OF THE STARS": 6,
+        "PROSPECT STARS": 27,
+        "BASE CARD SHORT PRINTS": 20,
+        "BASE CARDS IMAGE VARIATION": 11,
+        "BUBBLE BORDER COLOR SWAP VARIATION": 10,
+        "TOPPS 1973 TARJETAS": 15,
+        "1973 TOPPS 1953 REPRINT": 15,
+        "1973 BASEBALL PIN UP CARDS": 20,
+        "1973 TOPPS PACK COVER": 20,
+        "BASE CARD ROBERTO CLEMENTE VARIATION": 1,
+        "REAL ONE AUTOGRAPHS": 64,
+        "BASE CARDS IMAGE VARIATION AUTOGRAPHS": 9,
+        "REAL ONE DUAL AUTOGRAPHS": 12,
+        "1973 TOPPS 1953 REPRINT AUTOGRAPHS": 10,
+        "1973 TOPPS PACK COVER AUTOGRAPHS": 11,
+        "1973 BASEBALL PIN UP CARDS AUTOGRAPH VARIATION": 12
+      },
+      "content_sha256": "54f0ffd14ee5099bc6bc690e4e51281665879abfa35715ce97182666ceeb9f2e"
     }
   ],
   "patches": [
