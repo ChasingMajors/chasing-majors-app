@@ -451,6 +451,16 @@
       "product": "Chrome Update Series",
       "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Chrome_Updates_Checklist.pdf",
       "identity_only": true
+    },
+    {
+      "Code": "2026_topps_stadium_club_football",
+      "DisplayName": "2026 Topps Stadium Club Football",
+      "year": "2026",
+      "sport": "football",
+      "manufacturer": "Topps",
+      "product": "Stadium Club",
+      "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Topps_Stadium_Club_Checklist.pdf?v=1794594676",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [
