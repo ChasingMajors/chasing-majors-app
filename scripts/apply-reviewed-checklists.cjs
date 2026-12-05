@@ -27,7 +27,8 @@ function apply(root,options={}){
   const counts={};const seen=new Set();
   for(const r of rows){
    if(r.code!==entry.code||r.sport!==entry.sport||!r.subset||!r.card_no||typeof r.player!=='string'||typeof r.team!=='string')throw Error('Malformed reviewed checklist row');
-   const key=r.subset+'\0'+r.card_no;if(seen.has(key))throw Error('Duplicate reviewed card identity');seen.add(key);counts[r.subset]=(counts[r.subset]||0)+1;
+   // Multi-player cards share one printed number; the player separates them.
+   const key=r.subset+'\0'+r.card_no+'\0'+r.player;if(seen.has(key))throw Error('Duplicate reviewed card identity');seen.add(key);counts[r.subset]=(counts[r.subset]||0)+1;
   }
   if(JSON.stringify(counts)!==JSON.stringify(entry.expected_subset_counts))throw Error('Reviewed subset count mismatch');
   const current=getProduct(entry.sport,entry.code);let product=reviewed,status='imported';
