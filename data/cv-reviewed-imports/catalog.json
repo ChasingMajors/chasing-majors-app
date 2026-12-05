@@ -9791,19 +9791,6 @@
       "content_sha256": "abf1758b02f2d14b8f77d3d04d42238d17bd571cd3e8b1da53beeaf68bd08bb2"
     },
     {
-      "code": "2026_topps_t205_baseball",
-      "file": "2026_topps_t205_baseball.json",
-      "mode": "fill_empty",
-      "sport": "baseball",
-      "expected_rows": 13,
-      "expected_subset_counts": {
-        "2026 Topps T205 Baseball": 2,
-        "Pitch Grips Insert Cards": 10,
-        "\"Amundsen'S South Pole Expedition\" Ssp Cards": 1
-      },
-      "content_sha256": "b115711642903522e6f4514e4d2f524bf86843382e0b6e45be4909ac0953fb3b"
-    },
-    {
       "code": "2026_topps_midnight_football",
       "file": "2026_topps_midnight_football.json",
       "mode": "fill_empty",
