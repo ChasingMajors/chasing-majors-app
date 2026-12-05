@@ -9966,6 +9966,21 @@
         "QUINTUPLE RELIC AUTOGRAPH": 20
       },
       "content_sha256": "9d4f44f6c416c0715a3899e823c1b698148ebf035f237a3b2f1be88ed0853499"
+    },
+    {
+      "code": "2023_topps_chrome_platinum_54_baseball",
+      "file": "2023_topps_chrome_platinum_54_baseball.json",
+      "mode": "fill_empty",
+      "sport": "baseball",
+      "expected_rows": 798,
+      "expected_subset_counts": {
+        "BASE CARDS": 501,
+        "BASE CARDS IMAGE VARIATIONS": 25,
+        "1954 TOPPS EMPLOYEE SHORT PRINTS": 5,
+        "1954 TOPPS CITY VARIATIONS CHROME PACKS": 100,
+        "AUTOGRAPH CARDS": 167
+      },
+      "content_sha256": "3f565fe1aa7d84e20480078c50f02129b05d1273952fe5ae0b026c7b44791ace"
     }
   ],
   "patches": [

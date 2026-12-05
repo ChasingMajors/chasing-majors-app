@@ -411,6 +411,16 @@
       "product": "Five Star",
       "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/CheckList_25FSBK_FINAL.pdf",
       "identity_only": true
+    },
+    {
+      "Code": "2023_topps_chrome_platinum_54_baseball",
+      "DisplayName": "2023 Topps Chrome Platinum '54 Baseball",
+      "year": "2023",
+      "sport": "baseball",
+      "manufacturer": "Topps",
+      "product": "Chrome Platinum '54",
+      "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/MLB2382-2023ChromePlatinumChecklist.pdf",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [
