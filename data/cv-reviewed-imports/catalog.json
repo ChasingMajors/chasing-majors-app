@@ -9832,6 +9832,24 @@
         "ROOKIE JERSEY AUTOGRAPHS": 31
       },
       "content_sha256": "5e4e25072adb20fe27c10b38470dccdbdbe9017521303dd8798b870c0251f792"
+    },
+    {
+      "code": "2025_26_topps_x_bob_ross_the_joy_of_basketball",
+      "file": "2025_26_topps_x_bob_ross_the_joy_of_basketball.json",
+      "mode": "fill_empty",
+      "sport": "basketball",
+      "expected_rows": 245,
+      "expected_subset_counts": {
+        "Base Cards": 105,
+        "Beauty is Everywhere SP": 20,
+        "Peapod the Squirrel SP": 10,
+        "Bob Ross Topps SSP": 1,
+        "Budding Talent Insert": 15,
+        "Over the Mountains Insert": 10,
+        "Art of the Dribble Insert": 10,
+        "Autograph Subjects": 74
+      },
+      "content_sha256": "bad6e5b66970c166f5a3e6ff350ded664547e3b1c5bb79bfef27c495430d1227"
     }
   ],
   "patches": [

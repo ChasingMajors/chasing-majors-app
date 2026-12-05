@@ -361,6 +361,16 @@
       "product": "Midnight",
       "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Topps_Midnight_Football_checklist_ae614b15-64bd-4427-bebc-baa904c7368c.pdf",
       "identity_only": true
+    },
+    {
+      "Code": "2025_26_topps_x_bob_ross_the_joy_of_basketball",
+      "DisplayName": "2025-26 Topps X Bob Ross The Joy of Basketball",
+      "year": "2025-26",
+      "sport": "basketball",
+      "manufacturer": "Topps",
+      "product": "X Bob Ross The Joy of",
+      "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/25-26_Bob_Basketball_Checklist_2.pdf",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [
