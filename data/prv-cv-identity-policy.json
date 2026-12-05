@@ -401,6 +401,16 @@
       "product": "Black and White MLS",
       "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Topps_MLS_Black_and_White_-_Checklist_1.pdf",
       "identity_only": true
+    },
+    {
+      "Code": "2025_26_topps_five_star_basketball",
+      "DisplayName": "2025-26 Topps Five Star Basketball",
+      "year": "2025-26",
+      "sport": "basketball",
+      "manufacturer": "Topps",
+      "product": "Five Star",
+      "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/CheckList_25FSBK_FINAL.pdf",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [

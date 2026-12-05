@@ -9939,6 +9939,33 @@
         "FINEST ORIGINALS AUTOGRAPHS": 6
       },
       "content_sha256": "f97802dddcd514d7729b60cd5506d21ec385e2fafa0ccb361cc8fd5ff1637fa0"
+    },
+    {
+      "code": "2025_26_topps_five_star_basketball",
+      "file": "2025_26_topps_five_star_basketball.json",
+      "mode": "fill_empty",
+      "sport": "basketball",
+      "expected_rows": 594,
+      "expected_subset_counts": {
+        "BASE CARDS": 100,
+        "FIVE STAR AUTOGRAPHS": 59,
+        "FIVE STAR ROOKIE AUTOGRAPHS": 35,
+        "GOLDEN GRAPHS": 34,
+        "DUAL GOLDEN GRAPHS": 7,
+        "SILVER SIGNATURES": 36,
+        "DUAL SILVER SIGNATURES": 9,
+        "TOPPS BRASS": 38,
+        "FIVE STAR PHENOM AUTOGRAPHS": 49,
+        "COURT ACCESS": 45,
+        "STAR SCRIPTS": 14,
+        "HIGH FIVE SIGNATURES": 35,
+        "CORPORATE SEAL": 52,
+        "QUOTABLE": 19,
+        "WELCOME TO THE CLUB": 14,
+        "QUINTUPLE ROOKIE RELIC AUTOGRAPH": 28,
+        "QUINTUPLE RELIC AUTOGRAPH": 20
+      },
+      "content_sha256": "9d4f44f6c416c0715a3899e823c1b698148ebf035f237a3b2f1be88ed0853499"
     }
   ],
   "patches": [
