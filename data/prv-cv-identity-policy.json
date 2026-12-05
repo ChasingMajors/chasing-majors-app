@@ -461,6 +461,16 @@
       "product": "Allen & Ginter X",
       "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Topps_Allen_Ginter_X_Checklist.pdf",
       "identity_only": true
+    },
+    {
+      "Code": "2026_topps_t205_baseball",
+      "DisplayName": "2026 Topps T205 Baseball",
+      "year": "2026",
+      "sport": "baseball",
+      "manufacturer": "Topps",
+      "product": "T205",
+      "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_T205_Checklist.pdf",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [
