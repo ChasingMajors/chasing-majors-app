@@ -63,10 +63,11 @@
    "odds_pdf": "2026-11-18_2026-Topps-Chrome-Football_Odds_v3.pdf",
    "checklist_pdf": "CheckList_26TCFB.pdf"
   },
-  "serial_policy": "Serials published only when entered by the owner in Print Run Lab or listed in CV; color-ladder and SuperFractor assumptions are not published.",
   "excluded": {
-   "serial assumed (color ladder / SuperFractor rule)": 149
-  }
+   "serial assumed (color ladder / SuperFractor rule)": 149,
+   "already in the reviewed serial rows": 7
+  },
+  "serial_policy": "Serials published only when entered by the owner in Print Run Lab or listed in CV; color-ladder and SuperFractor assumptions are not published."
  },
  "records": [
   {
@@ -3348,72 +3349,6 @@
    "serial_source": "Print Run Lab: Manually entered numbering"
   },
   {
-   "id": "o456",
-   "kind": "estimate",
-   "category": "Autograph",
-   "name": "Chrome Legends Autographs",
-   "subjects": 48,
-   "estimate": 6.109987193733598,
-   "serial_limit": null,
-   "parallel": "",
-   "page": 10
-  },
-  {
-   "id": "o457",
-   "kind": "serial",
-   "category": "Autograph",
-   "name": "Chrome Legends Autographs",
-   "subjects": 48,
-   "serial_limit": 50,
-   "parallel": "Gold Refractor",
-   "page": 10,
-   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_footba"
-  },
-  {
-   "id": "o458",
-   "kind": "serial",
-   "category": "Autograph",
-   "name": "Chrome Legends Autographs",
-   "subjects": 48,
-   "serial_limit": 25,
-   "parallel": "Orange Refractor",
-   "page": 10,
-   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_footba"
-  },
-  {
-   "id": "o459",
-   "kind": "serial",
-   "category": "Autograph",
-   "name": "Chrome Legends Autographs",
-   "subjects": 48,
-   "serial_limit": 10,
-   "parallel": "Black Refractor",
-   "page": 10,
-   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_footba"
-  },
-  {
-   "id": "o460",
-   "kind": "serial",
-   "category": "Autograph",
-   "name": "Chrome Legends Autographs",
-   "subjects": 48,
-   "serial_limit": 5,
-   "parallel": "Red Refractor",
-   "page": 10,
-   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_footba"
-  },
-  {
-   "id": "o461",
-   "kind": "serial",
-   "category": "Autograph",
-   "name": "Chrome Legends Autographs",
-   "subjects": 48,
-   "serial_limit": 1,
-   "parallel": "Superfractor",
-   "page": 10,
-   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_footba"
-  },
-  {
    "id": "o462",
    "kind": "serial",
    "category": "Autograph",
@@ -3630,17 +3565,6 @@
    "subjects": 18,
    "serial_limit": 2,
    "parallel": "Tie Dye Geometric Refractor",
-   "page": 11,
-   "serial_source": "Print Run Lab: Manually entered numbering"
-  },
-  {
-   "id": "o499",
-   "kind": "serial",
-   "category": "Autograph",
-   "name": "Gold Shield Autograph",
-   "subjects": 5,
-   "serial_limit": 1,
-   "parallel": "",
    "page": 11,
    "serial_source": "Print Run Lab: Manually entered numbering"
   },
