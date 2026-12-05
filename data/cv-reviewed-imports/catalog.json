@@ -9916,6 +9916,29 @@
         "Flashpoint": 5
       },
       "content_sha256": "1473bd4287444416af4d4dc109b0c6a0aca38e3649c9c6c65d3e8b6314568669"
+    },
+    {
+      "code": "2019_topps_finest_baseball",
+      "file": "2019_topps_finest_baseball.json",
+      "mode": "fill_empty",
+      "sport": "baseball",
+      "expected_rows": 343,
+      "expected_subset_counts": {
+        "BASE CARDS": 101,
+        "EXTENDED SET BASE CARDS": 25,
+        "FINEST BLUE CHIPS": 30,
+        "PRIZED PERFORMERS": 20,
+        "FINEST FIRSTS": 10,
+        "FINEST CAREER DIE CUTS": 10,
+        "FINEST AUTOGRAPHS": 65,
+        "FINEST FIRSTS AUTOGRAPH VARIATION": 11,
+        "FINEST ORIGINS AUTOGRAPHS": 21,
+        "FINEST BLUE CHIPS AUTOGRAPH VARIATION": 20,
+        "PRIZED PERFORMERS AUTOGRAPH VARIATION": 14,
+        "FINEST CAREER DIE CUTS AUTOGRAPH VARIATION": 10,
+        "FINEST ORIGINALS AUTOGRAPHS": 6
+      },
+      "content_sha256": "f97802dddcd514d7729b60cd5506d21ec385e2fafa0ccb361cc8fd5ff1637fa0"
     }
   ],
   "patches": [
