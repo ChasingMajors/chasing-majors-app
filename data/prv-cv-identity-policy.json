@@ -431,6 +431,16 @@
       "product": "Cosmic Chrome",
       "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/NBA2409-CheckList_24CCBK_VERSION4.pdf",
       "identity_only": true
+    },
+    {
+      "Code": "2026_27_topps_hoops_basketball",
+      "DisplayName": "2026-27 Topps Hoops Basketball",
+      "year": "2026-27",
+      "sport": "basketball",
+      "manufacturer": "Topps",
+      "product": "Hoops",
+      "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/CheckList_26HOOP_FINAL.pdf?v=1794254308",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [
