@@ -471,6 +471,16 @@
       "product": "T205",
       "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_T205_Checklist.pdf",
       "identity_only": true
+    },
+    {
+      "Code": "2026_topps_black_and_white_baseball",
+      "DisplayName": "2026 Topps Black and White Baseball",
+      "year": "2026",
+      "sport": "baseball",
+      "manufacturer": "Topps",
+      "product": "Black and White",
+      "source_url": "https://library.chasingmajors.com/sha256/17ead95bc98a501729be3c9c3d87be2914e1b86d9dafd195d60f76f4cf2d23b1.pdf",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [

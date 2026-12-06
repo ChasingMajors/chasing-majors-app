@@ -10178,6 +10178,29 @@
         "On-Card Autographs": 113
       },
       "content_sha256": "49a2e6cee04cacee8b2195a0aabe0802bc526b82a78fa240ef50055a01ef184c"
+    },
+    {
+      "code": "2026_topps_black_and_white_baseball",
+      "file": "2026_topps_black_and_white_baseball.json",
+      "mode": "fill_empty",
+      "sport": "baseball",
+      "expected_rows": 344,
+      "expected_subset_counts": {
+        "BASE CARDS": 120,
+        "SHORTPRINT IMAGE VARIATIONS": 20,
+        "SUPER SHORTPRINT IMAGE VARIATION": 10,
+        "DEVELOPMENTAL": 30,
+        "SHUTTER SPEED": 15,
+        "FRAME RATE": 10,
+        "DEPTH OF FIELD": 20,
+        "PRIZED PORTRAITS": 10,
+        "GOLDEN HOUR": 15,
+        "FLASHPOINT": 5,
+        "VINTAGE VANTAGE (MEGA BOX EXCLUSIVE)": 10,
+        "STICKER AUTOGRAPHS": 69,
+        "ON-CARD AUTOGRAPHS": 10
+      },
+      "content_sha256": "d508e60aeb1cbe7f1dc33d837283c70fa34934e4d0f3b5d6cdcdd9c1e8b56b62"
     }
   ],
   "patches": [
