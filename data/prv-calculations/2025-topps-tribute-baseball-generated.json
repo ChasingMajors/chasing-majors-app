@@ -1,0 +1,492 @@
+{
+  "schema_version": 5,
+  "code": "2025_topps_tribute_baseball",
+  "meta": {
+    "code": "2025_topps_tribute_baseball",
+    "displayName": "2025 Topps Tribute Baseball",
+    "year": "2025",
+    "sport": "baseball",
+    "manufacturer": "Topps",
+    "product": "Tribute",
+    "keywords": "2025 Topps Tribute Baseball, 2025 Topps Tribute, 2025 Tribute Baseball, 2025 Tribute, 25 Topps Tribute Baseball, 25 Topps Tribute, 25 Tribute Baseball, 25 Tribute, Topps Tribute Baseball, Topps Tribute, Tribute Baseball, Tribute, Topps Tribute checklist, Tribute checklist, 2025 Topps Tribute checklist, 2025 Tribute checklist, Topps Tribute 2025 checklist",
+    "source_key": "2025"
+  },
+  "sources": {
+    "odds_source": "Topps odds PDF 2025ToppsTributeBaseballOdds.pdf (https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2025ToppsTributeBaseballOdds.pdf), HOBBY column",
+    "serial_source": "CV checklist parallels (serial_no)",
+    "checklist_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/MLB2505-2025ToppsTributeBBChecklist.pdf?v=1742822258",
+    "reviewed_date": "2026-12-06",
+    "generated_by": "hermes-prv-generator-v1"
+  },
+  "method": {
+    "name": "single_format_anchor_estimate_v1",
+    "max_anchor_spread": 0.05,
+    "round_to": 5,
+    "assumptions": "HOBBY pack count = median of 7 serial anchors exclusive to HOBBY in non-hit sets. Only HOBBY-exclusive unnumbered parallels are estimated. Parallels shared with other formats are published as serial rows only; hit sets are never anchors or estimates. Excluded anchors: none."
+  },
+  "format": {
+    "name": "Hobby"
+  },
+  "records": [
+    {
+      "id": "base-blue",
+      "setType": "Parallel",
+      "name": "Base — Blue",
+      "subjects": 80,
+      "odds_denominator": 12,
+      "kind": "serial_limit",
+      "serial_limit": 150,
+      "anchor": true
+    },
+    {
+      "id": "base-green",
+      "setType": "Parallel",
+      "name": "Base — Green",
+      "subjects": 80,
+      "odds_denominator": 18,
+      "kind": "serial_limit",
+      "serial_limit": 99,
+      "anchor": true
+    },
+    {
+      "id": "base-gold",
+      "setType": "Parallel",
+      "name": "Base — Gold",
+      "subjects": 80,
+      "odds_denominator": 24,
+      "kind": "serial_limit",
+      "serial_limit": 75,
+      "anchor": true
+    },
+    {
+      "id": "base-purple",
+      "setType": "Parallel",
+      "name": "Base — Purple",
+      "subjects": 80,
+      "odds_denominator": 36,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": true
+    },
+    {
+      "id": "base-orange",
+      "setType": "Parallel",
+      "name": "Base — Orange",
+      "subjects": 80,
+      "odds_denominator": 71,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "base-red",
+      "setType": "Parallel",
+      "name": "Base — Red",
+      "subjects": 80,
+      "odds_denominator": 177,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": true
+    },
+    {
+      "id": "base-black",
+      "setType": "Parallel",
+      "name": "Base — Black",
+      "subjects": 80,
+      "odds_denominator": 1732,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "tribute-autographs-blue",
+      "setType": "Auto",
+      "name": "Tribute Autographs — Blue",
+      "subjects": 105,
+      "odds_denominator": 12,
+      "kind": "serial_limit",
+      "serial_limit": 150,
+      "anchor": false
+    },
+    {
+      "id": "tribute-autographs-green",
+      "setType": "Auto",
+      "name": "Tribute Autographs — Green",
+      "subjects": 105,
+      "odds_denominator": 16,
+      "kind": "serial_limit",
+      "serial_limit": 99,
+      "anchor": false
+    },
+    {
+      "id": "tribute-autographs-gold",
+      "setType": "Auto",
+      "name": "Tribute Autographs — Gold",
+      "subjects": 105,
+      "odds_denominator": 20,
+      "kind": "serial_limit",
+      "serial_limit": 75,
+      "anchor": false
+    },
+    {
+      "id": "tribute-autographs-purple",
+      "setType": "Auto",
+      "name": "Tribute Autographs — Purple",
+      "subjects": 105,
+      "odds_denominator": 29,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": false
+    },
+    {
+      "id": "tribute-autographs-orange",
+      "setType": "Auto",
+      "name": "Tribute Autographs — Orange",
+      "subjects": 105,
+      "odds_denominator": 56,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": false
+    },
+    {
+      "id": "tribute-autographs-red",
+      "setType": "Auto",
+      "name": "Tribute Autographs — Red",
+      "subjects": 105,
+      "odds_denominator": 135,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": false
+    },
+    {
+      "id": "tribute-autographs-black",
+      "setType": "Auto",
+      "name": "Tribute Autographs — Black",
+      "subjects": 105,
+      "odds_denominator": 1397,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "tribute-autographs-printing-plates",
+      "setType": "Auto",
+      "name": "Tribute Autographs — Printing Plates",
+      "subjects": 105,
+      "odds_denominator": 342,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "pillars-of-the-game-autographs-green",
+      "setType": "Auto",
+      "name": "Pillars of the Game Autographs — Green",
+      "subjects": 44,
+      "odds_denominator": 51,
+      "kind": "serial_limit",
+      "serial_limit": 99,
+      "anchor": false
+    },
+    {
+      "id": "pillars-of-the-game-autographs-gold",
+      "setType": "Auto",
+      "name": "Pillars of the Game Autographs — Gold",
+      "subjects": 44,
+      "odds_denominator": 61,
+      "kind": "serial_limit",
+      "serial_limit": 75,
+      "anchor": false
+    },
+    {
+      "id": "pillars-of-the-game-autographs-purple",
+      "setType": "Auto",
+      "name": "Pillars of the Game Autographs — Purple",
+      "subjects": 44,
+      "odds_denominator": 71,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": false
+    },
+    {
+      "id": "pillars-of-the-game-autographs-orange",
+      "setType": "Auto",
+      "name": "Pillars of the Game Autographs — Orange",
+      "subjects": 44,
+      "odds_denominator": 131,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": false
+    },
+    {
+      "id": "pillars-of-the-game-autographs-red",
+      "setType": "Auto",
+      "name": "Pillars of the Game Autographs — Red",
+      "subjects": 44,
+      "odds_denominator": 321,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": false
+    },
+    {
+      "id": "pillars-of-the-game-autographs-black",
+      "setType": "Auto",
+      "name": "Pillars of the Game Autographs — Black",
+      "subjects": 44,
+      "odds_denominator": 3508,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "league-inauguration-autographs-gold",
+      "setType": "Auto",
+      "name": "League Inauguration Autographs — Gold",
+      "subjects": 23,
+      "odds_denominator": 82,
+      "kind": "serial_limit",
+      "serial_limit": 75,
+      "anchor": false
+    },
+    {
+      "id": "league-inauguration-autographs-purple",
+      "setType": "Auto",
+      "name": "League Inauguration Autographs — Purple",
+      "subjects": 23,
+      "odds_denominator": 124,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": false
+    },
+    {
+      "id": "league-inauguration-autographs-orange",
+      "setType": "Auto",
+      "name": "League Inauguration Autographs — Orange",
+      "subjects": 23,
+      "odds_denominator": 244,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": false
+    },
+    {
+      "id": "league-inauguration-autographs-red",
+      "setType": "Auto",
+      "name": "League Inauguration Autographs — Red",
+      "subjects": 23,
+      "odds_denominator": 601,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": false
+    },
+    {
+      "id": "league-inauguration-autographs-black",
+      "setType": "Auto",
+      "name": "League Inauguration Autographs — Black",
+      "subjects": 23,
+      "odds_denominator": 6219,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "calling-the-shot-dual-autographs-red",
+      "setType": "Auto",
+      "name": "Calling the Shot Dual Autographs — Red",
+      "subjects": 18,
+      "odds_denominator": 907,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": false
+    },
+    {
+      "id": "calling-the-shot-dual-autographs-black",
+      "setType": "Auto",
+      "name": "Calling the Shot Dual Autographs — Black",
+      "subjects": 18,
+      "odds_denominator": 8048,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "tribute-to-cleats-autographs-red",
+      "setType": "Auto",
+      "name": "Tribute to Cleats Autographs — Red",
+      "subjects": 38,
+      "odds_denominator": 389,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": false
+    },
+    {
+      "id": "tribute-to-cleats-autographs-black",
+      "setType": "Auto",
+      "name": "Tribute to Cleats Autographs — Black",
+      "subjects": 38,
+      "odds_denominator": 3698,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "true-to-the-game-dual-autographs-red",
+      "setType": "Auto",
+      "name": "True to the Game Dual Autographs — Red",
+      "subjects": 14,
+      "odds_denominator": 1160,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": false
+    },
+    {
+      "id": "true-to-the-game-dual-autographs-black",
+      "setType": "Auto",
+      "name": "True to the Game Dual Autographs — Black",
+      "subjects": 14,
+      "odds_denominator": 9773,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "tribute-to-threads-autograph-relics-orange",
+      "setType": "Relic",
+      "name": "Tribute to Threads Autograph Relics — Orange",
+      "subjects": 25,
+      "odds_denominator": 239,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": false
+    },
+    {
+      "id": "tribute-to-threads-autograph-relics-red",
+      "setType": "Relic",
+      "name": "Tribute to Threads Autograph Relics — Red",
+      "subjects": 25,
+      "odds_denominator": 595,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": false
+    },
+    {
+      "id": "tribute-to-threads-autograph-relics-black",
+      "setType": "Relic",
+      "name": "Tribute to Threads Autograph Relics — Black",
+      "subjects": 25,
+      "odds_denominator": 5949,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "autograph-patches-orange",
+      "setType": "Relic",
+      "name": "Autograph Patches — Orange",
+      "subjects": 20,
+      "odds_denominator": 288,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": false
+    },
+    {
+      "id": "autograph-patches-red",
+      "setType": "Relic",
+      "name": "Autograph Patches — Red",
+      "subjects": 20,
+      "odds_denominator": 724,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": false
+    },
+    {
+      "id": "autograph-patches-black",
+      "setType": "Relic",
+      "name": "Autograph Patches — Black",
+      "subjects": 20,
+      "odds_denominator": 6841,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "prime-patch-autograph-relics-red",
+      "setType": "Relic",
+      "name": "Prime Patch Autograph Relics — Red",
+      "subjects": 55,
+      "odds_denominator": 611,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": false
+    },
+    {
+      "id": "tribute-triple-relics-blue",
+      "setType": "Relic",
+      "name": "Tribute Triple Relics — Blue",
+      "subjects": 34,
+      "odds_denominator": 29,
+      "kind": "serial_limit",
+      "serial_limit": 15,
+      "anchor": false
+    },
+    {
+      "id": "tribute-triple-relics-green",
+      "setType": "Relic",
+      "name": "Tribute Triple Relics — Green",
+      "subjects": 34,
+      "odds_denominator": 43,
+      "kind": "serial_limit",
+      "serial_limit": 99,
+      "anchor": false
+    },
+    {
+      "id": "tribute-triple-relics-gold",
+      "setType": "Relic",
+      "name": "Tribute Triple Relics — Gold",
+      "subjects": 34,
+      "odds_denominator": 56,
+      "kind": "serial_limit",
+      "serial_limit": 75,
+      "anchor": false
+    },
+    {
+      "id": "tribute-triple-relics-purple",
+      "setType": "Relic",
+      "name": "Tribute Triple Relics — Purple",
+      "subjects": 34,
+      "odds_denominator": 84,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": false
+    },
+    {
+      "id": "tribute-triple-relics-orange",
+      "setType": "Relic",
+      "name": "Tribute Triple Relics — Orange",
+      "subjects": 34,
+      "odds_denominator": 167,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": false
+    },
+    {
+      "id": "tribute-triple-relics-red",
+      "setType": "Relic",
+      "name": "Tribute Triple Relics — Red",
+      "subjects": 34,
+      "odds_denominator": 503,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": false
+    },
+    {
+      "id": "tribute-triple-relics-black",
+      "setType": "Relic",
+      "name": "Tribute Triple Relics — Black",
+      "subjects": 34,
+      "odds_denominator": 4887,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    }
+  ]
+}

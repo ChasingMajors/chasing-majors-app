@@ -1,0 +1,141 @@
+{
+  "schema_version": 5,
+  "code": "2024_Topps_Inception_Baseball",
+  "meta": {
+    "code": "2024_Topps_Inception_Baseball",
+    "displayName": "2024 Topps Inception Baseball",
+    "year": "2024",
+    "sport": "baseball",
+    "manufacturer": "Topps",
+    "product": "Inception",
+    "keywords": "2024 Topps Inception Baseball, 2024 Topps Inception, 2024 Inception Baseball, 2024 Topps Inception cards, 24 Topps Inception Baseball, 24 Inception Baseball, Topps Inception Baseball 2024, Topps Inception 2024, Inception Baseball cards, Inception Baseball, Topps Inception Baseball, Topps Inception, Inception MLB, Topps Inception prospect cards, Topps Inception Baseball checklist, Inception checklist, 2024 Topps Inception",
+    "source_key": "2024"
+  },
+  "sources": {
+    "odds_source": "Topps odds PDF 2024ToppsInceptionBaseballOdds.pdf (https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2024ToppsInceptionBaseballOdds.pdf), HOBBY column",
+    "serial_source": "CV checklist parallels (serial_no)",
+    "checklist_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/MLB2449CheckList_24TIBB.pdf?v=1747058937",
+    "reviewed_date": "2026-12-06",
+    "generated_by": "hermes-prv-generator-v1"
+  },
+  "method": {
+    "name": "single_format_anchor_estimate_v1",
+    "max_anchor_spread": 0.05,
+    "round_to": 5,
+    "assumptions": "HOBBY pack count = median of 7 serial anchors exclusive to HOBBY in non-hit sets. Only HOBBY-exclusive unnumbered parallels are estimated. Parallels shared with other formats are published as serial rows only; hit sets are never anchors or estimates. Excluded anchors: base-printing-plates, base-purple."
+  },
+  "format": {
+    "name": "Hobby"
+  },
+  "records": [
+    {
+      "id": "base-green",
+      "setType": "Parallel",
+      "name": "[Base] — Green",
+      "subjects": 125,
+      "odds_denominator": 1,
+      "kind": "estimate",
+      "printRun": 975
+    },
+    {
+      "id": "base-yellow",
+      "setType": "Parallel",
+      "name": "[Base] — Yellow",
+      "subjects": 125,
+      "odds_denominator": 5,
+      "kind": "serial_limit",
+      "serial_limit": 199,
+      "anchor": true
+    },
+    {
+      "id": "base-purple",
+      "setType": "Parallel",
+      "name": "[Base] — Purple",
+      "subjects": 125,
+      "odds_denominator": 7,
+      "kind": "serial_limit",
+      "serial_limit": 150,
+      "anchor": false
+    },
+    {
+      "id": "base-magenta",
+      "setType": "Parallel",
+      "name": "[Base] — Magenta",
+      "subjects": 125,
+      "odds_denominator": 10,
+      "kind": "serial_limit",
+      "serial_limit": 99,
+      "anchor": true
+    },
+    {
+      "id": "base-red",
+      "setType": "Parallel",
+      "name": "[Base] — Red",
+      "subjects": 125,
+      "odds_denominator": 13,
+      "kind": "serial_limit",
+      "serial_limit": 75,
+      "anchor": true
+    },
+    {
+      "id": "base-gold-electricity",
+      "setType": "Parallel",
+      "name": "[Base] — Gold Electricity",
+      "subjects": 125,
+      "odds_denominator": 20,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": true
+    },
+    {
+      "id": "base-blue",
+      "setType": "Parallel",
+      "name": "[Base] — Blue",
+      "subjects": 125,
+      "odds_denominator": 39,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "base-orange",
+      "setType": "Parallel",
+      "name": "[Base] — Orange",
+      "subjects": 125,
+      "odds_denominator": 97,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": true
+    },
+    {
+      "id": "base-inception",
+      "setType": "Parallel",
+      "name": "[Base] — Inception",
+      "subjects": 125,
+      "odds_denominator": 954,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "base-printing-plates",
+      "setType": "Parallel",
+      "name": "[Base] — Printing Plates",
+      "subjects": 125,
+      "odds_denominator": 242,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "gameday-gear-autograph-relic-book-inception",
+      "setType": "Auto",
+      "name": "Gameday Gear Autograph Relic Book — Inception",
+      "subjects": 33,
+      "odds_denominator": 4205,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    }
+  ]
+}

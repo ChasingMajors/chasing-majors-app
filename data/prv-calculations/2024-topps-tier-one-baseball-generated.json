@@ -1,0 +1,459 @@
+{
+  "schema_version": 5,
+  "code": "2024_Topps_Tier_One_Baseball",
+  "meta": {
+    "code": "2024_Topps_Tier_One_Baseball",
+    "displayName": "2024 Topps Tier One Baseball",
+    "year": "2024",
+    "sport": "baseball",
+    "manufacturer": "Topps",
+    "product": "Tier One",
+    "keywords": "2024 Topps Tier One Baseball, 2024 Topps Tier One, 2024 Tier One Baseball, 2024 Topps Tier One cards, 24 Topps Tier One Baseball, 24 Tier One Baseball, Topps Tier One Baseball 2024, Topps Tier One 2024, Tier One Baseball cards, Tier One Baseball, Topps Tier One Baseball, Topps Tier One, Tier One MLB, Topps Tier One high end baseball cards, Topps Tier One Baseball checklist, Tier One checklist, 2024 Topps Tier One checklist",
+    "source_key": "2024"
+  },
+  "sources": {
+    "odds_source": "Topps odds PDF 2024TierOneBaseballOdds.pdf (https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2024TierOneBaseballOdds.pdf), HOBBY column",
+    "serial_source": "CV checklist parallels (serial_no)",
+    "checklist_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/MLB2444-CheckList_24T1BB6-18.pdf",
+    "reviewed_date": "2026-12-06",
+    "generated_by": "hermes-prv-generator-v1"
+  },
+  "method": {
+    "name": "single_format_anchor_estimate_v1",
+    "max_anchor_spread": 0.05,
+    "round_to": 5,
+    "assumptions": "HOBBY pack count = median of 17 serial anchors exclusive to HOBBY in non-hit sets. Only HOBBY-exclusive unnumbered parallels are estimated. Parallels shared with other formats are published as serial rows only; hit sets are never anchors or estimates. Excluded anchors: base-tier-1-printing-plates, base-tier-3-printing-plates, base-tier-2-printing-plates, base-tier-2-holo-gold-foil, base-tier-3-holo-gold-foil, base-tier-1-holo-gold-foil, base-tier-3-holo-platinum-blue-foil."
+  },
+  "format": {
+    "name": "Hobby"
+  },
+  "records": [
+    {
+      "id": "base-tier-1-holo-gold-foil",
+      "setType": "Parallel",
+      "name": "Base Tier 1 — Holo Gold Foil",
+      "subjects": 20,
+      "odds_denominator": 191,
+      "kind": "serial_limit",
+      "serial_limit": 15,
+      "anchor": false
+    },
+    {
+      "id": "base-tier-1-holo-platinum-blue-foil",
+      "setType": "Parallel",
+      "name": "Base Tier 1 — Holo Platinum Blue Foil",
+      "subjects": 20,
+      "odds_denominator": 2700,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "base-tier-1-holo-silver-foil",
+      "setType": "Parallel",
+      "name": "Base Tier 1 — Holo Silver Foil",
+      "subjects": 20,
+      "odds_denominator": 268,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": true
+    },
+    {
+      "id": "base-tier-1-pink-foil",
+      "setType": "Parallel",
+      "name": "Base Tier 1 — Pink Foil",
+      "subjects": 20,
+      "odds_denominator": 529,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "base-tier-1-printing-plates",
+      "setType": "Parallel",
+      "name": "Base Tier 1 — Printing Plates",
+      "subjects": 20,
+      "odds_denominator": 658,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "base-tier-1-purple-foil",
+      "setType": "Parallel",
+      "name": "Base Tier 1 — Purple Foil",
+      "subjects": 20,
+      "odds_denominator": 54,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": true
+    },
+    {
+      "id": "base-tier-1-red-foil",
+      "setType": "Parallel",
+      "name": "Base Tier 1 — Red Foil",
+      "subjects": 20,
+      "odds_denominator": 108,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "base-tier-1-silver-foil",
+      "setType": "Parallel",
+      "name": "Base Tier 1 — Silver Foil",
+      "subjects": 20,
+      "odds_denominator": 36,
+      "kind": "serial_limit",
+      "serial_limit": 75,
+      "anchor": true
+    },
+    {
+      "id": "base-tier-2-blue-foil",
+      "setType": "Parallel",
+      "name": "Base Tier 2 — Blue Foil",
+      "subjects": 50,
+      "odds_denominator": 22,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": true
+    },
+    {
+      "id": "base-tier-2-bronze-foil",
+      "setType": "Parallel",
+      "name": "Base Tier 2 — Bronze Foil",
+      "subjects": 50,
+      "odds_denominator": 8,
+      "kind": "estimate",
+      "printRun": 135
+    },
+    {
+      "id": "base-tier-2-holo-gold-foil",
+      "setType": "Parallel",
+      "name": "Base Tier 2 — Holo Gold Foil",
+      "subjects": 50,
+      "odds_denominator": 77,
+      "kind": "serial_limit",
+      "serial_limit": 15,
+      "anchor": false
+    },
+    {
+      "id": "base-tier-2-holo-platinum-blue-foil",
+      "setType": "Parallel",
+      "name": "Base Tier 2 — Holo Platinum Blue Foil",
+      "subjects": 50,
+      "odds_denominator": 1047,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "base-tier-2-holo-silver-foil",
+      "setType": "Parallel",
+      "name": "Base Tier 2 — Holo Silver Foil",
+      "subjects": 50,
+      "odds_denominator": 108,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": true
+    },
+    {
+      "id": "base-tier-2-pink-foil",
+      "setType": "Parallel",
+      "name": "Base Tier 2 — Pink Foil",
+      "subjects": 50,
+      "odds_denominator": 214,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "base-tier-2-printing-plates",
+      "setType": "Parallel",
+      "name": "Base Tier 2 — Printing Plates",
+      "subjects": 50,
+      "odds_denominator": 268,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "base-tier-2-purple-foil",
+      "setType": "Parallel",
+      "name": "Base Tier 2 — Purple Foil",
+      "subjects": 50,
+      "odds_denominator": 15,
+      "kind": "serial_limit",
+      "serial_limit": 75,
+      "anchor": true
+    },
+    {
+      "id": "base-tier-2-red-foil",
+      "setType": "Parallel",
+      "name": "Base Tier 2 — Red Foil",
+      "subjects": 50,
+      "odds_denominator": 43,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "base-tier-2-silver-foil",
+      "setType": "Parallel",
+      "name": "Base Tier 2 — Silver Foil",
+      "subjects": 50,
+      "odds_denominator": 11,
+      "kind": "estimate",
+      "printRun": 100
+    },
+    {
+      "id": "base-tier-3-bronze-foil",
+      "setType": "Parallel",
+      "name": "Base Tier 3 — Bronze Foil",
+      "subjects": 30,
+      "odds_denominator": 5,
+      "kind": "estimate",
+      "printRun": 360
+    },
+    {
+      "id": "base-tier-3-blue-foil",
+      "setType": "Parallel",
+      "name": "Base Tier 3 — Blue Foil",
+      "subjects": 30,
+      "odds_denominator": 15,
+      "kind": "serial_limit",
+      "serial_limit": 125,
+      "anchor": true
+    },
+    {
+      "id": "base-tier-3-green-foil",
+      "setType": "Parallel",
+      "name": "Base Tier 3 — Green Foil",
+      "subjects": 30,
+      "odds_denominator": 19,
+      "kind": "serial_limit",
+      "serial_limit": 99,
+      "anchor": true
+    },
+    {
+      "id": "base-tier-3-holo-gold-foil",
+      "setType": "Parallel",
+      "name": "Base Tier 3 — Holo Gold Foil",
+      "subjects": 30,
+      "odds_denominator": 128,
+      "kind": "serial_limit",
+      "serial_limit": 15,
+      "anchor": false
+    },
+    {
+      "id": "base-tier-3-holo-platinum-blue-foil",
+      "setType": "Parallel",
+      "name": "Base Tier 3 — Holo Platinum Blue Foil",
+      "subjects": 30,
+      "odds_denominator": 1710,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "base-tier-3-holo-silver-foil",
+      "setType": "Parallel",
+      "name": "Base Tier 3 — Holo Silver Foil",
+      "subjects": 30,
+      "odds_denominator": 179,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": true
+    },
+    {
+      "id": "base-tier-3-pink-foil",
+      "setType": "Parallel",
+      "name": "Base Tier 3 — Pink Foil",
+      "subjects": 30,
+      "odds_denominator": 354,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "base-tier-3-printing-plates",
+      "setType": "Parallel",
+      "name": "Base Tier 3 — Printing Plates",
+      "subjects": 30,
+      "odds_denominator": 443,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "base-tier-3-red-foil",
+      "setType": "Parallel",
+      "name": "Base Tier 3 — Red Foil",
+      "subjects": 30,
+      "odds_denominator": 36,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": true
+    },
+    {
+      "id": "break-out-autographs-blue-foil",
+      "setType": "Auto",
+      "name": "Break Out Autographs — Blue Foil",
+      "subjects": 116,
+      "odds_denominator": 6,
+      "kind": "serial_limit",
+      "serial_limit": 99,
+      "anchor": false
+    },
+    {
+      "id": "break-out-autographs-green-foil",
+      "setType": "Auto",
+      "name": "Break Out Autographs — Green Foil",
+      "subjects": 116,
+      "odds_denominator": 11,
+      "kind": "serial_limit",
+      "serial_limit": 49,
+      "anchor": false
+    },
+    {
+      "id": "break-out-autographs-holo-gold-foil",
+      "setType": "Auto",
+      "name": "Break Out Autographs — Holo Gold Foil",
+      "subjects": 116,
+      "odds_denominator": 480,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "break-out-autographs-holo-silver-foil",
+      "setType": "Auto",
+      "name": "Break Out Autographs — Holo Silver Foil",
+      "subjects": 116,
+      "odds_denominator": 51,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": false
+    },
+    {
+      "id": "break-out-autographs-red-foil",
+      "setType": "Auto",
+      "name": "Break Out Autographs — Red Foil",
+      "subjects": 116,
+      "odds_denominator": 20,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": false
+    },
+    {
+      "id": "next-level-autographs-green-foil",
+      "setType": "Auto",
+      "name": "Next Level Autographs — Green Foil",
+      "subjects": 23,
+      "odds_denominator": 71,
+      "kind": "serial_limit",
+      "serial_limit": 49,
+      "anchor": false
+    },
+    {
+      "id": "next-level-autographs-holo-gold-foil",
+      "setType": "Auto",
+      "name": "Next Level Autographs — Holo Gold Foil",
+      "subjects": 23,
+      "odds_denominator": 2565,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "next-level-autographs-holo-silver-foil",
+      "setType": "Auto",
+      "name": "Next Level Autographs — Holo Silver Foil",
+      "subjects": 23,
+      "odds_denominator": 272,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": false
+    },
+    {
+      "id": "next-level-autographs-red-foil",
+      "setType": "Auto",
+      "name": "Next Level Autographs — Red Foil",
+      "subjects": 23,
+      "odds_denominator": 142,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": false
+    },
+    {
+      "id": "prime-performers-autographs-holo-gold-foil",
+      "setType": "Auto",
+      "name": "Prime Performers Autographs — Holo Gold Foil",
+      "subjects": 49,
+      "odds_denominator": 1140,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "prime-performers-autographs-holo-silver-foil",
+      "setType": "Auto",
+      "name": "Prime Performers Autographs — Holo Silver Foil",
+      "subjects": 49,
+      "odds_denominator": 139,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": false
+    },
+    {
+      "id": "tier-one-autographs-holo-gold-foil",
+      "setType": "Auto",
+      "name": "Tier One Autographs — Holo Gold Foil",
+      "subjects": 57,
+      "odds_denominator": 1026,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "tier-one-autographs-holo-silver-foil",
+      "setType": "Auto",
+      "name": "Tier One Autographs — Holo Silver Foil",
+      "subjects": 57,
+      "odds_denominator": 120,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": false
+    },
+    {
+      "id": "tier-one-autographs-red-foil",
+      "setType": "Auto",
+      "name": "Tier One Autographs — Red Foil",
+      "subjects": 57,
+      "odds_denominator": 93,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": false
+    },
+    {
+      "id": "tier-one-talent-autographs-holo-gold-foil",
+      "setType": "Auto",
+      "name": "Tier One Talent Autographs — Holo Gold Foil",
+      "subjects": 51,
+      "odds_denominator": 1140,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "tier-one-talent-autographs-holo-silver-foil",
+      "setType": "Auto",
+      "name": "Tier One Talent Autographs — Holo Silver Foil",
+      "subjects": 51,
+      "odds_denominator": 113,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": false
+    }
+  ]
+}

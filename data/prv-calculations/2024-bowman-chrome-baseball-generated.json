@@ -1,0 +1,919 @@
+{
+  "schema_version": 5,
+  "code": "2024_bowman_chrome_baseball",
+  "meta": {
+    "code": "2024_bowman_chrome_baseball",
+    "displayName": "2024 Bowman Chrome Baseball",
+    "year": "2024",
+    "sport": "baseball",
+    "manufacturer": "Bowman",
+    "product": "Chrome",
+    "keywords": "2024 Bowman Chrome Baseball, 2024 Bowman Chrome, 2024 Topps Bowman Chrome Baseball, 2024 Topps Bowman Chrome, 24 Bowman Chrome Baseball, 24 Bowman Chrome, Bowman Chrome 2024, Bowman Chrome Baseball 2024, Bowman Chrome Baseball, Bowman Chrome, Topps Bowman Chrome Baseball, Topps Bowman Chrome, Bowman Chrome checklist, Bowman Chrome baseball checklist, 2024 Bowman Chrome checklist, Bowman Chrome 2024 checklist, 24 Bowman Chrome checklist",
+    "source_key": "2024"
+  },
+  "sources": {
+    "odds_source": "Topps odds PDF 2024BowmanChromeBaseballOdds.pdf (https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2024BowmanChromeBaseballOdds.pdf), HOBBY column",
+    "serial_source": "CV checklist parallels (serial_no)",
+    "checklist_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/MLB2408-2024BowmanChromeChecklistV2.pdf",
+    "reviewed_date": "2026-12-06",
+    "generated_by": "hermes-prv-generator-v1"
+  },
+  "method": {
+    "name": "single_format_anchor_estimate_v1",
+    "max_anchor_spread": 0.05,
+    "round_to": 5,
+    "assumptions": "HOBBY pack count = median of 53 serial anchors exclusive to HOBBY in non-hit sets. Only HOBBY-exclusive unnumbered parallels are estimated. Parallels shared with other formats are published as serial rows only; hit sets are never anchors or estimates. Excluded anchors: none."
+  },
+  "format": {
+    "name": "Hobby"
+  },
+  "records": [
+    {
+      "id": "base-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Refractor",
+      "subjects": 100,
+      "odds_denominator": 35,
+      "kind": "serial_limit",
+      "serial_limit": 499,
+      "anchor": true
+    },
+    {
+      "id": "base-pearl-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Pearl Refractor",
+      "subjects": 100,
+      "odds_denominator": 1440,
+      "kind": "estimate",
+      "printRun": 10
+    },
+    {
+      "id": "base-fuchsia-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Fuchsia Refractor",
+      "subjects": 100,
+      "odds_denominator": 59,
+      "kind": "serial_limit",
+      "serial_limit": 299,
+      "anchor": true
+    },
+    {
+      "id": "base-aqua-raywave-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Aqua RayWave Refractor",
+      "subjects": 100,
+      "odds_denominator": 88,
+      "kind": "serial_limit",
+      "serial_limit": 199,
+      "anchor": true
+    },
+    {
+      "id": "base-blue-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Blue Refractor",
+      "subjects": 100,
+      "odds_denominator": 117,
+      "kind": "serial_limit",
+      "serial_limit": 150,
+      "anchor": true
+    },
+    {
+      "id": "base-wave-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Wave Refractor",
+      "subjects": 100,
+      "odds_denominator": 175,
+      "kind": "serial_limit",
+      "serial_limit": 100,
+      "anchor": true
+    },
+    {
+      "id": "base-green-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Green Refractor",
+      "subjects": 100,
+      "odds_denominator": 177,
+      "kind": "serial_limit",
+      "serial_limit": 99,
+      "anchor": true
+    },
+    {
+      "id": "base-yellow-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Yellow Refractor",
+      "subjects": 100,
+      "odds_denominator": 233,
+      "kind": "serial_limit",
+      "serial_limit": 75,
+      "anchor": true
+    },
+    {
+      "id": "base-gold-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Gold Refractor",
+      "subjects": 100,
+      "odds_denominator": 350,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": true
+    },
+    {
+      "id": "base-orange-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Orange Refractor",
+      "subjects": 100,
+      "odds_denominator": 699,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "base-red-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Red Refractor",
+      "subjects": 100,
+      "odds_denominator": 3484,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "base-superfractor",
+      "setType": "Parallel",
+      "name": "[Base] — SuperFractor",
+      "subjects": 100,
+      "odds_denominator": 17562,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-refractor",
+      "setType": "Parallel",
+      "name": "Chrome Prospects — Refractor",
+      "subjects": 100,
+      "odds_denominator": 35,
+      "kind": "serial_limit",
+      "serial_limit": 499,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-pearl-refractor",
+      "setType": "Parallel",
+      "name": "Chrome Prospects — Pearl Refractor",
+      "subjects": 100,
+      "odds_denominator": 480,
+      "kind": "estimate",
+      "printRun": 35
+    },
+    {
+      "id": "chrome-prospects-speckle-refractor",
+      "setType": "Parallel",
+      "name": "Chrome Prospects — Speckle Refractor",
+      "subjects": 100,
+      "odds_denominator": 59,
+      "kind": "serial_limit",
+      "serial_limit": 299,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-purple-refractor",
+      "setType": "Parallel",
+      "name": "Chrome Prospects — Purple Refractor",
+      "subjects": 100,
+      "odds_denominator": 70,
+      "kind": "serial_limit",
+      "serial_limit": 250,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-reptilian-blue-refractor",
+      "setType": "Parallel",
+      "name": "Chrome Prospects — Reptilian Blue Refractor",
+      "subjects": 100,
+      "odds_denominator": 117,
+      "kind": "serial_limit",
+      "serial_limit": 150,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-blue-refractor",
+      "setType": "Parallel",
+      "name": "Chrome Prospects — Blue Refractor",
+      "subjects": 100,
+      "odds_denominator": 117,
+      "kind": "serial_limit",
+      "serial_limit": 150,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-aqua-refractor",
+      "setType": "Parallel",
+      "name": "Chrome Prospects — Aqua Refractor",
+      "subjects": 100,
+      "odds_denominator": 140,
+      "kind": "serial_limit",
+      "serial_limit": 125,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-reptilian-green-refractor",
+      "setType": "Parallel",
+      "name": "Chrome Prospects — Reptilian Green Refractor",
+      "subjects": 100,
+      "odds_denominator": 177,
+      "kind": "serial_limit",
+      "serial_limit": 99,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-green-refractor",
+      "setType": "Parallel",
+      "name": "Chrome Prospects — Green Refractor",
+      "subjects": 100,
+      "odds_denominator": 177,
+      "kind": "serial_limit",
+      "serial_limit": 99,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-yellow-refractor",
+      "setType": "Parallel",
+      "name": "Chrome Prospects — Yellow Refractor",
+      "subjects": 100,
+      "odds_denominator": 233,
+      "kind": "serial_limit",
+      "serial_limit": 75,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-reptilian-gold-refractor",
+      "setType": "Parallel",
+      "name": "Chrome Prospects — Reptilian Gold Refractor",
+      "subjects": 100,
+      "odds_denominator": 350,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-gold-refractor",
+      "setType": "Parallel",
+      "name": "Chrome Prospects — Gold Refractor",
+      "subjects": 100,
+      "odds_denominator": 350,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-orange-refractor",
+      "setType": "Parallel",
+      "name": "Chrome Prospects — Orange Refractor",
+      "subjects": 100,
+      "odds_denominator": 699,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-reptilian-orange-refractor",
+      "setType": "Parallel",
+      "name": "Chrome Prospects — Reptilian Orange Refractor",
+      "subjects": 100,
+      "odds_denominator": 699,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-black-refractor",
+      "setType": "Parallel",
+      "name": "Chrome Prospects — Black Refractor",
+      "subjects": 100,
+      "odds_denominator": 1746,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-reptilian-black-refractor",
+      "setType": "Parallel",
+      "name": "Chrome Prospects — Reptilian Black Refractor",
+      "subjects": 100,
+      "odds_denominator": 1746,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-red-refractor",
+      "setType": "Parallel",
+      "name": "Chrome Prospects — Red Refractor",
+      "subjects": 100,
+      "odds_denominator": 3484,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-reptilian-red-refractor",
+      "setType": "Parallel",
+      "name": "Chrome Prospects — Reptilian Red Refractor",
+      "subjects": 100,
+      "odds_denominator": 3484,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-superfractor",
+      "setType": "Parallel",
+      "name": "Chrome Prospects — SuperFractor",
+      "subjects": 100,
+      "odds_denominator": 17562,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-shimmer-refractor",
+      "setType": "Parallel",
+      "name": "Chrome Prospects — Shimmer Refractor",
+      "subjects": 100,
+      "odds_denominator": 22,
+      "kind": "estimate",
+      "printRun": 795
+    },
+    {
+      "id": "chrome-prospects-purple-shimmer-refractor",
+      "setType": "Parallel",
+      "name": "Chrome Prospects — Purple Shimmer Refractor",
+      "subjects": 100,
+      "odds_denominator": 70,
+      "kind": "serial_limit",
+      "serial_limit": 250,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-fuchsia-shimmer-refractor",
+      "setType": "Parallel",
+      "name": "Chrome Prospects — Fuchsia Shimmer Refractor",
+      "subjects": 100,
+      "odds_denominator": 88,
+      "kind": "serial_limit",
+      "serial_limit": 199,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-green-shimmer-refractor",
+      "setType": "Parallel",
+      "name": "Chrome Prospects — Green Shimmer Refractor",
+      "subjects": 100,
+      "odds_denominator": 177,
+      "kind": "serial_limit",
+      "serial_limit": 99,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-gold-shimmer-refractor",
+      "setType": "Parallel",
+      "name": "Chrome Prospects — Gold Shimmer Refractor",
+      "subjects": 100,
+      "odds_denominator": 350,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-orange-shimmer-refractor",
+      "setType": "Parallel",
+      "name": "Chrome Prospects — Orange Shimmer Refractor",
+      "subjects": 100,
+      "odds_denominator": 699,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospects-red-shimmer-refractor",
+      "setType": "Parallel",
+      "name": "Chrome Prospects — Red Shimmer Refractor",
+      "subjects": 100,
+      "odds_denominator": 3497,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "international-impact-mini-diamond-refractor",
+      "setType": "Insert",
+      "name": "International Impact — Mini Diamond Refractor",
+      "subjects": 25,
+      "odds_denominator": 466,
+      "kind": "serial_limit",
+      "serial_limit": 150,
+      "anchor": true
+    },
+    {
+      "id": "international-impact-orange-refractor",
+      "setType": "Insert",
+      "name": "International Impact — Orange Refractor",
+      "subjects": 25,
+      "odds_denominator": 2790,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "international-impact-superfractor",
+      "setType": "Insert",
+      "name": "International Impact — SuperFractor",
+      "subjects": 25,
+      "odds_denominator": 69516,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "it-came-to-the-league-mini-diamond-refractor",
+      "setType": "Insert",
+      "name": "It Came to the League — Mini Diamond Refractor",
+      "subjects": 20,
+      "odds_denominator": 582,
+      "kind": "serial_limit",
+      "serial_limit": 150,
+      "anchor": true
+    },
+    {
+      "id": "it-came-to-the-league-orange-refractor",
+      "setType": "Insert",
+      "name": "It Came to the League — Orange Refractor",
+      "subjects": 20,
+      "odds_denominator": 3497,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "it-came-to-the-league-superfractor",
+      "setType": "Insert",
+      "name": "It Came to the League — SuperFractor",
+      "subjects": 20,
+      "odds_denominator": 87809,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "my-1st-bowman-mini-diamond-refractor",
+      "setType": "Insert",
+      "name": "My 1st Bowman — Mini Diamond Refractor",
+      "subjects": 40,
+      "odds_denominator": 292,
+      "kind": "serial_limit",
+      "serial_limit": 150,
+      "anchor": true
+    },
+    {
+      "id": "my-1st-bowman-gold-refractor",
+      "setType": "Insert",
+      "name": "My 1st Bowman — Gold Refractor",
+      "subjects": 40,
+      "odds_denominator": 874,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": true
+    },
+    {
+      "id": "my-1st-bowman-orange-refractor",
+      "setType": "Insert",
+      "name": "My 1st Bowman — Orange Refractor",
+      "subjects": 40,
+      "odds_denominator": 1746,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "my-1st-bowman-red-refractor",
+      "setType": "Insert",
+      "name": "My 1st Bowman — Red Refractor",
+      "subjects": 40,
+      "odds_denominator": 8734,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "my-1st-bowman-superfractor",
+      "setType": "Insert",
+      "name": "My 1st Bowman — SuperFractor",
+      "subjects": 40,
+      "odds_denominator": 42779,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "gladiators-of-the-diamond-mini-diamond-refractor",
+      "setType": "Insert",
+      "name": "Gladiators of the Diamond — Mini Diamond Refractor",
+      "subjects": 25,
+      "odds_denominator": 466,
+      "kind": "serial_limit",
+      "serial_limit": 150,
+      "anchor": true
+    },
+    {
+      "id": "gladiators-of-the-diamond-gold-refractor",
+      "setType": "Insert",
+      "name": "Gladiators of the Diamond — Gold Refractor",
+      "subjects": 25,
+      "odds_denominator": 1395,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": true
+    },
+    {
+      "id": "gladiators-of-the-diamond-orange-refractor",
+      "setType": "Insert",
+      "name": "Gladiators of the Diamond — Orange Refractor",
+      "subjects": 25,
+      "odds_denominator": 2790,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "gladiators-of-the-diamond-red-refractor",
+      "setType": "Insert",
+      "name": "Gladiators of the Diamond — Red Refractor",
+      "subjects": 25,
+      "odds_denominator": 14020,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "gladiators-of-the-diamond-superfractor",
+      "setType": "Insert",
+      "name": "Gladiators of the Diamond — SuperFractor",
+      "subjects": 25,
+      "odds_denominator": 69516,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "chrome-prospect-autographs-refractor",
+      "setType": "Auto",
+      "name": "Chrome Prospect Autographs — Refractor",
+      "subjects": 141,
+      "odds_denominator": 49,
+      "kind": "serial_limit",
+      "serial_limit": 499,
+      "anchor": false
+    },
+    {
+      "id": "chrome-prospect-autographs-speckle-refractor",
+      "setType": "Auto",
+      "name": "Chrome Prospect Autographs — Speckle Refractor",
+      "subjects": 141,
+      "odds_denominator": 77,
+      "kind": "serial_limit",
+      "serial_limit": 299,
+      "anchor": false
+    },
+    {
+      "id": "chrome-prospect-autographs-purple-refractor",
+      "setType": "Auto",
+      "name": "Chrome Prospect Autographs — Purple Refractor",
+      "subjects": 141,
+      "odds_denominator": 94,
+      "kind": "serial_limit",
+      "serial_limit": 250,
+      "anchor": false
+    },
+    {
+      "id": "chrome-prospect-autographs-blue-refractor",
+      "setType": "Auto",
+      "name": "Chrome Prospect Autographs — Blue Refractor",
+      "subjects": 141,
+      "odds_denominator": 154,
+      "kind": "serial_limit",
+      "serial_limit": 150,
+      "anchor": false
+    },
+    {
+      "id": "chrome-prospect-autographs-blue-raywave",
+      "setType": "Auto",
+      "name": "Chrome Prospect Autographs — Blue Raywave",
+      "subjects": 141,
+      "odds_denominator": 245,
+      "kind": "serial_limit",
+      "serial_limit": 150,
+      "anchor": false
+    },
+    {
+      "id": "chrome-prospect-autographs-reptilian-blue-refractor",
+      "setType": "Auto",
+      "name": "Chrome Prospect Autographs — Reptilian Blue Refractor",
+      "subjects": 141,
+      "odds_denominator": 138,
+      "kind": "serial_limit",
+      "serial_limit": 150,
+      "anchor": false
+    },
+    {
+      "id": "chrome-prospect-autographs-mini-diamond-refractor",
+      "setType": "Auto",
+      "name": "Chrome Prospect Autographs — Mini Diamond Refractor",
+      "subjects": 141,
+      "odds_denominator": 230,
+      "kind": "serial_limit",
+      "serial_limit": 100,
+      "anchor": false
+    },
+    {
+      "id": "chrome-prospect-autographs-green-refractor",
+      "setType": "Auto",
+      "name": "Chrome Prospect Autographs — Green Refractor",
+      "subjects": 141,
+      "odds_denominator": 235,
+      "kind": "serial_limit",
+      "serial_limit": 99,
+      "anchor": false
+    },
+    {
+      "id": "chrome-prospect-autographs-reptilian-green-refractor",
+      "setType": "Auto",
+      "name": "Chrome Prospect Autographs — Reptilian Green Refractor",
+      "subjects": 141,
+      "odds_denominator": 208,
+      "kind": "serial_limit",
+      "serial_limit": 99,
+      "anchor": false
+    },
+    {
+      "id": "chrome-prospect-autographs-yellow-refractor",
+      "setType": "Auto",
+      "name": "Chrome Prospect Autographs — Yellow Refractor",
+      "subjects": 141,
+      "odds_denominator": 308,
+      "kind": "serial_limit",
+      "serial_limit": 75,
+      "anchor": false
+    },
+    {
+      "id": "chrome-prospect-autographs-gold-refractor",
+      "setType": "Auto",
+      "name": "Chrome Prospect Autographs — Gold Refractor",
+      "subjects": 141,
+      "odds_denominator": 477,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": false
+    },
+    {
+      "id": "chrome-prospect-autographs-gold-mini-diamond",
+      "setType": "Auto",
+      "name": "Chrome Prospect Autographs — Gold Mini Diamond",
+      "subjects": 141,
+      "odds_denominator": 399,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": false
+    },
+    {
+      "id": "chrome-prospect-autographs-orange-refractor",
+      "setType": "Auto",
+      "name": "Chrome Prospect Autographs — Orange Refractor",
+      "subjects": 141,
+      "odds_denominator": 491,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": false
+    },
+    {
+      "id": "chrome-prospect-autographs-orange-shimmer-refractor",
+      "setType": "Auto",
+      "name": "Chrome Prospect Autographs — Orange Shimmer Refractor",
+      "subjects": 141,
+      "odds_denominator": 498,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": false
+    },
+    {
+      "id": "chrome-prospect-autographs-black-refractor",
+      "setType": "Auto",
+      "name": "Chrome Prospect Autographs — Black Refractor",
+      "subjects": 141,
+      "odds_denominator": 3643,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": false
+    },
+    {
+      "id": "chrome-prospect-autographs-red-refractor",
+      "setType": "Auto",
+      "name": "Chrome Prospect Autographs — Red Refractor",
+      "subjects": 141,
+      "odds_denominator": 4648,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": false
+    },
+    {
+      "id": "chrome-prospect-autographs-red-shimmer-refractor",
+      "setType": "Auto",
+      "name": "Chrome Prospect Autographs — Red Shimmer Refractor",
+      "subjects": 141,
+      "odds_denominator": 7254,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": false
+    },
+    {
+      "id": "chrome-prospect-autographs-reptilian-red-refractor",
+      "setType": "Auto",
+      "name": "Chrome Prospect Autographs — Reptilian Red Refractor",
+      "subjects": 141,
+      "odds_denominator": 4030,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": false
+    },
+    {
+      "id": "chrome-prospect-autographs-superfractor",
+      "setType": "Auto",
+      "name": "Chrome Prospect Autographs — SuperFractor",
+      "subjects": 141,
+      "odds_denominator": 22546,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "chrome-rookie-autographs-refractor",
+      "setType": "Auto",
+      "name": "Chrome Rookie Autographs — Refractor",
+      "subjects": 24,
+      "odds_denominator": 1411,
+      "kind": "serial_limit",
+      "serial_limit": 499,
+      "anchor": false
+    },
+    {
+      "id": "chrome-rookie-autographs-blue-refractor",
+      "setType": "Auto",
+      "name": "Chrome Rookie Autographs — Blue Refractor",
+      "subjects": 24,
+      "odds_denominator": 1608,
+      "kind": "serial_limit",
+      "serial_limit": 150,
+      "anchor": false
+    },
+    {
+      "id": "chrome-rookie-autographs-green-refractor",
+      "setType": "Auto",
+      "name": "Chrome Rookie Autographs — Green Refractor",
+      "subjects": 24,
+      "odds_denominator": 1909,
+      "kind": "serial_limit",
+      "serial_limit": 99,
+      "anchor": false
+    },
+    {
+      "id": "chrome-rookie-autographs-gold-refractor",
+      "setType": "Auto",
+      "name": "Chrome Rookie Autographs — Gold Refractor",
+      "subjects": 24,
+      "odds_denominator": 2583,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": false
+    },
+    {
+      "id": "chrome-rookie-autographs-orange-refractor",
+      "setType": "Auto",
+      "name": "Chrome Rookie Autographs — Orange Refractor",
+      "subjects": 24,
+      "odds_denominator": 2809,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": false
+    },
+    {
+      "id": "chrome-rookie-autographs-red-refractor",
+      "setType": "Auto",
+      "name": "Chrome Rookie Autographs — Red Refractor",
+      "subjects": 24,
+      "odds_denominator": 25668,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": false
+    },
+    {
+      "id": "chrome-rookie-autographs-superfractor",
+      "setType": "Auto",
+      "name": "Chrome Rookie Autographs — SuperFractor",
+      "subjects": 24,
+      "odds_denominator": 128338,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "prime-chrome-signatures-superfractor",
+      "setType": "Auto",
+      "name": "Prime Chrome Signatures — SuperFractor",
+      "subjects": 20,
+      "odds_denominator": 151672,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "my-1st-bowman-autographs-gold-mini-diamond-refractor",
+      "setType": "Auto",
+      "name": "My 1st Bowman Autographs — Gold Mini Diamond Refractor",
+      "subjects": 19,
+      "odds_denominator": 3385,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": false
+    },
+    {
+      "id": "my-1st-bowman-autographs-orange-refractor",
+      "setType": "Auto",
+      "name": "My 1st Bowman Autographs — Orange Refractor",
+      "subjects": 19,
+      "odds_denominator": 6647,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": false
+    },
+    {
+      "id": "my-1st-bowman-autographs-superfractor",
+      "setType": "Auto",
+      "name": "My 1st Bowman Autographs — SuperFractor",
+      "subjects": 19,
+      "odds_denominator": 166839,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "international-impact-autographs-gold-mini-diamond-refractor",
+      "setType": "Auto",
+      "name": "International Impact Autographs — Gold Mini Diamond Refractor",
+      "subjects": 19,
+      "odds_denominator": 4224,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": false
+    },
+    {
+      "id": "international-impact-autographs-orange-refractor",
+      "setType": "Auto",
+      "name": "International Impact Autographs — Orange Refractor",
+      "subjects": 19,
+      "odds_denominator": 6647,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": false
+    },
+    {
+      "id": "international-impact-autographs-superfractor",
+      "setType": "Auto",
+      "name": "International Impact Autographs — SuperFractor",
+      "subjects": 19,
+      "odds_denominator": 166839,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "bowman-spotlights-red-refractor",
+      "setType": "Insert",
+      "name": "Bowman Spotlights — Red Refractor",
+      "subjects": 15,
+      "odds_denominator": 22855,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "bowman-spotlights-superfractor",
+      "setType": "Insert",
+      "name": "Bowman Spotlights — SuperFractor",
+      "subjects": 15,
+      "odds_denominator": 111224,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    }
+  ]
+}

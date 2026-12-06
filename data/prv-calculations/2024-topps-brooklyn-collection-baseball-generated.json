@@ -1,0 +1,112 @@
+{
+  "schema_version": 5,
+  "code": "2024_Topps_Brooklyn_Collection_Baseball",
+  "meta": {
+    "code": "2024_Topps_Brooklyn_Collection_Baseball",
+    "displayName": "2024 Topps Brooklyn Collection Baseball",
+    "year": "2024",
+    "sport": "baseball",
+    "manufacturer": "Topps",
+    "product": "Brooklyn Collection",
+    "keywords": "2024 Topps Brooklyn Collection Baseball, 2024 Topps Brooklyn Collection, 2024 Brooklyn Collection Baseball, 2024 Topps Brooklyn cards, 24 Topps Brooklyn Collection Baseball, 24 Brooklyn Collection Baseball, Topps Brooklyn Collection Baseball 2024, Topps Brooklyn Collection 2024, Brooklyn Collection Baseball cards, Brooklyn Collection Baseball, Topps Brooklyn Collection Baseball, Topps Brooklyn Collection, Brooklyn Collection MLB, Topps Brooklyn Collection premium baseball cards, Topps Brooklyn Collection Baseball checklist, Brooklyn Collection checklist, 2024 Topps Brooklyn Collection checklist",
+    "source_key": "2024"
+  },
+  "sources": {
+    "odds_source": "Topps odds PDF 2024-Topps-Brooklyn-Collection-Baseball-Checklist-Downloads-Odds.pdf (https://xcdn.checklistinsider.com/public/2024/12/2024-Topps-Brooklyn-Collection-Baseball-Checklist-Downloads-Odds.pdf), ONLINE EXCLUSIVE column",
+    "serial_source": "CV checklist parallels (serial_no)",
+    "checklist_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/MLB2495-2024BrooklynCollectionBaseballChecklist.pdf",
+    "reviewed_date": "2026-12-06",
+    "generated_by": "hermes-prv-generator-v1"
+  },
+  "method": {
+    "name": "single_format_anchor_estimate_v1",
+    "max_anchor_spread": 0.05,
+    "round_to": 5,
+    "assumptions": "ONLINE EXCLUSIVE pack count = median of 4 serial anchors exclusive to ONLINE EXCLUSIVE in non-hit sets. Only ONLINE EXCLUSIVE-exclusive unnumbered parallels are estimated. Parallels shared with other formats are published as serial rows only; hit sets are never anchors or estimates. Excluded anchors: base-black, base-gold, base-blue, base-chartreuse."
+  },
+  "format": {
+    "name": "Online Exclusive"
+  },
+  "records": [
+    {
+      "id": "base-chartreuse",
+      "setType": "Parallel",
+      "name": "[Base] — Chartreuse",
+      "subjects": 50,
+      "odds_denominator": 2,
+      "kind": "serial_limit",
+      "serial_limit": 99,
+      "anchor": false
+    },
+    {
+      "id": "base-black",
+      "setType": "Parallel",
+      "name": "[Base] — Black",
+      "subjects": 50,
+      "odds_denominator": 3,
+      "kind": "serial_limit",
+      "serial_limit": 75,
+      "anchor": false
+    },
+    {
+      "id": "base-gold",
+      "setType": "Parallel",
+      "name": "[Base] — Gold",
+      "subjects": 50,
+      "odds_denominator": 4,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": false
+    },
+    {
+      "id": "base-blue",
+      "setType": "Parallel",
+      "name": "[Base] — Blue",
+      "subjects": 50,
+      "odds_denominator": 5,
+      "kind": "serial_limit",
+      "serial_limit": 40,
+      "anchor": false
+    },
+    {
+      "id": "base-orange",
+      "setType": "Parallel",
+      "name": "[Base] — Orange",
+      "subjects": 50,
+      "odds_denominator": 7,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "base-purple",
+      "setType": "Parallel",
+      "name": "[Base] — Purple",
+      "subjects": 50,
+      "odds_denominator": 12,
+      "kind": "serial_limit",
+      "serial_limit": 15,
+      "anchor": true
+    },
+    {
+      "id": "base-red",
+      "setType": "Parallel",
+      "name": "[Base] — Red",
+      "subjects": 50,
+      "odds_denominator": 36,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "base-platinum",
+      "setType": "Parallel",
+      "name": "[Base] — Platinum",
+      "subjects": 50,
+      "odds_denominator": 179,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    }
+  ]
+}

@@ -1,0 +1,450 @@
+{
+  "schema_version": 5,
+  "code": "2024_Topps_Cosmic_Chrome_Baseball",
+  "meta": {
+    "code": "2024_Topps_Cosmic_Chrome_Baseball",
+    "displayName": "2024 Topps Cosmic Chrome Baseball",
+    "year": "2024",
+    "sport": "baseball",
+    "manufacturer": "Topps",
+    "product": "Cosmic Chrome",
+    "keywords": "2024 Topps Cosmic Chrome Baseball, 2024 Topps Cosmic Chrome, 2024 Cosmic Chrome Baseball, 2024 Topps Cosmic Chrome cards, 24 Topps Cosmic Chrome Baseball, 24 Cosmic Chrome Baseball, Topps Cosmic Chrome Baseball 2024, Topps Cosmic Chrome 2024, Cosmic Chrome Baseball cards, Cosmic Chrome Baseball, Topps Cosmic Chrome Baseball, Topps Cosmic Chrome, Cosmic Chrome MLB, Topps Cosmic Chrome baseball cards, Topps Cosmic Chrome Baseball checklist, Cosmic Chrome checklist, 2024 Topps Cosmic Chrome checklist",
+    "source_key": "2024"
+  },
+  "sources": {
+    "odds_source": "Topps odds PDF 2024ToppsCosmicChromeBaseballOdds.pdf (https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2024ToppsCosmicChromeBaseballOdds.pdf), HOBBY column",
+    "serial_source": "CV checklist parallels (serial_no)",
+    "checklist_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/MLB2414-2024ToppsCosmicChromeBaseballChecklist.pdf",
+    "reviewed_date": "2026-12-06",
+    "generated_by": "hermes-prv-generator-v1"
+  },
+  "method": {
+    "name": "single_format_anchor_estimate_v1",
+    "max_anchor_spread": 0.05,
+    "round_to": 5,
+    "assumptions": "HOBBY pack count = median of 40 serial anchors exclusive to HOBBY in non-hit sets. Only HOBBY-exclusive unnumbered parallels are estimated. Parallels shared with other formats are published as serial rows only; hit sets are never anchors or estimates. Excluded anchors: none."
+  },
+  "format": {
+    "name": "Hobby"
+  },
+  "records": [
+    {
+      "id": "base-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Refractor",
+      "subjects": 201,
+      "odds_denominator": 10,
+      "kind": "estimate",
+      "printRun": 535
+    },
+    {
+      "id": "base-white-hole-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — White Hole Refractor",
+      "subjects": 201,
+      "odds_denominator": 61,
+      "kind": "estimate",
+      "printRun": 90
+    },
+    {
+      "id": "base-aqua-equinox-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Aqua Equinox Refractor",
+      "subjects": 201,
+      "odds_denominator": 28,
+      "kind": "serial_limit",
+      "serial_limit": 199,
+      "anchor": true
+    },
+    {
+      "id": "base-purple-nebula-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Purple Nebula Refractor",
+      "subjects": 201,
+      "odds_denominator": 36,
+      "kind": "serial_limit",
+      "serial_limit": 150,
+      "anchor": true
+    },
+    {
+      "id": "base-blue-moon-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Blue Moon Refractor",
+      "subjects": 201,
+      "odds_denominator": 55,
+      "kind": "serial_limit",
+      "serial_limit": 99,
+      "anchor": true
+    },
+    {
+      "id": "base-green-space-dust-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Green Space Dust Refractor",
+      "subjects": 201,
+      "odds_denominator": 72,
+      "kind": "serial_limit",
+      "serial_limit": 75,
+      "anchor": true
+    },
+    {
+      "id": "base-gold-interstellar-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Gold Interstellar Refractor",
+      "subjects": 201,
+      "odds_denominator": 108,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": true
+    },
+    {
+      "id": "base-orange-galactic-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Orange Galactic Refractor",
+      "subjects": 201,
+      "odds_denominator": 216,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "base-black-eclipse-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Black Eclipse Refractor",
+      "subjects": 201,
+      "odds_denominator": 540,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": true
+    },
+    {
+      "id": "base-red-flare-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Red Flare Refractor",
+      "subjects": 201,
+      "odds_denominator": 1081,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "base-superfractor",
+      "setType": "Parallel",
+      "name": "[Base] — SuperFractor",
+      "subjects": 201,
+      "odds_denominator": 5415,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "star-command-green-space-dust-refractor",
+      "setType": "Insert",
+      "name": "Star Command — Green Space Dust Refractor",
+      "subjects": 25,
+      "odds_denominator": 576,
+      "kind": "serial_limit",
+      "serial_limit": 75,
+      "anchor": true
+    },
+    {
+      "id": "star-command-gold-interstellar-refractor",
+      "setType": "Insert",
+      "name": "Star Command — Gold Interstellar Refractor",
+      "subjects": 25,
+      "odds_denominator": 863,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": true
+    },
+    {
+      "id": "star-command-orange-galactic-refractor",
+      "setType": "Insert",
+      "name": "Star Command — Orange Galactic Refractor",
+      "subjects": 25,
+      "odds_denominator": 1724,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "star-command-black-eclipse-refractor",
+      "setType": "Insert",
+      "name": "Star Command — Black Eclipse Refractor",
+      "subjects": 25,
+      "odds_denominator": 4305,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": true
+    },
+    {
+      "id": "star-command-red-flare-refractor",
+      "setType": "Insert",
+      "name": "Star Command — Red Flare Refractor",
+      "subjects": 25,
+      "odds_denominator": 8645,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "star-command-superfractor",
+      "setType": "Insert",
+      "name": "Star Command — SuperFractor",
+      "subjects": 25,
+      "odds_denominator": 42862,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "into-the-cosmos-green-space-dust-refractor",
+      "setType": "Insert",
+      "name": "Into the Cosmos — Green Space Dust Refractor",
+      "subjects": 25,
+      "odds_denominator": 576,
+      "kind": "serial_limit",
+      "serial_limit": 75,
+      "anchor": true
+    },
+    {
+      "id": "into-the-cosmos-gold-interstellar-refractor",
+      "setType": "Insert",
+      "name": "Into the Cosmos — Gold Interstellar Refractor",
+      "subjects": 25,
+      "odds_denominator": 863,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": true
+    },
+    {
+      "id": "into-the-cosmos-orange-galactic-refractor",
+      "setType": "Insert",
+      "name": "Into the Cosmos — Orange Galactic Refractor",
+      "subjects": 25,
+      "odds_denominator": 1724,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "into-the-cosmos-black-eclipse-refractor",
+      "setType": "Insert",
+      "name": "Into the Cosmos — Black Eclipse Refractor",
+      "subjects": 25,
+      "odds_denominator": 4305,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": true
+    },
+    {
+      "id": "into-the-cosmos-red-flare-refractor",
+      "setType": "Insert",
+      "name": "Into the Cosmos — Red Flare Refractor",
+      "subjects": 25,
+      "odds_denominator": 8645,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "into-the-cosmos-superfractor",
+      "setType": "Insert",
+      "name": "Into the Cosmos — SuperFractor",
+      "subjects": 25,
+      "odds_denominator": 42862,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "galactic-greatness-green-space-dust-refractor",
+      "setType": "Insert",
+      "name": "Galactic Greatness — Green Space Dust Refractor",
+      "subjects": 25,
+      "odds_denominator": 576,
+      "kind": "serial_limit",
+      "serial_limit": 75,
+      "anchor": true
+    },
+    {
+      "id": "galactic-greatness-gold-interstellar-refractor",
+      "setType": "Insert",
+      "name": "Galactic Greatness — Gold Interstellar Refractor",
+      "subjects": 25,
+      "odds_denominator": 863,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": true
+    },
+    {
+      "id": "galactic-greatness-orange-galactic-refractor",
+      "setType": "Insert",
+      "name": "Galactic Greatness — Orange Galactic Refractor",
+      "subjects": 25,
+      "odds_denominator": 1724,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "galactic-greatness-black-eclipse-refractor",
+      "setType": "Insert",
+      "name": "Galactic Greatness — Black Eclipse Refractor",
+      "subjects": 25,
+      "odds_denominator": 4305,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": true
+    },
+    {
+      "id": "galactic-greatness-red-flare-refractor",
+      "setType": "Insert",
+      "name": "Galactic Greatness — Red Flare Refractor",
+      "subjects": 25,
+      "odds_denominator": 8645,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "galactic-greatness-superfractor",
+      "setType": "Insert",
+      "name": "Galactic Greatness — SuperFractor",
+      "subjects": 25,
+      "odds_denominator": 42862,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "extraterrestrial-talent-green-space-dust-refractor",
+      "setType": "Insert",
+      "name": "Extraterrestrial Talent — Green Space Dust Refractor",
+      "subjects": 25,
+      "odds_denominator": 576,
+      "kind": "serial_limit",
+      "serial_limit": 75,
+      "anchor": true
+    },
+    {
+      "id": "extraterrestrial-talent-gold-interstellar-refractor",
+      "setType": "Insert",
+      "name": "Extraterrestrial Talent — Gold Interstellar Refractor",
+      "subjects": 25,
+      "odds_denominator": 863,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": true
+    },
+    {
+      "id": "extraterrestrial-talent-orange-galactic-refractor",
+      "setType": "Insert",
+      "name": "Extraterrestrial Talent — Orange Galactic Refractor",
+      "subjects": 25,
+      "odds_denominator": 1724,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "extraterrestrial-talent-black-eclipse-refractor",
+      "setType": "Insert",
+      "name": "Extraterrestrial Talent — Black Eclipse Refractor",
+      "subjects": 25,
+      "odds_denominator": 4305,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": true
+    },
+    {
+      "id": "extraterrestrial-talent-red-flare-refractor",
+      "setType": "Insert",
+      "name": "Extraterrestrial Talent — Red Flare Refractor",
+      "subjects": 25,
+      "odds_denominator": 8645,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "extraterrestrial-talent-superfractor",
+      "setType": "Insert",
+      "name": "Extraterrestrial Talent — SuperFractor",
+      "subjects": 25,
+      "odds_denominator": 42862,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "stars-in-the-night-superfractor",
+      "setType": "Insert",
+      "name": "Stars in the Night — SuperFractor",
+      "subjects": 25,
+      "odds_denominator": 42862,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "supernova-black-eclipse-refractor",
+      "setType": "Insert",
+      "name": "Supernova — Black Eclipse Refractor",
+      "subjects": 25,
+      "odds_denominator": 4305,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": true
+    },
+    {
+      "id": "supernova-red-flare-refractor",
+      "setType": "Insert",
+      "name": "Supernova — Red Flare Refractor",
+      "subjects": 25,
+      "odds_denominator": 8645,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "supernova-superfractor",
+      "setType": "Insert",
+      "name": "Supernova — SuperFractor",
+      "subjects": 25,
+      "odds_denominator": 42862,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "starfractor-orange-galactic-refractor",
+      "setType": "Insert",
+      "name": "StarFractor — Orange Galactic Refractor",
+      "subjects": 100,
+      "odds_denominator": 432,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "starfractor-black-eclipse-refractor",
+      "setType": "Insert",
+      "name": "StarFractor — Black Eclipse Refractor",
+      "subjects": 100,
+      "odds_denominator": 1080,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": true
+    },
+    {
+      "id": "starfractor-red-flare-refractor",
+      "setType": "Insert",
+      "name": "StarFractor — Red Flare Refractor",
+      "subjects": 100,
+      "odds_denominator": 2162,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    }
+  ]
+}

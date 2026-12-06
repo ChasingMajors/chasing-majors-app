@@ -1,0 +1,572 @@
+{
+  "schema_version": 5,
+  "code": "2024_Bowman_Sterling_Baseball",
+  "meta": {
+    "code": "2024_Bowman_Sterling_Baseball",
+    "displayName": "2024 Bowman Sterling Baseball",
+    "year": "2024",
+    "sport": "baseball",
+    "manufacturer": "Bowman",
+    "product": "Sterling",
+    "keywords": "2024 Bowman Sterling Baseball, 2024 Bowman Sterling, 2024 Topps Bowman Sterling Baseball, 2024 Topps Bowman Sterling, 24 Bowman Sterling Baseball, 24 Bowman Sterling, Bowman Sterling 2024, Bowman Sterling Baseball 2024, Bowman Sterling Baseball, Bowman Sterling, Topps Bowman Sterling Baseball, Topps Bowman Sterling, Bowman Sterling checklist, Bowman Sterling baseball checklist, 2024 Bowman Sterling checklist, Bowman Sterling 2024 checklist, 24 Bowman Sterling checklist",
+    "source_key": "2024"
+  },
+  "sources": {
+    "odds_source": "Topps odds PDF 2024-Bowman-Sterling-Baseball-Checklist-Downloads-Odds.pdf (https://xcdn.checklistinsider.com/public/2024/09/2024-Bowman-Sterling-Baseball-Checklist-Downloads-Odds.pdf), HOBBY column",
+    "serial_source": "CV checklist parallels (serial_no)",
+    "checklist_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/MLB2410-2024BowmanSterlingBaseballChecklist.pdf",
+    "reviewed_date": "2026-12-06",
+    "generated_by": "hermes-prv-generator-v1"
+  },
+  "method": {
+    "name": "single_format_anchor_estimate_v1",
+    "max_anchor_spread": 0.05,
+    "round_to": 5,
+    "assumptions": "HOBBY pack count = median of 17 serial anchors exclusive to HOBBY in non-hit sets. Only HOBBY-exclusive unnumbered parallels are estimated. Parallels shared with other formats are published as serial rows only; hit sets are never anchors or estimates. Excluded anchors: base-printing-plates, base-refractor."
+  },
+  "format": {
+    "name": "Hobby"
+  },
+  "records": [
+    {
+      "id": "base-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Refractor",
+      "subjects": 100,
+      "odds_denominator": 8,
+      "kind": "serial_limit",
+      "serial_limit": 199,
+      "anchor": false
+    },
+    {
+      "id": "base-mini-diamond-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Mini-Diamond Refractor",
+      "subjects": 100,
+      "odds_denominator": 10,
+      "kind": "serial_limit",
+      "serial_limit": 150,
+      "anchor": true
+    },
+    {
+      "id": "base-sterling-silver-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Sterling Silver Refractor",
+      "subjects": 100,
+      "odds_denominator": 15,
+      "kind": "serial_limit",
+      "serial_limit": 100,
+      "anchor": true
+    },
+    {
+      "id": "base-speckle-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Speckle Refractor",
+      "subjects": 100,
+      "odds_denominator": 15,
+      "kind": "serial_limit",
+      "serial_limit": 99,
+      "anchor": true
+    },
+    {
+      "id": "base-magenta-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Magenta Refractor",
+      "subjects": 100,
+      "odds_denominator": 20,
+      "kind": "serial_limit",
+      "serial_limit": 75,
+      "anchor": true
+    },
+    {
+      "id": "base-gold-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Gold Refractor",
+      "subjects": 100,
+      "odds_denominator": 30,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": true
+    },
+    {
+      "id": "base-blue-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Blue Refractor",
+      "subjects": 100,
+      "odds_denominator": 59,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "base-blue-sterling-scintillate-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Blue Sterling Scintillate Refractor",
+      "subjects": 100,
+      "odds_denominator": 59,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "base-black-lava-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Black Lava Refractor",
+      "subjects": 100,
+      "odds_denominator": 147,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": true
+    },
+    {
+      "id": "base-red-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Red Refractor",
+      "subjects": 100,
+      "odds_denominator": 294,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "base-red-sterling-scintillate-refractor",
+      "setType": "Parallel",
+      "name": "[Base] — Red Sterling Scintillate Refractor",
+      "subjects": 100,
+      "odds_denominator": 294,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "base-superfractor",
+      "setType": "Parallel",
+      "name": "[Base] — SuperFractor",
+      "subjects": 100,
+      "odds_denominator": 1449,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "base-printing-plates",
+      "setType": "Parallel",
+      "name": "[Base] — Printing Plates",
+      "subjects": 100,
+      "odds_denominator": 367,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "sterling-tek-gold",
+      "setType": "Insert",
+      "name": "Sterling Tek — Gold",
+      "subjects": 25,
+      "odds_denominator": 118,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": true
+    },
+    {
+      "id": "sterling-tek-blue",
+      "setType": "Insert",
+      "name": "Sterling Tek — Blue",
+      "subjects": 25,
+      "odds_denominator": 236,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "sterling-tek-rose-gold",
+      "setType": "Insert",
+      "name": "Sterling Tek — Rose Gold",
+      "subjects": 25,
+      "odds_denominator": 393,
+      "kind": "serial_limit",
+      "serial_limit": 15,
+      "anchor": true
+    },
+    {
+      "id": "sterling-tek-aqua",
+      "setType": "Insert",
+      "name": "Sterling Tek — Aqua",
+      "subjects": 25,
+      "odds_denominator": 591,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": true
+    },
+    {
+      "id": "sterling-tek-red",
+      "setType": "Insert",
+      "name": "Sterling Tek — Red",
+      "subjects": 25,
+      "odds_denominator": 1182,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "sterling-tek-black",
+      "setType": "Insert",
+      "name": "Sterling Tek — Black",
+      "subjects": 25,
+      "odds_denominator": 5858,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "prospect-autographs-refractor",
+      "setType": "Auto",
+      "name": "Prospect Autographs — Refractor",
+      "subjects": 57,
+      "odds_denominator": 18,
+      "kind": "serial_limit",
+      "serial_limit": 150,
+      "anchor": false
+    },
+    {
+      "id": "prospect-autographs-wave-refractor",
+      "setType": "Auto",
+      "name": "Prospect Autographs — Wave Refractor",
+      "subjects": 57,
+      "odds_denominator": 22,
+      "kind": "serial_limit",
+      "serial_limit": 125,
+      "anchor": false
+    },
+    {
+      "id": "prospect-autographs-purple-refractor",
+      "setType": "Auto",
+      "name": "Prospect Autographs — Purple Refractor",
+      "subjects": 57,
+      "odds_denominator": 23,
+      "kind": "serial_limit",
+      "serial_limit": 120,
+      "anchor": false
+    },
+    {
+      "id": "prospect-autographs-speckle-refractor",
+      "setType": "Auto",
+      "name": "Prospect Autographs — Speckle Refractor",
+      "subjects": 57,
+      "odds_denominator": 27,
+      "kind": "serial_limit",
+      "serial_limit": 99,
+      "anchor": false
+    },
+    {
+      "id": "prospect-autographs-sterling-silver-refractor",
+      "setType": "Auto",
+      "name": "Prospect Autographs — Sterling Silver Refractor",
+      "subjects": 57,
+      "odds_denominator": 27,
+      "kind": "serial_limit",
+      "serial_limit": 100,
+      "anchor": false
+    },
+    {
+      "id": "prospect-autographs-orange-refractor",
+      "setType": "Auto",
+      "name": "Prospect Autographs — Orange Refractor",
+      "subjects": 57,
+      "odds_denominator": 35,
+      "kind": "serial_limit",
+      "serial_limit": 75,
+      "anchor": false
+    },
+    {
+      "id": "prospect-autographs-gold-refractor",
+      "setType": "Auto",
+      "name": "Prospect Autographs — Gold Refractor",
+      "subjects": 57,
+      "odds_denominator": 51,
+      "kind": "serial_limit",
+      "serial_limit": 50,
+      "anchor": false
+    },
+    {
+      "id": "prospect-autographs-blue-refractor",
+      "setType": "Auto",
+      "name": "Prospect Autographs — Blue Refractor",
+      "subjects": 57,
+      "odds_denominator": 102,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": false
+    },
+    {
+      "id": "prospect-autographs-blue-sterling-scintillate-refractor",
+      "setType": "Auto",
+      "name": "Prospect Autographs — Blue Sterling Scintillate Refractor",
+      "subjects": 57,
+      "odds_denominator": 104,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": false
+    },
+    {
+      "id": "prospect-autographs-rose-gold-refractor",
+      "setType": "Auto",
+      "name": "Prospect Autographs — Rose Gold Refractor",
+      "subjects": 57,
+      "odds_denominator": 173,
+      "kind": "serial_limit",
+      "serial_limit": 15,
+      "anchor": false
+    },
+    {
+      "id": "prospect-autographs-black-lava-refractor",
+      "setType": "Auto",
+      "name": "Prospect Autographs — Black Lava Refractor",
+      "subjects": 57,
+      "odds_denominator": 254,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": false
+    },
+    {
+      "id": "prospect-autographs-red-sterling-scintillate-refractor",
+      "setType": "Auto",
+      "name": "Prospect Autographs — Red Sterling Scintillate Refractor",
+      "subjects": 57,
+      "odds_denominator": 515,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": false
+    },
+    {
+      "id": "prospect-autographs-red-refractor",
+      "setType": "Auto",
+      "name": "Prospect Autographs — Red Refractor",
+      "subjects": 57,
+      "odds_denominator": 539,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": false
+    },
+    {
+      "id": "prospect-autographs-superfractor",
+      "setType": "Auto",
+      "name": "Prospect Autographs — SuperFractor",
+      "subjects": 57,
+      "odds_denominator": 2510,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "sterling-extravaganza-autographs-blue-sterling-scintillate-refractor",
+      "setType": "Auto",
+      "name": "Sterling Extravaganza Autographs — Blue Sterling Scintillate Refractor",
+      "subjects": 26,
+      "odds_denominator": 305,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": false
+    },
+    {
+      "id": "sterling-extravaganza-autographs-rose-gold-mini-diamond-refractor",
+      "setType": "Auto",
+      "name": "Sterling Extravaganza Autographs — Rose Gold Mini-Diamond Refractor",
+      "subjects": 26,
+      "odds_denominator": 443,
+      "kind": "serial_limit",
+      "serial_limit": 15,
+      "anchor": false
+    },
+    {
+      "id": "sterling-extravaganza-autographs-black-mini-diamond-refractor",
+      "setType": "Auto",
+      "name": "Sterling Extravaganza Autographs — Black Mini-Diamond Refractor",
+      "subjects": 26,
+      "odds_denominator": 570,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": false
+    },
+    {
+      "id": "sterling-extravaganza-autographs-red-refractor",
+      "setType": "Auto",
+      "name": "Sterling Extravaganza Autographs — Red Refractor",
+      "subjects": 26,
+      "odds_denominator": 1134,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": false
+    },
+    {
+      "id": "sterling-extravaganza-autographs-canary-diamond-refractor",
+      "setType": "Auto",
+      "name": "Sterling Extravaganza Autographs — Canary Diamond Refractor",
+      "subjects": 26,
+      "odds_denominator": 1850,
+      "kind": "serial_limit",
+      "serial_limit": 3,
+      "anchor": false
+    },
+    {
+      "id": "sterling-extravaganza-autographs-superfractor",
+      "setType": "Auto",
+      "name": "Sterling Extravaganza Autographs — SuperFractor",
+      "subjects": 26,
+      "odds_denominator": 6113,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "dual-refractor-autographs-rose-gold-mini-diamond-refractor",
+      "setType": "Auto",
+      "name": "Dual Refractor Autographs — Rose Gold Mini-Diamond Refractor",
+      "subjects": 13,
+      "odds_denominator": 756,
+      "kind": "serial_limit",
+      "serial_limit": 15,
+      "anchor": false
+    },
+    {
+      "id": "dual-refractor-autographs-black-mini-diamond-refractor",
+      "setType": "Auto",
+      "name": "Dual Refractor Autographs — Black Mini-Diamond Refractor",
+      "subjects": 13,
+      "odds_denominator": 1598,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": false
+    },
+    {
+      "id": "dual-refractor-autographs-red-refractor",
+      "setType": "Auto",
+      "name": "Dual Refractor Autographs — Red Refractor",
+      "subjects": 13,
+      "odds_denominator": 3186,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": false
+    },
+    {
+      "id": "dual-refractor-autographs-canary-diamond-refractor",
+      "setType": "Auto",
+      "name": "Dual Refractor Autographs — Canary Diamond Refractor",
+      "subjects": 13,
+      "odds_denominator": 5407,
+      "kind": "serial_limit",
+      "serial_limit": 3,
+      "anchor": false
+    },
+    {
+      "id": "dual-refractor-autographs-superfractor",
+      "setType": "Auto",
+      "name": "Dual Refractor Autographs — SuperFractor",
+      "subjects": 13,
+      "odds_denominator": 15620,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "triple-refractor-autographs-rose-gold-mini-diamond-refractor",
+      "setType": "Auto",
+      "name": "Triple Refractor Autographs — Rose Gold Mini-Diamond Refractor",
+      "subjects": 9,
+      "odds_denominator": 1090,
+      "kind": "serial_limit",
+      "serial_limit": 15,
+      "anchor": false
+    },
+    {
+      "id": "triple-refractor-autographs-black-mini-diamond-refractor",
+      "setType": "Auto",
+      "name": "Triple Refractor Autographs — Black Mini-Diamond Refractor",
+      "subjects": 9,
+      "odds_denominator": 1597,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": false
+    },
+    {
+      "id": "triple-refractor-autographs-red-refractor",
+      "setType": "Auto",
+      "name": "Triple Refractor Autographs — Red Refractor",
+      "subjects": 9,
+      "odds_denominator": 3195,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": false
+    },
+    {
+      "id": "triple-refractor-autographs-canary-diamond-refractor",
+      "setType": "Auto",
+      "name": "Triple Refractor Autographs — Canary Diamond Refractor",
+      "subjects": 9,
+      "odds_denominator": 5406,
+      "kind": "serial_limit",
+      "serial_limit": 3,
+      "anchor": false
+    },
+    {
+      "id": "triple-refractor-autographs-superfractor",
+      "setType": "Auto",
+      "name": "Triple Refractor Autographs — SuperFractor",
+      "subjects": 9,
+      "odds_denominator": 15620,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "sterling-tek-autographs-blue",
+      "setType": "Auto",
+      "name": "Sterling Tek Autographs — Blue",
+      "subjects": 19,
+      "odds_denominator": 322,
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": false
+    },
+    {
+      "id": "sterling-tek-autographs-rose-gold",
+      "setType": "Auto",
+      "name": "Sterling Tek Autographs — Rose Gold",
+      "subjects": 19,
+      "odds_denominator": 537,
+      "kind": "serial_limit",
+      "serial_limit": 15,
+      "anchor": false
+    },
+    {
+      "id": "sterling-tek-autographs-aqua",
+      "setType": "Auto",
+      "name": "Sterling Tek Autographs — Aqua",
+      "subjects": 19,
+      "odds_denominator": 764,
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": false
+    },
+    {
+      "id": "sterling-tek-autographs-red",
+      "setType": "Auto",
+      "name": "Sterling Tek Autographs — Red",
+      "subjects": 19,
+      "odds_denominator": 1512,
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": false
+    },
+    {
+      "id": "sterling-tek-autographs-black",
+      "setType": "Auto",
+      "name": "Sterling Tek Autographs — Black",
+      "subjects": 19,
+      "odds_denominator": 7810,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    }
+  ]
+}
