@@ -481,6 +481,16 @@
       "product": "Black and White",
       "source_url": "https://library.chasingmajors.com/sha256/17ead95bc98a501729be3c9c3d87be2914e1b86d9dafd195d60f76f4cf2d23b1.pdf",
       "identity_only": true
+    },
+    {
+      "Code": "2026_topps_museum_collection_world_baseball_classic_baseball",
+      "DisplayName": "2026 Topps Museum Collection World Baseball Classic Baseball",
+      "year": "2026",
+      "sport": "baseball",
+      "manufacturer": "Topps",
+      "product": "Museum Collection World Baseball Classic",
+      "source_url": "https://library.chasingmajors.com/sha256/92188006dc52e979353b920478d9cffb002853c708fe7bca8b3903295e57e44a.pdf",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [

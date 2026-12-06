@@ -10201,6 +10201,26 @@
         "ON-CARD AUTOGRAPHS": 10
       },
       "content_sha256": "d508e60aeb1cbe7f1dc33d837283c70fa34934e4d0f3b5d6cdcdd9c1e8b56b62"
+    },
+    {
+      "code": "2026_topps_museum_collection_world_baseball_classic_baseball",
+      "file": "2026_topps_museum_collection_world_baseball_classic_baseball.json",
+      "mode": "fill_empty",
+      "sport": "baseball",
+      "expected_rows": 479,
+      "expected_subset_counts": {
+        "BASE CARDS": 100,
+        "ARCHIVAL AUTOGRAPHS": 48,
+        "ATELIER AUTOGRAPHED BOOK CARD": 39,
+        "SINGLE PLAYER SIGNATURE SWATCHES RELIC AUTOGRAPHS": 53,
+        "DUAL PLAYER SIGNATURE SWATCHES RELIC AUTOGRAPHS": 19,
+        "NAMEPLATE PATCH RELIC BOOK AUTOGRAPHS": 45,
+        "MEANINGFUL MATERIAL RELICS": 100,
+        "WBC BASE RELIC CARD": 24,
+        "MUSEUM MEMORABILIA": 41,
+        "HOME FIELD": 10
+      },
+      "content_sha256": "f7a6683504ea6aed74c603f1ad3df98b72a6120f48fd705809a80ad5f2d2d67d"
     }
   ],
   "patches": [
