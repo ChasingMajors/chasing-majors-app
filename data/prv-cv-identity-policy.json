@@ -521,6 +521,16 @@
       "product": "Heritage MiLB",
       "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2022HeritageMinorLeagueBaseball_20-_20Checklist.pdf",
       "identity_only": true
+    },
+    {
+      "Code": "2026_27_topps_flagship_premier_league_soccer",
+      "DisplayName": "2026-27 Topps Flagship Premier League Soccer",
+      "year": "2026-27",
+      "sport": "soccer",
+      "manufacturer": "Topps",
+      "product": "Flagship Premier League",
+      "source_url": "https://library.chasingmajors.com/sha256/3d93d55d58c7e82323a173ece98bb21a8740f3e65045567b010e2104b2cbecd8.pdf",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [
