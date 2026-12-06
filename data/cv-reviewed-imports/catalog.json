@@ -10221,41 +10221,6 @@
         "HOME FIELD": 10
       },
       "content_sha256": "f7a6683504ea6aed74c603f1ad3df98b72a6120f48fd705809a80ad5f2d2d67d"
-    },
-    {
-      "code": "2026_topps_stadium_club_baseball",
-      "file": "2026_topps_stadium_club_baseball.json",
-      "mode": "fill_empty",
-      "sport": "baseball",
-      "expected_rows": 1199,
-      "expected_subset_counts": {
-        "BASE SET": 300,
-        "BASE CARDS CHROME VARIATION": 300,
-        "BEAM TEAM": 20,
-        "SAVAGE SLUGGERS": 25,
-        "IN CASE OF EMERGENCY": 15,
-        "CLUB KINGS": 25,
-        "PERFORMANCE BASED": 25,
-        "TRIUMVIRATES": 30,
-        "TRIUMVIRATES NICKNAMES": 15,
-        "SMASHED": 5,
-        "FOCUS FRAME": 25,
-        "SAY CHEESE": 25,
-        "POWER SURGE": 25,
-        "STADIUM LIGHTS": 25,
-        "THE FOLLOW THROUGH": 25,
-        "BASE DESIGN VARIATION": 25,
-        "BASE CARD AUTOGRAPHS": 179,
-        "SAVAGE SLUGGERS AUTOGRAPHS": 13,
-        "PERFORMANCE BASED AUTOGRAPHS": 14,
-        "GOIN YARD AUTOGRAPHS": 14,
-        "ABSTRACT AUTOGRAPHS": 11,
-        "IN CASE OF EMERGENCY AUTOGRAPHS": 10,
-        "ROAD TO 3000 AUTOGRAPHS": 14,
-        "COSIGNERS": 18,
-        "SUMMERS SYMPHONY SIGNATURES": 16
-      },
-      "content_sha256": "393ba916d3961972cf6f19c032e94b7698e9409f6c0e5042d43f35f56dbde137"
     }
   ],
   "patches": [
