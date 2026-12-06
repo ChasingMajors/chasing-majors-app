@@ -501,6 +501,16 @@
       "product": "Stadium Club",
       "source_url": "https://library.chasingmajors.com/sha256/02dcf22f7d4ce4c49b5b4665c6d49e644b1ef2d0cb6846cb89ea1c67aa641050.pdf",
       "identity_only": true
+    },
+    {
+      "Code": "2024_topps_chrome_update_series_baseball",
+      "DisplayName": "2024 Topps Chrome Update Series Baseball",
+      "year": "2024",
+      "sport": "baseball",
+      "manufacturer": "Topps",
+      "product": "Chrome Update Series",
+      "source_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/MLB2419-ChromeUpdatesChecklistV2.pdf",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [

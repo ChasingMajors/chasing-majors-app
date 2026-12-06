@@ -10256,6 +10256,47 @@
         "SUMMERS SYMPHONY SIGNATURES": 16
       },
       "content_sha256": "393ba916d3961972cf6f19c032e94b7698e9409f6c0e5042d43f35f56dbde137"
+    },
+    {
+      "code": "2024_topps_chrome_update_series_baseball",
+      "file": "2024_topps_chrome_update_series_baseball.json",
+      "mode": "fill_empty",
+      "sport": "baseball",
+      "expected_rows": 1171,
+      "expected_subset_counts": {
+        "BASE CARDS": 200,
+        "2024 ALL STAR GAME CHROME": 50,
+        "STRATOSPHERIC STARS": 35,
+        "2024 TOPPS CHROME YOUTHQUAKE": 50,
+        "1989 TOPPS BASEBALL": 20,
+        "FUTURE STARS": 20,
+        "CHROME ALL ETCH": 10,
+        "CHROME ALL ETCH ROOKIE RUSH": 15,
+        "CELEBRACION": 20,
+        "BASE CARDS IMAGE VARIATION": 25,
+        "CRUSHED": 25,
+        "DIAMOND DOMINANCE": 25,
+        "LETS GO CHROME": 15,
+        "TOPPS CHROME EXPOSE": 20,
+        "HOME FIELD ADVANTAGE": 40,
+        "TOPPS CHROME RADIATING ROOKIES": 10,
+        "HELIX": 10,
+        "MAJOR LEAGUE MINIS": 15,
+        "SIZZLE": 10,
+        "MLB ILLUSTRATIONS": 10,
+        "TOPPS CHROME UPDATE AUTOGRAPH CARDS": 147,
+        "TOPPS CHROME ROOKIE LAVA LAMP AUTOGRAPHS": 22,
+        "CHROME LEGEND AUTOGRAPHS": 9,
+        "2024 ALL STAR GAME AUTOGRAPHS": 26,
+        "1989 TOPPS BASEBALL AUTOGRAPHS": 23,
+        "FUTURE STARS AUTOGRAPHS": 15,
+        "CHROME ALL ETCH AUTOGRAPH VARIATION": 8,
+        "CHROME ALL ETCH ROOKIE RUSH AUTOGRAPH VARIATION": 15,
+        "DUAL AUTOGRAPH CARDS": 12,
+        "TRIPLE AUTOGRAPH CARDS": 18,
+        "MLB ROOKIE DEBUT PATCH AUTOGRAPHS": 251
+      },
+      "content_sha256": "0c7f80228f6d3f5b6f441a77667935091fc6ecb86ebf1883879bf99205117537"
     }
   ],
   "patches": [
