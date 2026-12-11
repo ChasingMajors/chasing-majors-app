@@ -1,0 +1,175 @@
+{
+  "schema_version": 5,
+  "code": "2026_topps_black_and_white_baseball",
+  "meta": {
+    "code": "2026_topps_black_and_white_baseball",
+    "displayName": "2026 Topps Black and White Baseball",
+    "year": "2026",
+    "sport": "baseball",
+    "manufacturer": "Topps",
+    "product": "Black and White",
+    "keywords": "2026 Topps Black and White Baseball",
+    "source_key": "2026"
+  },
+  "sources": {
+    "odds_source": "Topps odds PDF 2026 Topps Black and White Baseball Odds.pdf (owner download (Downloads folder)), HOBBY column",
+    "serial_source": "SuperFractor 1/1; prior year 2024 Topps Black and White Baseball (2024_Topps_Black_White_Baseball)",
+    "checklist_url": "owner download (Downloads folder)",
+    "reviewed_date": "2026-12-11",
+    "generated_by": "hermes-prv-generator-v1"
+  },
+  "method": {
+    "name": "single_format_anchor_estimate_v1",
+    "max_anchor_spread": 0.05,
+    "round_to": 5,
+    "assumptions": "Breaker's/other format odds are a fixed multiple of HOBBY odds for every row used, so one serial parallel gives the combined print volume. Pack count is HOBBY-equivalent packs (all formats combined) = median of 10 serial anchors in non-hit sets sharing that fixed ratio. Only unnumbered parallels with the same formats and ratio (within 5%) are estimated. Excluded anchors: developmental-orange, depth-of-field-orange, developmental-red, frame-rate-red, depth-of-field-red, shutter-speed-red, frame-rate-full-color, shutter-speed-full-color, base-cards-green."
+  },
+  "format": {
+    "name": "Hobby-equivalent packs (Hobby + Mega Box, fixed odds ratio)"
+  },
+  "records": [
+    {
+      "id": "base-cards-green",
+      "setType": "Parallel",
+      "name": "BASE CARDS — Green",
+      "subjects": 120,
+      "odds_denominator": 7,
+      "source_note": "Serial taken from prior year: 2024 Topps Black and White Baseball (2024_Topps_Black_White_Baseball).",
+      "kind": "serial_limit",
+      "serial_limit": 99,
+      "anchor": false
+    },
+    {
+      "id": "base-cards-yellow",
+      "setType": "Parallel",
+      "name": "BASE CARDS — Yellow",
+      "subjects": 120,
+      "odds_denominator": 10,
+      "source_note": "Serial taken from prior year: 2024 Topps Black and White Baseball (2024_Topps_Black_White_Baseball).",
+      "kind": "serial_limit",
+      "serial_limit": 75,
+      "anchor": true
+    },
+    {
+      "id": "base-cards-blue",
+      "setType": "Parallel",
+      "name": "BASE CARDS — Blue",
+      "subjects": 120,
+      "odds_denominator": 15,
+      "source_note": "Serial taken from prior year: 2024 Topps Black and White Baseball (2024_Topps_Black_White_Baseball).",
+      "kind": "serial_limit",
+      "serial_limit": 49,
+      "anchor": true
+    },
+    {
+      "id": "base-cards-purple",
+      "setType": "Parallel",
+      "name": "BASE CARDS — Purple",
+      "subjects": 120,
+      "odds_denominator": 29,
+      "source_note": "Serial taken from prior year: 2024 Topps Black and White Baseball (2024_Topps_Black_White_Baseball).",
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "base-cards-red",
+      "setType": "Parallel",
+      "name": "BASE CARDS — Red",
+      "subjects": 120,
+      "odds_denominator": 73,
+      "source_note": "Serial taken from prior year: 2024 Topps Black and White Baseball (2024_Topps_Black_White_Baseball).",
+      "kind": "serial_limit",
+      "serial_limit": 10,
+      "anchor": true
+    },
+    {
+      "id": "base-cards-orange",
+      "setType": "Parallel",
+      "name": "BASE CARDS — Orange",
+      "subjects": 120,
+      "odds_denominator": 146,
+      "source_note": "Serial taken from prior year: 2024 Topps Black and White Baseball (2024_Topps_Black_White_Baseball).",
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "base-cards-full-color",
+      "setType": "Parallel",
+      "name": "BASE CARDS — Full Color",
+      "subjects": 120,
+      "odds_denominator": 740,
+      "source_note": "Serial taken from prior year: 2024 Topps Black and White Baseball (2024_Topps_Black_White_Baseball).",
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "frame-rate-purple",
+      "setType": "Insert",
+      "name": "FRAME RATE — Purple",
+      "subjects": 10,
+      "odds_denominator": 352,
+      "source_note": "Serial taken from prior year: 2024 Topps Black and White Baseball (2024_Topps_Black_White_Baseball).",
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "shutter-speed-purple",
+      "setType": "Insert",
+      "name": "SHUTTER SPEED — Purple",
+      "subjects": 15,
+      "odds_denominator": 234,
+      "source_note": "Serial taken from prior year: 2024 Topps Black and White Baseball (2024_Topps_Black_White_Baseball).",
+      "kind": "serial_limit",
+      "serial_limit": 25,
+      "anchor": true
+    },
+    {
+      "id": "frame-rate-orange",
+      "setType": "Insert",
+      "name": "FRAME RATE — Orange",
+      "subjects": 10,
+      "odds_denominator": 1773,
+      "source_note": "Serial taken from prior year: 2024 Topps Black and White Baseball (2024_Topps_Black_White_Baseball).",
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "shutter-speed-orange",
+      "setType": "Insert",
+      "name": "SHUTTER SPEED — Orange",
+      "subjects": 15,
+      "odds_denominator": 1182,
+      "source_note": "Serial taken from prior year: 2024 Topps Black and White Baseball (2024_Topps_Black_White_Baseball).",
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "frame-rate-full-color",
+      "setType": "Insert",
+      "name": "FRAME RATE — Full Color",
+      "subjects": 10,
+      "odds_denominator": 10637,
+      "source_note": "Serial taken from prior year: 2024 Topps Black and White Baseball (2024_Topps_Black_White_Baseball).",
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "shutter-speed-full-color",
+      "setType": "Insert",
+      "name": "SHUTTER SPEED — Full Color",
+      "subjects": 15,
+      "odds_denominator": 6546,
+      "source_note": "Serial taken from prior year: 2024 Topps Black and White Baseball (2024_Topps_Black_White_Baseball).",
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    }
+  ]
+}

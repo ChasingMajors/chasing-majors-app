@@ -1,0 +1,92 @@
+{
+  "schema_version": 5,
+  "code": "2023_24_topps_cosmic_chrome_basketball",
+  "meta": {
+    "code": "2023_24_topps_cosmic_chrome_basketball",
+    "displayName": "2023-24 Topps Cosmic Chrome Basketball",
+    "year": "2023-24",
+    "sport": "basketball",
+    "manufacturer": "Topps",
+    "product": "Cosmic Chrome",
+    "keywords": "2023-24 Topps Cosmic Chrome Basketball",
+    "source_key": "2023-24"
+  },
+  "sources": {
+    "odds_source": "Topps odds PDF 2023_24_20Topps_20Cosmic_20Chrome_20Basketball_20Odds.pdf, HOBBY column",
+    "serial_source": "SuperFractor 1/1",
+    "checklist_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/NBA2409-CheckList_24CCBK_VERSION4.pdf",
+    "reviewed_date": "2026-12-11",
+    "generated_by": "hermes-prv-generator-v1"
+  },
+  "method": {
+    "name": "single_format_anchor_estimate_v1",
+    "max_anchor_spread": 0.05,
+    "round_to": 5,
+    "assumptions": "HOBBY pack count = median of 3 serial anchors exclusive to HOBBY in non-hit sets. Only HOBBY-exclusive unnumbered parallels are estimated. Parallels shared with other formats are published as serial rows only; hit sets are never anchors or estimates. Excluded anchors: star-clusters-superfractor."
+  },
+  "format": {
+    "name": "Hobby"
+  },
+  "records": [
+    {
+      "id": "galaxy-greats-superfractor",
+      "setType": "Insert",
+      "name": "GALAXY GREATS — Superfractor",
+      "subjects": 35,
+      "odds_denominator": 38260,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "extraterrestrial-talent-superfractor",
+      "setType": "Insert",
+      "name": "EXTRATERRESTRIAL TALENT — Superfractor",
+      "subjects": 25,
+      "odds_denominator": 52034,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "launched-into-orbit-superfractor",
+      "setType": "Insert",
+      "name": "LAUNCHED INTO ORBIT — Superfractor",
+      "subjects": 25,
+      "odds_denominator": 52034,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": true
+    },
+    {
+      "id": "star-clusters-superfractor",
+      "setType": "Insert",
+      "name": "STAR CLUSTERS — Superfractor",
+      "subjects": 22,
+      "odds_denominator": 86723,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "cosmic-chrome-autograph-variation-superfractor",
+      "setType": "Auto",
+      "name": "COSMIC CHROME AUTOGRAPH VARIATION — Superfractor",
+      "subjects": 100,
+      "odds_denominator": 13274,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    },
+    {
+      "id": "first-flight-signatures-refractor-superfractor",
+      "setType": "Auto",
+      "name": "FIRST FLIGHT SIGNATURES REFRACTOR — Superfractor",
+      "subjects": 29,
+      "odds_denominator": 43362,
+      "kind": "serial_limit",
+      "serial_limit": 1,
+      "anchor": false
+    }
+  ]
+}

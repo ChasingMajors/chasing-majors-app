@@ -1,0 +1,65 @@
+{
+  "schema_version": 5,
+  "code": "2026_topps_black_and_white_mls_soccer",
+  "meta": {
+    "code": "2026_topps_black_and_white_mls_soccer",
+    "displayName": "2026 Topps Black and White MLS Soccer",
+    "year": "2026",
+    "sport": "soccer",
+    "manufacturer": "Topps",
+    "product": "Black and White MLS",
+    "keywords": "2026 Topps Black and White MLS Soccer",
+    "source_key": "2026"
+  },
+  "sources": {
+    "odds_source": "Topps odds PDF 2026_MLS_B_W_Odds_1.pdf (https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_MLS_B_W_Odds_1.pdf), PACKS column",
+    "serial_source": "SuperFractor 1/1; standard Topps color ladder",
+    "checklist_url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2026_Topps_MLS_Black_and_White_-_Checklist_1.pdf",
+    "reviewed_date": "2026-12-11",
+    "generated_by": "hermes-prv-generator-v1"
+  },
+  "method": {
+    "name": "single_format_anchor_estimate_v1",
+    "max_anchor_spread": 0.05,
+    "round_to": 5,
+    "assumptions": "PACKS pack count = median of 3 serial anchors exclusive to PACKS in non-hit sets. Only PACKS-exclusive unnumbered parallels are estimated. Parallels shared with other formats are published as serial rows only; hit sets are never anchors or estimates. Excluded anchors: base-cards-orange, global-impact-orange, developmental-orange, base-cards-blue, base-cards-green."
+  },
+  "format": {
+    "name": "Packs"
+  },
+  "records": [
+    {
+      "id": "base-cards-red",
+      "setType": "Insert",
+      "name": "Base Cards — Red",
+      "subjects": 80,
+      "odds_denominator": 53,
+      "source_note": "Serial from standard Topps color ladder (Red /5, Black /10, Orange /25, Gold /50, Green /99, Blue /150); confirmed only by anchor agreement.",
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "global-impact-red",
+      "setType": "Insert",
+      "name": "Global Impact — Red",
+      "subjects": 25,
+      "odds_denominator": 170,
+      "source_note": "Serial from standard Topps color ladder (Red /5, Black /10, Orange /25, Gold /50, Green /99, Blue /150); confirmed only by anchor agreement.",
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    },
+    {
+      "id": "developmental-red",
+      "setType": "Insert",
+      "name": "Developmental — Red",
+      "subjects": 15,
+      "odds_denominator": 281,
+      "source_note": "Serial from standard Topps color ladder (Red /5, Black /10, Orange /25, Gold /50, Green /99, Blue /150); confirmed only by anchor agreement.",
+      "kind": "serial_limit",
+      "serial_limit": 5,
+      "anchor": true
+    }
+  ]
+}
