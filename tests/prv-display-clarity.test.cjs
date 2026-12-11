@@ -87,10 +87,11 @@ test('numbered-only row (value null, serial present) is unmistakable: no print-r
   const html=renderRow({...base,measurement:{value:null,kind:'unknown',scope:'set'},serial_limit:25,checklist_size:30});
   assert.doesNotMatch(html,/No print-run estimate/);
   assert.doesNotMatch(html,/class="entryQualifier"/);
-  assert.match(html,/No known print run; serial limit \/25/);
+  assert.match(html,/Up to 25 of each card \(numbered \/25\)/);
   assert.match(html,/\/25/);
-  // The big number is a dash placeholder, never a count of 0.
-  assert.match(html,/<strong[^>]*>—<\/strong>/);
+  // Numbered rows show only the serial: the print-run cell is empty (no dash, never a count of 0).
+  assert.match(html,/<strong aria-hidden="true"><\/strong>/);
+  assert.doesNotMatch(html,/<strong[^>]*>—<\/strong>/);
   assert.doesNotMatch(html,/<strong[^>]*>0<\/strong>/);
 });
 
@@ -111,5 +112,9 @@ test('serial and checklist cells keep srOnly / mobileLabel accessibility hooks',
 test('estimates are whole numbers; serial-numbered rows show only the serial and hide by default',()=>{
   assert.match(renderRow({...base,measurement:{value:26409.704,kind:'estimate',scope:'per_card'},serial_limit:null,checklist_size:300}),/>26410<\/strong>/);
   const sn=renderRow({...base,measurement:{value:275,kind:'upper_bound',scope:'per_card'},serial_limit:275,checklist_size:300});
-  assert.match(sn,/<strong[^>]*>—<\/strong>/);assert.match(sn,/\/275/);assert.doesNotMatch(sn,/≤275/);
+  assert.doesNotMatch(sn,/<strong[^>]*>—<\/strong>/);assert.match(sn,/\/275/);assert.doesNotMatch(sn,/≤275/);
+});
+test('a subset named BASE groups under Base even when the source filed it as Insert',()=>{
+  const html=renderRow({...base,set_name:'BASE CARDS — Gold',section:'Insert',category:'Insert',measurement:{value:50,kind:'upper_bound',scope:'per_card'},serial_limit:50,checklist_size:100});
+  assert.match(html,/<h3 class="entryGroup">Base</);
 });

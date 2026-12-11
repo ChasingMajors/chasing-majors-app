@@ -923,7 +923,7 @@ function entryGroup(r){
   if(/\b(auto(graph)?s?|auto\.|signatures?|signed|signings?)\b/.test(all)&&!/facsimile/.test(all))return 'Autographs';
   if(/^relics?$/.test(c)||/^relic/.test(sec)||/\b(relics?|memorabilia|patch(es)?|jerseys?|fabrics?|swatch(es)?|remnants?|bat knobs?|shoes?|game[- ]used|game[- ]worn)\b/i.test(name))return 'Relics';
   if(/^variations?$/.test(c)||/^variation/.test(sec)||/\bvariations?\b/i.test(name))return 'Variations';
-  if(/^base$/.test(c)||/^base/.test(sec)||(/^parallels?$/.test(c)&&/^base\b/i.test(name)))return 'Base';
+  if(/^base$/.test(c)||/^base/.test(sec)||(/^parallels?$/.test(c)&&/^base\b/i.test(name))||/^base\b/i.test(name))return 'Base';   // "BASE CARDS — Gold": base subset even when the source filed it as Insert
   if(/^inserts?$/.test(c)||/^insert/.test(sec)||/^parallels?$/.test(c))return 'Inserts';
   return 'Other';
 }
@@ -1044,13 +1044,13 @@ function renderEntries() {
     const whole=v=>v>0&&v<1?'<1':fmtNum(Math.round(v));
     const qualifier=(numberedOnly?'No print-run estimate':labels[m.kind])+(m.scope==='per_card'?' · per card':'');
     const prefix={lower_bound:'≥',upper_bound:'≤'}[m.kind] || '';
-    const srNumber=numberedOnly?`No known print run; serial limit /${esc(r.serial_limit)}`:m.value===null?'Print run unknown':`${qualifier} print run ${whole(m.value)}`;
+    const srNumber=numberedOnly?`Up to ${esc(r.serial_limit)} of each card (numbered /${esc(r.serial_limit)})`:m.value===null?'Print run unknown':`${qualifier} print run ${whole(m.value)}`;
     // Checklist size repeats for every parallel of a subset: show it on the subset's first row only (grouped view).
     const sub=g+'\0'+entrySubset(r),firstOfSubset=!grouped||sub!==lastSubset;lastSubset=sub;
     const sizeText=firstOfSubset&&r.checklist_size!==null?fmtNum(r.checklist_size):'';
     return head+`<div class="entry${firstOfSubset?'':' entryCont'}"><div class="entryRow">
       <span class="entryName"><strong>${esc(r.set_name)}</strong>${sizeText?`<small class="entrySizeInline">${sizeText} cards</small>`:''}</span>
-      <span class="entryNumber${numberedOnly?' isSerial':''}"><span class="srOnly">${esc(srNumber)}</span>${numberedOnly?`<strong class="mobileSerial" aria-hidden="true">/${esc(r.serial_limit)}</strong>`:''}${(()=>{const shown=numberedOnly||m.value===null?'—':prefix+whole(m.value),lab=activeProduct.calculation_provenance?.lab_provenance,rid=String(r.id||'').split(':print-run-lab:')[1];return lab&&rid&&shown!=='—'?`<button type="button" class="prLink" data-lab-row="${esc(rid)}" aria-label="${esc(srNumber)}. Show pack odds"><strong aria-hidden="true">${shown}</strong></button>`:`<strong aria-hidden="true">${shown}</strong>`;})()}</span>
+      <span class="entryNumber${numberedOnly?' isSerial':''}"><span class="srOnly">${esc(srNumber)}</span>${numberedOnly?`<strong class="mobileSerial" aria-hidden="true">/${esc(r.serial_limit)}</strong>`:''}${(()=>{const shown=numberedOnly?'':m.value===null?'—':prefix+whole(m.value),lab=activeProduct.calculation_provenance?.lab_provenance,rid=String(r.id||'').split(':print-run-lab:')[1];return lab&&rid&&shown&&shown!=='—'?`<button type="button" class="prLink" data-lab-row="${esc(rid)}" aria-label="${esc(srNumber)}. Show pack odds"><strong aria-hidden="true">${shown}</strong></button>`:`<strong aria-hidden="true">${shown}</strong>`;})()}</span>
       <span class="entrySerial"><span class="mobileLabel">Numbered </span>${r.serial_limit===null?'—':'/'+esc(r.serial_limit)}</span>
       <span class="entrySize"><span class="srOnly">Checklist size: </span><span class="mobileLabel" aria-hidden="true">Checklist size </span>${firstOfSubset?(r.checklist_size===null?'—':fmtNum(r.checklist_size)):''}</span>
       </div></div>`;
