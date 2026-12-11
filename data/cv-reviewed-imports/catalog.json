@@ -10379,6 +10379,38 @@
         "Base Card Relics": 50
       },
       "content_sha256": "2166ab16e7dcb5101a53313d4c95f8af84d78cbda47ec4413c46a2258e4b4be5"
+    },
+    {
+      "code": "2026_bowman_draft_baseball",
+      "file": "2026_bowman_draft_baseball.json",
+      "mode": "fill_empty",
+      "sport": "baseball",
+      "expected_rows": 1058,
+      "expected_subset_counts": {
+        "BASE CARDS": 200,
+        "BASE CARDS CHROME VARIATION": 200,
+        "CHROME PROSPECT PACKFRACTOR VARIATION": 100,
+        "UNCHARTED SKIES": 20,
+        "BLAST RADIUS": 15,
+        "BOWMAN IN ACTION": 25,
+        "IMAGE VARIATIONS": 10,
+        "CHROME PROSPECT COLLEGE VARIATION": 10,
+        "CRYSTALLIZED": 15,
+        "BOWMAN SPOTLIGHTS": 15,
+        "FINAL DRAFT": 19,
+        "CHROME PROSPECT AUTOGRAPH VARIATION": 100,
+        "DRAFT PROSPECT PORTRAIT AUTOGRAPHS": 49,
+        "CHROME PROSPECT AUTOGRAPHS GOLD INK VARIATION": 98,
+        "CHROME PROSPECT PACKFRACTOR AUTOGRAPH VARIATION": 73,
+        "ACHROMATIC AUTOGRAPHS": 26,
+        "PROSPECT DUAL AUTOGRAPHS": 12,
+        "UNCHARTED SKIES AUTOGRAPH PARALLEL": 17,
+        "BLAST RADIUS AUTOGRAPH PARALLEL": 14,
+        "BOWMAN IN ACTION AUTOGRAPH PARALLEL": 21,
+        "IMAGE VARIATIONS AUTOGRAPH PARALLEL": 10,
+        "COLLEGE AUTOGRAPH JUMBO RELICS": 9
+      },
+      "content_sha256": "92d864189277779911c2d0a72307b1d881e25e1766dac744901b0af0cae999a2"
     }
   ],
   "patches": [

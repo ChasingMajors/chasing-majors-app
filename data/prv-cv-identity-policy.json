@@ -531,6 +531,16 @@
       "product": "Flagship Premier League",
       "source_url": "https://library.chasingmajors.com/sha256/3d93d55d58c7e82323a173ece98bb21a8740f3e65045567b010e2104b2cbecd8.pdf",
       "identity_only": true
+    },
+    {
+      "Code": "2026_bowman_draft_baseball",
+      "DisplayName": "2026 Bowman Draft Baseball",
+      "year": "2026",
+      "sport": "baseball",
+      "manufacturer": "Topps",
+      "product": "Bowman Draft",
+      "source_url": "https://library.chasingmajors.com/sha256/9e4642aba1133d005e41b152b0ec83878440b04b16ce8dad999c93a23787897d.pdf",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [
