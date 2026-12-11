@@ -1,0 +1,460 @@
+{
+ "schema_version": 4,
+ "code": "2026_bowman_u_signature_football",
+ "meta": {
+  "code": "2026_bowman_u_signature_football",
+  "displayName": "2026 Bowman U Signature Football",
+  "keywords": "2026 Bowman U Signature Football",
+  "year": "2026",
+  "manufacturer": "Topps",
+  "product": "Bowman U Signature",
+  "sport": "football"
+ },
+ "sources": {
+  "estimate_url": "https://sentinel.chasingmajors.com/print-run-lab/?project=prl_2b3bdba9",
+  "reviewed_date": "2026-12-11"
+ },
+ "method": {
+  "name": "print_run_lab_estimates_v1",
+  "calibration": "Print Run Lab weighted-median fit of 2 Topps pack formats to numbered anchors. Only rows passing the leave-one-anchor-out stability rule (per-card change <= 5% in every refit) are published. Provisional; not manufacturer-confirmed. Serial-numbered parallels are published as serial limits, not estimates."
+ },
+ "lab_provenance": {
+  "status": "published",
+  "project_id": "prl_2b3bdba9-8cab-4d98-a5fe-1518ec012cb7",
+  "revision_id": "cb3adced-d230-41fb-81d0-b1ecd5aeb227",
+  "note": "project_id and revision_id are filled after the owner publishes this project in Print Run Lab.",
+  "model_version": "weighted-median-v1",
+  "engine_sha256": "6cdac98700c0f07d479532729a9515fe4e59f157e237570bd628c731aece3709",
+  "corrected_project": {
+   "file": "artifact.json",
+   "sha256": null
+  },
+  "formats": [
+   "Hobby",
+   "Mega Box"
+  ],
+  "stability_rule": {
+   "name": "leave-one-anchor-out stability",
+   "max_relative_change": 0.05,
+   "anchors_tested": 30,
+   "invalid_refits": [],
+   "relic_handling": "hold"
+  },
+  "counts": {
+   "rows": 92,
+   "published": 37,
+   "held": 55,
+   "held_by_reason": {
+    "max change": 55
+   },
+   "relic_rows_held": 0
+  },
+  "families_not_in_cv": [],
+  "source_documents": {
+   "odds_pdf": "2026-Bowman-U-Signature-Football_Odds.pdf",
+   "checklist_pdf": "CheckList_26BUSF.pdf"
+  },
+  "excluded": {
+   "serial assumed (color ladder / SuperFractor rule)": 1
+  },
+  "serial_policy": "Serials published only when entered by the owner in Print Run Lab or listed in CV; color-ladder and SuperFractor assumptions are not published."
+ },
+ "records": [
+  {
+   "id": "o1",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "BASE CARDS",
+   "subjects": 100,
+   "serial_limit": 299,
+   "parallel": "Bronze",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o2",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "BASE CARDS",
+   "subjects": 100,
+   "serial_limit": 250,
+   "parallel": "Teal",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o3",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "BASE CARDS",
+   "subjects": 100,
+   "serial_limit": 199,
+   "parallel": "Aqua",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o4",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "BASE CARDS",
+   "subjects": 100,
+   "serial_limit": 150,
+   "parallel": "Blue",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o5",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "BASE CARDS",
+   "subjects": 100,
+   "serial_limit": 125,
+   "parallel": "Purple",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o6",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "BASE CARDS",
+   "subjects": 100,
+   "serial_limit": 99,
+   "parallel": "Green",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o7",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "BASE CARDS",
+   "subjects": 100,
+   "serial_limit": 75,
+   "parallel": "Pink",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o8",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "BASE CARDS",
+   "subjects": 100,
+   "serial_limit": 50,
+   "parallel": "Gold",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o9",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "BASE CARDS",
+   "subjects": 100,
+   "serial_limit": 25,
+   "parallel": "Orange",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o10",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "BASE CARDS",
+   "subjects": 100,
+   "serial_limit": 10,
+   "parallel": "Black",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o11",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "BASE CARDS",
+   "subjects": 100,
+   "serial_limit": 5,
+   "parallel": "Red",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o12",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "BASE CARDS",
+   "subjects": 100,
+   "serial_limit": 1,
+   "parallel": "Platinum",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o13",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "BASE CARDS LEGENDS SHORT PRINTS",
+   "subjects": 27,
+   "estimate": 112.89862857886055,
+   "serial_limit": null,
+   "parallel": "",
+   "page": 1
+  },
+  {
+   "id": "o14",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "BASE CARDS LEGENDS SHORT PRINTS",
+   "subjects": 27,
+   "serial_limit": 5,
+   "parallel": "Red Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o17",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "BOWMAN BOX SCORES",
+   "subjects": 25,
+   "serial_limit": 50,
+   "parallel": "Gold",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o18",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "BOWMAN BOX SCORES",
+   "subjects": 25,
+   "serial_limit": 25,
+   "parallel": "Orange",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o19",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "BOWMAN BOX SCORES",
+   "subjects": 25,
+   "serial_limit": 10,
+   "parallel": "Black",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o20",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "BOWMAN BOX SCORES",
+   "subjects": 25,
+   "serial_limit": 5,
+   "parallel": "Red",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o21",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "BOWMAN BOX SCORES",
+   "subjects": 25,
+   "serial_limit": 1,
+   "parallel": "Platinum",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o23",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "BOWMAN SIGNATURE MOMENTS",
+   "subjects": 25,
+   "serial_limit": 50,
+   "parallel": "Gold",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o24",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "BOWMAN SIGNATURE MOMENTS",
+   "subjects": 25,
+   "serial_limit": 25,
+   "parallel": "Orange",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o25",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "BOWMAN SIGNATURE MOMENTS",
+   "subjects": 25,
+   "serial_limit": 10,
+   "parallel": "Black",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o26",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "BOWMAN SIGNATURE MOMENTS",
+   "subjects": 25,
+   "serial_limit": 5,
+   "parallel": "Red",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o27",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "BOWMAN SIGNATURE MOMENTS",
+   "subjects": 25,
+   "serial_limit": 1,
+   "parallel": "Platinum",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o29",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "BUILT DIFFERENT",
+   "subjects": 25,
+   "serial_limit": 50,
+   "parallel": "Gold",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o30",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "BUILT DIFFERENT",
+   "subjects": 25,
+   "serial_limit": 25,
+   "parallel": "Orange",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o31",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "BUILT DIFFERENT",
+   "subjects": 25,
+   "serial_limit": 10,
+   "parallel": "Black",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o32",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "BUILT DIFFERENT",
+   "subjects": 25,
+   "serial_limit": 5,
+   "parallel": "Red",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o33",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "BUILT DIFFERENT",
+   "subjects": 25,
+   "serial_limit": 1,
+   "parallel": "Platinum",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o34",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "HEISMAN LEGENDS",
+   "subjects": 23,
+   "estimate": 279.25302553884103,
+   "serial_limit": null,
+   "parallel": "",
+   "page": 1
+  },
+  {
+   "id": "o35",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "HEISMAN LEGENDS",
+   "subjects": 23,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o37",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "PULSE OF THE PROGRAM",
+   "subjects": 25,
+   "serial_limit": 50,
+   "parallel": "Gold",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o38",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "PULSE OF THE PROGRAM",
+   "subjects": 25,
+   "serial_limit": 25,
+   "parallel": "Orange",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o39",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "PULSE OF THE PROGRAM",
+   "subjects": 25,
+   "serial_limit": 10,
+   "parallel": "Black",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o40",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "PULSE OF THE PROGRAM",
+   "subjects": 25,
+   "serial_limit": 5,
+   "parallel": "Red",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  },
+  {
+   "id": "o41",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "PULSE OF THE PROGRAM",
+   "subjects": 25,
+   "serial_limit": 1,
+   "parallel": "Platinum",
+   "page": 1,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-bo"
+  }
+ ]
+}
