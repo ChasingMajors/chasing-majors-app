@@ -404,32 +404,35 @@ function getParallelSectionKeys(tabKey) {
   return [t];
 }
 
+// Tab for each checklist row. Sources use more section names than the five tabs ("Memorabilia", "Parallel", blank)
+// and sometimes file a set in the wrong one; without this those rows matched no tab and were never shown.
+const CV_AUTO_RE=/\b(auto|autos|autograph(s|ed)?|signatures?|signed|signings?|ink|cut signatures?)\b/i,
+  CV_RELIC_RE=/\b(relics?|memorabilia|materials?|swatch(es)?|jerseys?|game[- ]used|game[- ]worn)\b/i,
+  CV_PATCH_RE=/\b(patch(es)?|fabrics?|threads|bat knobs?)\b/i,
+  CV_VAR_RE=/\b(variations?|short prints?|ssp)\b|\(sp\)/i,
+  CV_TAB_BY_SECTION={base:'Base',insert:'Inserts',autograph:'Autographs','auto relic':'Autographs',relic:'Relics',variation:'Variations'};
+function checklistTab(row){
+  const s=normalizeSectionName(row.section),sub=String(row.subset||''),auto=CV_AUTO_RE.test(sub)&&!/facsimile/i.test(sub);
+  // "1982-83 New Jersey Nets Base", "Topps Jersey Edition Base", "SP Game Used Base": product/team names, not relics.
+  const relic=(CV_RELIC_RE.test(sub.replace(/new jersey/ig,''))||false)&&!/\bbase\s*$/i.test(sub)&&!/^\s*\[?base\b/i.test(sub);
+  if(s==='memorabilia')return auto?'Autographs':'Relics';
+  const known=CV_TAB_BY_SECTION[s];
+  if(!known){   // "Parallel", blank or unknown section: from the subset name
+    if(auto)return 'Autographs';
+    if(relic||(CV_PATCH_RE.test(sub)&&!/\bbase\s*$/i.test(sub)))return 'Relics';
+    if(CV_VAR_RE.test(sub))return 'Variations';
+    if(/^\s*\[?base\b/i.test(sub)||/\bbase\s*(cards?|set)?\s*$/i.test(sub))return 'Base';
+    return 'Inserts';
+  }
+  if((s==='base'||s==='insert')&&CV_VAR_RE.test(sub)&&!auto)return 'Variations';     // short prints / SSP / variations
+  if((s==='base'||s==='insert')&&auto&&!CV_VAR_RE.test(sub))return 'Autographs';     // "Absolute Ink", "On-Card Autographs"
+  if(s==='insert'&&/^\s*\[?base\b/i.test(sub))return 'Base';                          // "BASE CARDS" filed as Insert
+  if((s==='base'||s==='insert')&&relic&&!auto)return 'Relics';        // "Full Count Swatches"
+  return known;
+}
+
 function getTabConfig() {
-  return [
-    {
-      key: "Base",
-      match: row => normalizeSectionName(row.section) === "base"
-    },
-    {
-      key: "Inserts",
-      match: row => normalizeSectionName(row.section) === "insert"
-    },
-    {
-      key: "Autographs",
-      match: row => {
-        const s = normalizeSectionName(row.section);
-        return s === "autograph" || s === "auto relic";
-      }
-    },
-    {
-      key: "Relics",
-      match: row => normalizeSectionName(row.section) === "relic"
-    },
-    {
-      key: "Variations",
-      match: row => normalizeSectionName(row.section) === "variation"
-    }
-  ];
+  return ['Base','Inserts','Autographs','Relics','Variations'].map(key=>({key,match:row=>checklistTab(row)===key}));
 }
 
 function getAvailableTabs(rows) {
@@ -2409,7 +2412,8 @@ function renderCurrentProductTab() {
 }
 
 function renderSingleChecklistTable(rows, vars, emptyLabel) {
-  const baseParallels = getParallelsForSectionSubset(["base"], lower(emptyLabel)==="base" ? "[Base]" : emptyLabel);
+  const baseSections = [...new Set(["base", ...(Array.isArray(rows) ? rows : []).map(r => normalizeSectionName(r.section)).filter(Boolean)])];
+  const baseParallels = getParallelsForSectionSubset(baseSections, lower(emptyLabel)==="base" ? "[Base]" : emptyLabel);
 
   return `
     ${renderParallelsList(baseParallels)}
@@ -2467,7 +2471,7 @@ function renderSubsetBlocks(groups, vars) {
   }
 
   return groups.map(group => {
-    const sectionForParallels = getParallelSectionKeys(currentProductTab);
+    const sectionForParallels = [...new Set([...getParallelSectionKeys(currentProductTab), ...group.rows.map(r => normalizeSectionName(r.section)).filter(Boolean)])];
     const parallels = getParallelsForSectionSubset(sectionForParallels, group.subset);
 
     return `
