@@ -65,14 +65,15 @@ test('reported row shows a clean name and count without redundant section or Rep
 test('upper_bound row shows an inline ceiling without a bubble',()=>{
   const html=renderRow({...base,measurement:{value:500,kind:'upper_bound',scope:'set'},serial_limit:null,checklist_size:50});
   assert.doesNotMatch(html,/class="entryQualifier"/);
-  assert.match(html,/>≤500<\/strong>/);
+  assert.match(html,/>Up to 500<\/strong>/);
   assert.match(html,/Up to print run 500/);
 });
 
 test('lower_bound row shows an inline floor without a bubble',()=>{
   const html=renderRow({...base,measurement:{value:250,kind:'lower_bound',scope:'set'},serial_limit:null,checklist_size:50});
   assert.doesNotMatch(html,/class="entryQualifier"/);
-  assert.match(html,/>≥250<\/strong>/);
+  assert.match(html,/>At least 250<\/strong>/);
+  assert.doesNotMatch(html,/[≥≤]/);
 });
 
 test('estimate uses an inline approximation and retains accessible per-card scope',()=>{
