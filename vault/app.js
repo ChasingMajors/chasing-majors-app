@@ -923,6 +923,10 @@ function entryGroup(r){
   if(/\b(auto(graph)?s?|auto\.|signatures?|signed|signings?)\b/.test(all)&&!/facsimile/.test(all))return 'Autographs';
   if(/^relics?$/.test(c)||/^relic/.test(sec)||/\b(relics?|memorabilia|patch(es)?|jerseys?|fabrics?|swatch(es)?|remnants?|bat knobs?|shoes?|game[- ]used|game[- ]worn)\b/i.test(name))return 'Relics';
   if(/^variations?$/.test(c)||/^variation/.test(sec)||/\bvariations?\b/i.test(name))return 'Variations';
+  // Parallels named only by color ("Refractor") keep their source section in the notes: "Source section: Base and base parallels."
+  const srcSec=/^parallels?$/.test(c)?((String(r.notes||'').match(/Source section:\s*([^.]+)\./i)||[])[1]||''):'';
+  if(/\bvariations?\b/i.test(srcSec))return 'Variations';
+  if(/\bbase\b/i.test(srcSec))return 'Base';
   if(/^base$/.test(c)||/^base/.test(sec)||(/^parallels?$/.test(c)&&/^base\b/i.test(name))||/^base\b/i.test(name))return 'Base';   // "BASE CARDS — Gold": base subset even when the source filed it as Insert
   if(/^inserts?$/.test(c)||/^insert/.test(sec)||/^parallels?$/.test(c))return 'Inserts';
   return 'Other';
