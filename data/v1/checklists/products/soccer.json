@@ -38,7 +38,8 @@
     "soccer-reviewed-2026-topps-chrome-mls-soccer.json",
     "soccer-reviewed-2026-panini-revolution-europe-edition-soccer.json",
     "soccer-reviewed-2025-26-panini-national-treasures-road-to-fifa-world-cup-soccer.json",
-    "soccer-reviewed-2026-panini-prizm-black-nwsl-soccer.json"
+    "soccer-reviewed-2026-panini-prizm-black-nwsl-soccer.json",
+    "soccer-reviewed-2026-panini-crown-royale-nwsl-soccer.json"
   ],
   "product_map": {
     "2025_panini_absolute_k_league_soccer": "soccer-001.json",
@@ -98,6 +99,7 @@
     "2026_topps_chrome_mls_soccer": "soccer-reviewed-2026-topps-chrome-mls-soccer.json",
     "2026_panini_revolution_europe_edition_soccer": "soccer-reviewed-2026-panini-revolution-europe-edition-soccer.json",
     "2025_26_panini_national_treasures_road_to_fifa_world_cup_soccer": "soccer-reviewed-2025-26-panini-national-treasures-road-to-fifa-world-cup-soccer.json",
-    "2026_panini_prizm_black_nwsl_soccer": "soccer-reviewed-2026-panini-prizm-black-nwsl-soccer.json"
+    "2026_panini_prizm_black_nwsl_soccer": "soccer-reviewed-2026-panini-prizm-black-nwsl-soccer.json",
+    "2026_panini_crown_royale_nwsl_soccer": "soccer-reviewed-2026-panini-crown-royale-nwsl-soccer.json"
   }
 }

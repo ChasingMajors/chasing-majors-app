@@ -438,7 +438,9 @@
     "basketball-reviewed-2003-04-upper-deck-sweet-shot-basketball.json",
     "basketball-reviewed-2003-04-upper-deck-triple-dimensions-basketball.json",
     "basketball-reviewed-2003-04-upper-deck-ultimate-collection-basketball.json",
-    "basketball-reviewed-2003-04-upper-deck-victory-basketball.json"
+    "basketball-reviewed-2003-04-upper-deck-victory-basketball.json",
+    "basketball-reviewed-2026-panini-impeccable-wnba-basketball.json",
+    "basketball-reviewed-2026-panini-crown-royale-wnba-basketball.json"
   ],
   "product_map": {
     "2024_Panini_Origins WNBA_basketball": "basketball-001.json",
@@ -975,6 +977,8 @@
     "2003_04_Upper_Deck_Sweet_Shot_Basketball": "basketball-reviewed-2003-04-upper-deck-sweet-shot-basketball.json",
     "2003_04_Upper_Deck_Triple_Dimensions_Basketball": "basketball-reviewed-2003-04-upper-deck-triple-dimensions-basketball.json",
     "2003_04_Upper_Deck_Ultimate_Collection_Basketball": "basketball-reviewed-2003-04-upper-deck-ultimate-collection-basketball.json",
-    "2003_04_Upper_Deck_Victory_Basketball": "basketball-reviewed-2003-04-upper-deck-victory-basketball.json"
+    "2003_04_Upper_Deck_Victory_Basketball": "basketball-reviewed-2003-04-upper-deck-victory-basketball.json",
+    "2026_panini_impeccable_wnba_basketball": "basketball-reviewed-2026-panini-impeccable-wnba-basketball.json",
+    "2026_panini_crown_royale_wnba_basketball": "basketball-reviewed-2026-panini-crown-royale-wnba-basketball.json"
   }
 }
