@@ -118,3 +118,9 @@ test('a subset named BASE groups under Base even when the source filed it as Ins
   const html=renderRow({...base,set_name:'BASE CARDS — Gold',section:'Insert',category:'Insert',measurement:{value:50,kind:'upper_bound',scope:'per_card'},serial_limit:50,checklist_size:100});
   assert.match(html,/<h3 class="entryGroup">Base</);
 });
+test('color-only parallels group by their source section note (Base, Variations)',()=>{
+  const row=(name,note)=>renderRow({...base,set_name:name,category:'Parallels',section:'Parallel',notes:'Source: HobbyMonitor. Source section: '+note+'.',measurement:{value:100,kind:'estimate',scope:'per_card'},serial_limit:null,checklist_size:300});
+  assert.match(row('Refractor','Base and base parallels'),/<h3 class="entryGroup">Base</);
+  assert.match(row('Super Short Prints','Variations and short prints'),/<h3 class="entryGroup">Variations</);
+  assert.match(row('MVP Buybacks Refractor','Inserts'),/<h3 class="entryGroup">Inserts</);
+});
