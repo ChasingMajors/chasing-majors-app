@@ -918,27 +918,62 @@ function injectScrollTopButton() {
 // Owner display order: Base, Variations, Inserts, Autographs (incl. autographed relics), Relics/Memorabilia, Other.
 const ENTRY_GROUPS=['Base','Variations','Inserts','Autographs','Relics','Other'];
 const GROUP_TITLES={Base:'Base',Variations:'Variations',Inserts:'Inserts',Autographs:'Autographs',Relics:'Relics & Memorabilia',Other:'Other'};
-// Base tiers in the same product ("Base Common", "Base Super Rare" in Finest): parallels named after a tier
-// ("Common Refractors", "Rare Xfractors") are base parallels.
-const BASE_TIERS=new WeakMap();
-function baseTiers(){
-  const p=typeof activeProduct!=='undefined'?activeProduct:null;if(!p||!Array.isArray(p.rows))return [];
-  if(!BASE_TIERS.has(p))BASE_TIERS.set(p,p.rows.filter(x=>/^base$/i.test(String(x.category||''))).map(x=>(String(x.set_name||'').match(/^base\s+(.+)$/i)||[])[1]).filter(Boolean).map(t=>t.toLowerCase().trim()));
-  return BASE_TIERS.get(p);
+// Section of each row (Base / Variations / Inserts / Autographs / Relics). Every parallel belongs with its parent set:
+// base parallels under Base, insert parallels with their insert, and so on. Sources often file parallels as "Parallels"
+// with only a colour for a name ("Refractor", "Gold"); those resolve in this order:
+//   auto words (incl. CPA/BCPA) -> Autographs; relic words -> Relics; variation words -> Variations;
+//   source-section note; a base tier of the same product ("Common Refractors" in Finest); a set of the same product
+//   whose name the parallel starts with ("MVP Buybacks Refractor" -> MVP Buybacks); otherwise the base set.
+const AUTO_RE=/\b(auto(graph)?s?|auto\.|autographed|signatures?|signed|signings?|cpa|bcpa|cdpa)\b/i,
+  RELIC_RE=/\b(relics?|memorabilia|materials?|patch(es)?|jerseys?|fabrics?|swatch(es)?|remnants?|bat knobs?|shoes?|game[- ]used|game[- ]worn)\b/i,
+  VAR_RE=/\b(variations?|var\.|image var|ssp|super short prints?|short prints?)\b/i,
+  TIER_WORDS=['super rare','uncommon','common','rare'];
+const PRODUCT_SETS=new WeakMap();
+function productSets(){
+  const p=typeof activeProduct!=='undefined'?activeProduct:null;if(!p||!Array.isArray(p.rows))return {tiers:[],named:[]};
+  if(!PRODUCT_SETS.has(p)){
+    const base=p.rows.filter(x=>/^base$/i.test(String(x.category||''))).map(x=>String(x.set_name||'').toLowerCase().trim());
+    // "Base Common" / "Veteran Class Base" -> tiers "common" / "veteran class"; Finest-style tier words always count.
+    const tiers=[...new Set([...base.map(n=>(n.match(/^base\s+(.+)$/)||n.match(/^(.+?)\s+base$/)||[])[1]).filter(Boolean),...TIER_WORDS])].sort((a,b)=>b.length-a.length);
+    const named=p.rows.filter(x=>!/^parallels?$/i.test(String(x.category||''))).map(x=>({n:String(x.set_name||'').split(/ — | - /)[0].toLowerCase().trim(),g:x})).filter(x=>x.n.split(' ').length>=2);
+    PRODUCT_SETS.set(p,{tiers,named});
+  }
+  return PRODUCT_SETS.get(p);
 }
-function entryGroup(r){
+function entryGroup(r,depth=0){
   const c=String(r.category||'').toLowerCase(),sec=String(r.section||'').toLowerCase(),name=String(r.set_name||''),all=`${c} ${sec} ${name}`.toLowerCase();
-  if(/\b(auto(graph)?s?|auto\.|signatures?|signed|signings?)\b/.test(all)&&!/facsimile/.test(all))return 'Autographs';
-  if(/^relics?$/.test(c)||/^relic/.test(sec)||/\b(relics?|memorabilia|patch(es)?|jerseys?|fabrics?|swatch(es)?|remnants?|bat knobs?|shoes?|game[- ]used|game[- ]worn)\b/i.test(name))return 'Relics';
-  if(/^variations?$/.test(c)||/^variation/.test(sec)||/\bvariations?\b/i.test(name))return 'Variations';
-  // Parallels named only by color ("Refractor") keep their source section in the notes: "Source section: Base and base parallels."
-  const srcSec=/^parallels?$/.test(c)?((String(r.notes||'').match(/Source section:\s*([^.]+)\./i)||[])[1]||''):'';
-  if(/\bvariations?\b/i.test(srcSec))return 'Variations';
-  if(/\bbase\b/i.test(srcSec))return 'Base';
-  if(/^parallels?$/.test(c)&&baseTiers().some(t=>name.toLowerCase().startsWith(t+' ')))return 'Base';
-  if(/^base$/.test(c)||/^base/.test(sec)||(/^parallels?$/.test(c)&&/^base\b/i.test(name))||/^base\b/i.test(name))return 'Base';   // "BASE CARDS — Gold": base subset even when the source filed it as Insert
-  if(/^inserts?$/.test(c)||/^insert/.test(sec)||/^parallels?$/.test(c))return 'Inserts';
-  return 'Other';
+  if(AUTO_RE.test(all)&&!/facsimile/.test(all))return 'Autographs';
+  if(/^relics?$/.test(c)||/^relic/.test(sec)||(RELIC_RE.test(name)&&!/\bvariations?\b/i.test(name)))return 'Relics';   // "Alternate Jersey Variation" is a variation
+  // The base set's Chrome version ("Base (Chrome)", "Base Chrome", "Base Chrome Rookie") is base even when a source files it as
+  // a variation; Chrome short prints (SP/SSP) stay variations.
+  if(!VAR_RE.test(name)&&/^base\s*\(?chrome\)?(\s|$|\s*-)/i.test(name))return 'Base';
+  if(/^variations?$/.test(c)||/^variation/.test(sec)||VAR_RE.test(name))return 'Variations';
+  const par=/^parallels?$/.test(c);
+  if(par){
+    const srcSec=(String(r.notes||'').match(/Source section:\s*([^.]+)\./i)||[])[1]||'';
+    if(VAR_RE.test(srcSec))return 'Variations';
+    if(/\bbase\b/i.test(srcSec))return 'Base';
+    const low=name.toLowerCase(),{tiers,named}=productSets();
+    if(tiers.some(t=>low.startsWith(t+' ')))return 'Base';
+    const two=w=>w.split(/\s+/).slice(0,2).join(' '),lw=low.split(/\s+/);
+    if(/^base\b/.test(low))return 'Base';
+    const exact=named.filter(x=>low.startsWith(x.n+' ')).sort((a,b)=>b.n.length-a.n.length)[0];
+    // Shared first two words ("MVP Buybacks Refractor" ~ "MVP Buybacks Prism"); an autograph/relic set is never the
+    // parent of a parallel whose own name has no autograph/relic words (those returned above).
+    const near=lw.length>=3&&named.filter(x=>two(x.n)===two(low)&&!AUTO_RE.test(x.n)&&!RELIC_RE.test(x.n))[0];
+    const parent=exact||near;
+    if(parent&&depth<2)return entryGroup(parent.g,depth+1);
+    // Named after one of the product's base sets ("Prospect X-Fractor" -> base set "Chrome Prospects").
+    const fw=lw[0].replace(/s$/,''),baseNames=(activeProduct&&activeProduct.rows||[]).filter(x=>/^base$/i.test(String(x.category||''))).map(x=>String(x.set_name||'').toLowerCase());
+    if(fw.length>3&&baseNames.some(n=>n.split(/\s+/).some(w=>w.replace(/s$/,'')===fw)))return 'Base';
+    if(/\binserts?\b/i.test(srcSec))return 'Inserts';
+    return 'Base';    // a parallel with no other parent named is a base parallel
+  }
+  if(/^base$/.test(c)||/^base/.test(sec)||/^base\b/i.test(name))return 'Base';   // "BASE CARDS — Gold": base subset even when the source filed it as Insert
+  // Anything left is a named insert set (e.g. section "Planetary Pursuits (All 10 Card Checklists)"); checklist-size
+  // bookkeeping rows stay in Other.
+  if(/^checklist/.test(c))return 'Other';
+  return 'Inserts';
 }
 const entrySubset=r=>String(r.set_name||'').split(/ — | - /)[0].trim();
 const entryCount=r=>r.measurement?.value??r.serial_limit??-1;
