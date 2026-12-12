@@ -136,3 +136,22 @@ test('Finest tier parallels ("Common Refractors", "Rare Xfractors") group under 
   for(const n of ['Common Refractors','Rare Xfractors'])assert.ok(html.indexOf(n)>baseAt&&html.indexOf(n)<insAt,n);
   assert.ok(html.indexOf('Arrivals Refractor')>insAt);
 });
+function groupsOf(rows){
+  const nodes={entryQuery:{value:''},entryCategory:{value:''},entrySort:{value:'source'},entryCount:{textContent:''},entryList:{innerHTML:''},showMore:{hidden:false},entrySerials:{checked:true}};
+  const c={console,String,Number,Array,Boolean,JSON,Math,Date,Object,WeakMap,Set,encodeURIComponent,activeProduct:{rows},visibleLimit:500,document:{getElementById:id=>nodes[id]},fmtNum:x=>String(x)};
+  vm.createContext(c);vm.runInContext(ESC+'\n'+GROUP_HELPERS+'\n'+RENDER_ENTRIES+'\n;this.__g=entryGroup;',c);
+  return Object.fromEntries(rows.map(r=>[r.set_name,c.__g(r)]));
+}
+const R=(set_name,category,section='')=>({...base,set_name,category,section,measurement:{value:100,kind:'estimate',scope:'per_card'},serial_limit:null,checklist_size:null});
+test('section audit: every parallel sits with its parent set',()=>{
+  const g=groupsOf([R('Base','Base','Base'),R('Refractors','Parallels','Parallel'),R('Prism (Retail only)','Parallels','Parallel'),
+    R('MVP Buybacks Prism','Inserts','Insert'),R('MVP Buybacks Refractor','Parallels','Parallel'),R('MVP Buybacks Autographs','Autographs','Autograph'),
+    R('CPA Black & White Shimmer','Parallels','Parallel'),R('Veteran Class Base','Base','Base'),R('Veteran Class Red & Black','Parallels','Parallel'),
+    R('Common Refractor','Parallels','Parallel'),R('Short Prints (#51-55)','Inserts','Insert'),R('Major League Material','Inserts','Insert'),
+    R('Base (Chrome)','Other','Variation'),R('Base Chrome Short Print (SP)','Other','Variation'),R('Base — Alternate Jersey Variation','Base','Base - Parallel'),
+    R('Sun','Other','Planetary Pursuits (All 10 Card Checklists)')]);
+  assert.deepEqual(g,{'Base':'Base','Refractors':'Base','Prism (Retail only)':'Base','MVP Buybacks Prism':'Inserts','MVP Buybacks Refractor':'Inserts',
+    'MVP Buybacks Autographs':'Autographs','CPA Black & White Shimmer':'Autographs','Veteran Class Base':'Base','Veteran Class Red & Black':'Base',
+    'Common Refractor':'Base','Short Prints (#51-55)':'Variations','Major League Material':'Relics','Base (Chrome)':'Base',
+    'Base Chrome Short Print (SP)':'Variations','Base — Alternate Jersey Variation':'Variations','Sun':'Inserts'});
+});
