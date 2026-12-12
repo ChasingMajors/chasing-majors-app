@@ -1056,7 +1056,7 @@ function renderEntries() {
     const numberedOnly=r.serial_limit!==null;
     const whole=v=>v>0&&v<1?'<1':fmtNum(Math.round(v));
     const qualifier=(numberedOnly?'No print-run estimate':labels[m.kind])+(m.scope==='per_card'?' · per card':'');
-    const prefix={lower_bound:'≥',upper_bound:'≤'}[m.kind] || '';
+    const prefix={lower_bound:'At least ',upper_bound:'Up to '}[m.kind] || '';   // words, not ≥/≤ symbols (owner)
     const srNumber=numberedOnly?`Up to ${esc(r.serial_limit)} of each card (numbered /${esc(r.serial_limit)})`:m.value===null?'Print run unknown':`${qualifier} print run ${whole(m.value)}`;
     // Checklist size repeats for every parallel of a subset: show it on the subset's first row only (grouped view).
     const sub=g+'\0'+entrySubset(r),firstOfSubset=!grouped||sub!==lastSubset;lastSubset=sub;
