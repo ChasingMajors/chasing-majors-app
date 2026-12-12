@@ -13853,6 +13853,33 @@
       "sport": "football",
       "manufacturer": "Panini",
       "product": "Absolute"
+    },
+    {
+      "Code": "2026_panini_impeccable_wnba_basketball",
+      "DisplayName": "2026 Panini Impeccable WNBA Basketball",
+      "Keywords": "2026 Panini Impeccable WNBA Basketball, 2026 Panini Impeccable WNBA Basketball checklist, 2026 Panini Impeccable WNBA Basketball cards, 2026 Panini Impeccable WNBA Basketball autographs",
+      "year": "2026",
+      "sport": "basketball",
+      "manufacturer": "Panini",
+      "product": "Impeccable WNBA"
+    },
+    {
+      "Code": "2026_panini_crown_royale_nwsl_soccer",
+      "DisplayName": "2026 Panini Crown Royale NWSL Soccer",
+      "Keywords": "2026 Panini Crown Royale NWSL Soccer, 2026 Panini Crown Royale NWSL Soccer checklist, 2026 Panini Crown Royale NWSL Soccer cards, 2026 Panini Crown Royale NWSL Soccer autographs",
+      "year": "2026",
+      "sport": "soccer",
+      "manufacturer": "Panini",
+      "product": "Crown Royale NWSL"
+    },
+    {
+      "Code": "2026_panini_crown_royale_wnba_basketball",
+      "DisplayName": "2026 Panini Crown Royale WNBA Basketball",
+      "Keywords": "2026 Panini Crown Royale WNBA Basketball, 2026 Panini Crown Royale WNBA Basketball checklist, 2026 Panini Crown Royale WNBA Basketball cards, 2026 Panini Crown Royale WNBA Basketball autographs",
+      "year": "2026",
+      "sport": "basketball",
+      "manufacturer": "Panini",
+      "product": "Crown Royale WNBA"
     }
   ]
 }
