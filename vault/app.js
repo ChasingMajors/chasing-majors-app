@@ -918,6 +918,14 @@ function injectScrollTopButton() {
 // Owner display order: Base, Variations, Inserts, Autographs (incl. autographed relics), Relics/Memorabilia, Other.
 const ENTRY_GROUPS=['Base','Variations','Inserts','Autographs','Relics','Other'];
 const GROUP_TITLES={Base:'Base',Variations:'Variations',Inserts:'Inserts',Autographs:'Autographs',Relics:'Relics & Memorabilia',Other:'Other'};
+// Base tiers in the same product ("Base Common", "Base Super Rare" in Finest): parallels named after a tier
+// ("Common Refractors", "Rare Xfractors") are base parallels.
+const BASE_TIERS=new WeakMap();
+function baseTiers(){
+  const p=typeof activeProduct!=='undefined'?activeProduct:null;if(!p||!Array.isArray(p.rows))return [];
+  if(!BASE_TIERS.has(p))BASE_TIERS.set(p,p.rows.filter(x=>/^base$/i.test(String(x.category||''))).map(x=>(String(x.set_name||'').match(/^base\s+(.+)$/i)||[])[1]).filter(Boolean).map(t=>t.toLowerCase().trim()));
+  return BASE_TIERS.get(p);
+}
 function entryGroup(r){
   const c=String(r.category||'').toLowerCase(),sec=String(r.section||'').toLowerCase(),name=String(r.set_name||''),all=`${c} ${sec} ${name}`.toLowerCase();
   if(/\b(auto(graph)?s?|auto\.|signatures?|signed|signings?)\b/.test(all)&&!/facsimile/.test(all))return 'Autographs';
@@ -927,6 +935,7 @@ function entryGroup(r){
   const srcSec=/^parallels?$/.test(c)?((String(r.notes||'').match(/Source section:\s*([^.]+)\./i)||[])[1]||''):'';
   if(/\bvariations?\b/i.test(srcSec))return 'Variations';
   if(/\bbase\b/i.test(srcSec))return 'Base';
+  if(/^parallels?$/.test(c)&&baseTiers().some(t=>name.toLowerCase().startsWith(t+' ')))return 'Base';
   if(/^base$/.test(c)||/^base/.test(sec)||(/^parallels?$/.test(c)&&/^base\b/i.test(name))||/^base\b/i.test(name))return 'Base';   // "BASE CARDS — Gold": base subset even when the source filed it as Insert
   if(/^inserts?$/.test(c)||/^insert/.test(sec)||/^parallels?$/.test(c))return 'Inserts';
   return 'Other';
