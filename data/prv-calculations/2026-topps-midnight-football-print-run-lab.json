@@ -12,7 +12,7 @@
  },
  "sources": {
   "estimate_url": "https://sentinel.chasingmajors.com/print-run-lab/?project=prl_6f6fd7f5",
-  "reviewed_date": "2026-12-11"
+  "reviewed_date": "2026-12-12"
  },
  "method": {
   "name": "print_run_lab_estimates_v1",
@@ -55,14 +55,16 @@
    "odds_pdf": "2026 Topps Midnight Football Odds.pdf",
    "checklist_pdf": "2026_Topps_Midnight_Football_checklist_ae614b15-64bd-4427-bebc-baa904c7368c.pdf"
   },
-  "excluded": {},
+  "excluded": {
+   "published (was held): provisional estimate": 2
+  },
   "serial_policy": "Serials published only when entered by the owner in Print Run Lab or listed in CV; color-ladder and SuperFractor assumptions are not published."
  },
  "records": [
   {
    "id": "o0",
    "kind": "estimate",
-   "category": "Insert",
+   "category": "Base",
    "name": "BASE CARDS",
    "subjects": 100,
    "estimate": 617.5521002906266,
@@ -73,7 +75,7 @@
   {
    "id": "o1",
    "kind": "estimate",
-   "category": "Insert",
+   "category": "Base",
    "name": "BASE CARDS",
    "subjects": 100,
    "estimate": 146.84187606053257,
@@ -84,7 +86,7 @@
   {
    "id": "o2",
    "kind": "serial",
-   "category": "Insert",
+   "category": "Base",
    "name": "BASE CARDS",
    "subjects": 100,
    "serial_limit": 125,
@@ -95,7 +97,7 @@
   {
    "id": "o3",
    "kind": "serial",
-   "category": "Insert",
+   "category": "Base",
    "name": "BASE CARDS",
    "subjects": 100,
    "serial_limit": 99,
@@ -106,7 +108,7 @@
   {
    "id": "o4",
    "kind": "serial",
-   "category": "Insert",
+   "category": "Base",
    "name": "BASE CARDS",
    "subjects": 100,
    "serial_limit": 75,
@@ -117,7 +119,7 @@
   {
    "id": "o5",
    "kind": "estimate",
-   "category": "Insert",
+   "category": "Base",
    "name": "BASE CARDS",
    "subjects": 100,
    "estimate": 58.89821224630614,
@@ -128,7 +130,7 @@
   {
    "id": "o6",
    "kind": "serial",
-   "category": "Insert",
+   "category": "Base",
    "name": "BASE CARDS",
    "subjects": 100,
    "serial_limit": 50,
@@ -139,7 +141,7 @@
   {
    "id": "o7",
    "kind": "serial",
-   "category": "Insert",
+   "category": "Base",
    "name": "BASE CARDS",
    "subjects": 100,
    "serial_limit": 35,
@@ -150,7 +152,7 @@
   {
    "id": "o8",
    "kind": "serial",
-   "category": "Insert",
+   "category": "Base",
    "name": "BASE CARDS",
    "subjects": 100,
    "serial_limit": 25,
@@ -161,7 +163,7 @@
   {
    "id": "o9",
    "kind": "serial",
-   "category": "Insert",
+   "category": "Base",
    "name": "BASE CARDS",
    "subjects": 100,
    "serial_limit": 20,
@@ -172,7 +174,7 @@
   {
    "id": "o10",
    "kind": "serial",
-   "category": "Insert",
+   "category": "Base",
    "name": "BASE CARDS",
    "subjects": 100,
    "serial_limit": 12,
@@ -183,7 +185,7 @@
   {
    "id": "o11",
    "kind": "serial",
-   "category": "Insert",
+   "category": "Base",
    "name": "BASE CARDS",
    "subjects": 100,
    "serial_limit": 5,
@@ -194,7 +196,7 @@
   {
    "id": "o12",
    "kind": "serial",
-   "category": "Insert",
+   "category": "Base",
    "name": "BASE CARDS",
    "subjects": 100,
    "serial_limit": 3,
@@ -205,7 +207,7 @@
   {
    "id": "o13",
    "kind": "serial",
-   "category": "Insert",
+   "category": "Base",
    "name": "BASE CARDS",
    "subjects": 100,
    "serial_limit": 1,
@@ -221,7 +223,7 @@
    "subjects": 75,
    "estimate": 263.79317966856684,
    "serial_limit": null,
-   "parallel": "Base Cards Autograph",
+   "parallel": "",
    "page": 1
   },
   {
@@ -231,7 +233,7 @@
    "name": "BASE CARDS AUTOGRAPHS",
    "subjects": 75,
    "serial_limit": 125,
-   "parallel": "Base Cards Autograph Morning",
+   "parallel": "Morning",
    "page": 1,
    "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-to"
   },
@@ -242,7 +244,7 @@
    "name": "BASE CARDS AUTOGRAPHS",
    "subjects": 75,
    "serial_limit": 99,
-   "parallel": "Base Cards Autograph Twilight",
+   "parallel": "Twilight",
    "page": 1,
    "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-to"
   },
@@ -253,7 +255,7 @@
    "name": "BASE CARDS AUTOGRAPHS",
    "subjects": 75,
    "serial_limit": 75,
-   "parallel": "Base Cards Autograph Dusk",
+   "parallel": "Dusk",
    "page": 1,
    "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-to"
   },
@@ -265,7 +267,7 @@
    "subjects": 75,
    "estimate": 28.17767156670194,
    "serial_limit": null,
-   "parallel": "Base Cards Autograph Moon Beam",
+   "parallel": "Moon Beam",
    "page": 1
   },
   {
@@ -275,7 +277,7 @@
    "name": "BASE CARDS AUTOGRAPHS",
    "subjects": 75,
    "serial_limit": 50,
-   "parallel": "Base Cards Autograph Summer Solstice",
+   "parallel": "Summer Solstice",
    "page": 1,
    "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-to"
   },
@@ -286,7 +288,7 @@
    "name": "BASE CARDS AUTOGRAPHS",
    "subjects": 75,
    "serial_limit": 35,
-   "parallel": "Base Cards Autograph Winter Solstice",
+   "parallel": "Winter Solstice",
    "page": 1,
    "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-to"
   },
@@ -297,7 +299,7 @@
    "name": "BASE CARDS AUTOGRAPHS",
    "subjects": 75,
    "serial_limit": 25,
-   "parallel": "Base Cards Autograph Moonrise",
+   "parallel": "Moonrise",
    "page": 1,
    "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-to"
   },
@@ -308,7 +310,7 @@
    "name": "BASE CARDS AUTOGRAPHS",
    "subjects": 75,
    "serial_limit": 20,
-   "parallel": "Base Cards Autograph Equinox",
+   "parallel": "Equinox",
    "page": 1,
    "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-to"
   },
@@ -319,7 +321,7 @@
    "name": "BASE CARDS AUTOGRAPHS",
    "subjects": 75,
    "serial_limit": 12,
-   "parallel": "Base Cards Autograph Midnight",
+   "parallel": "Midnight",
    "page": 1,
    "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-to"
   },
@@ -330,7 +332,7 @@
    "name": "BASE CARDS AUTOGRAPHS",
    "subjects": 75,
    "serial_limit": 5,
-   "parallel": "Base Cards Autograph Daybreak",
+   "parallel": "Daybreak",
    "page": 1,
    "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-to"
   },
@@ -341,7 +343,7 @@
    "name": "BASE CARDS AUTOGRAPHS",
    "subjects": 75,
    "serial_limit": 3,
-   "parallel": "Base Cards Autograph Witching Hour",
+   "parallel": "Witching Hour",
    "page": 1,
    "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-to"
   },
@@ -352,14 +354,14 @@
    "name": "BASE CARDS AUTOGRAPHS",
    "subjects": 75,
    "serial_limit": 1,
-   "parallel": "Base Cards Autograph Black Light",
+   "parallel": "Black Light",
    "page": 1,
    "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-to"
   },
   {
    "id": "o29",
    "kind": "serial",
-   "category": "Insert",
+   "category": "Base",
    "name": "BASE CARDS",
    "subjects": 100,
    "serial_limit": 48,
@@ -2350,7 +2352,7 @@
   {
    "id": "o14",
    "kind": "serial",
-   "category": "Insert",
+   "category": "Base",
    "name": "BASE CARDS",
    "subjects": 100,
    "serial_limit": 11,
@@ -2366,7 +2368,7 @@
    "subjects": 75,
    "serial_limit": 10,
    "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Base Cards Autograph Molten Mercury Fdi",
+   "parallel": "Molten Mercury Fdi",
    "page": 1
   },
   {
@@ -2390,6 +2392,34 @@
    "serial_source": "Print Run Lab: Manually entered numbering",
    "parallel": "Molten Mercury Fdi",
    "page": 4
+  },
+  {
+   "id": "o32",
+   "category": "Insert",
+   "name": "CONSTELLATIONS",
+   "subjects": 15,
+   "parallel": "",
+   "page": 1,
+   "kind": "estimate",
+   "estimate": 652.679252951903,
+   "serial_limit": null,
+   "stable": false,
+   "max_change_pct": 9.4,
+   "worst_anchor": "BASE CARDS MOLTEN MERCURY"
+  },
+  {
+   "id": "o100",
+   "category": "Autograph",
+   "name": "COUNTDOWN CALLIGRAPHY",
+   "subjects": 36,
+   "parallel": "Molten Mercury Fdi",
+   "page": 3,
+   "kind": "estimate",
+   "estimate": 2.7747900467799176,
+   "serial_limit": null,
+   "stable": false,
+   "max_change_pct": 100,
+   "worst_anchor": "BASE CARDS MOLTEN MERCURY"
   }
  ]
 }

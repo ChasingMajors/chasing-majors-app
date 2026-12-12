@@ -12,7 +12,7 @@
  },
  "sources": {
   "estimate_url": "https://sentinel.chasingmajors.com/print-run-lab/?project=prl_1b549ab4",
-  "reviewed_date": "2026-12-04"
+  "reviewed_date": "2026-12-12"
  },
  "method": {
   "name": "print_run_lab_estimates_v1",
@@ -62,7 +62,10 @@
   },
   "excluded": {
    "serial assumed (color ladder / SuperFractor rule)": 23,
-   "already in the reviewed serial rows": 24
+   "published (was held): provisional estimate": 1,
+   "published (was held): listed without print run": 23,
+   "published (was held): SuperFractor 1/1": 2,
+   "already in the reviewed serial rows": 43
   },
   "serial_policy": "Serials published only when entered by the owner in Print Run Lab or listed in CV; color-ladder and SuperFractor assumptions are not published."
  },
@@ -240,7 +243,7 @@
    "subjects": 50,
    "estimate": 206.17595094835818,
    "serial_limit": null,
-   "parallel": "Base Image Variation",
+   "parallel": "",
    "page": 1
   },
   {
@@ -988,7 +991,7 @@
    "subjects": 5,
    "estimate": 51.41366733235261,
    "serial_limit": null,
-   "parallel": "Let'S Go",
+   "parallel": "",
    "page": 2
   },
   {
@@ -998,7 +1001,7 @@
    "name": "Let's Go",
    "subjects": 5,
    "serial_limit": 5,
-   "parallel": "Let'S Go Red",
+   "parallel": "Red",
    "page": 2,
    "serial_source": "Print Run Lab: Manually entered numbering"
   },
@@ -1681,74 +1684,8 @@
    "subjects": 49,
    "estimate": 303.23382968135803,
    "serial_limit": null,
-   "parallel": "Base Members Only Photo Variation Auto",
+   "parallel": "",
    "page": 4
-  },
-  {
-   "id": "o170",
-   "kind": "serial",
-   "category": "Autograph",
-   "name": "Base Members Only Photo Variation Autographs",
-   "subjects": 49,
-   "serial_limit": 99,
-   "parallel": "Base Members Only Photo Variation Auto Green",
-   "page": 4,
-   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2025_26_topps_stadium_cl"
-  },
-  {
-   "id": "o171",
-   "kind": "serial",
-   "category": "Autograph",
-   "name": "Base Members Only Photo Variation Autographs",
-   "subjects": 49,
-   "serial_limit": 75,
-   "parallel": "Base Members Only Photo Variation Auto Purple",
-   "page": 4,
-   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2025_26_topps_stadium_cl"
-  },
-  {
-   "id": "o172",
-   "kind": "serial",
-   "category": "Autograph",
-   "name": "Base Members Only Photo Variation Autographs",
-   "subjects": 49,
-   "serial_limit": 50,
-   "parallel": "Base Members Only Photo Variation Auto Gold",
-   "page": 4,
-   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2025_26_topps_stadium_cl"
-  },
-  {
-   "id": "o173",
-   "kind": "serial",
-   "category": "Autograph",
-   "name": "Base Members Only Photo Variation Autographs",
-   "subjects": 49,
-   "serial_limit": 25,
-   "parallel": "Base Members Only Photo Variation Auto Orange",
-   "page": 4,
-   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2025_26_topps_stadium_cl"
-  },
-  {
-   "id": "o174",
-   "kind": "serial",
-   "category": "Autograph",
-   "name": "Base Members Only Photo Variation Autographs",
-   "subjects": 49,
-   "serial_limit": 10,
-   "parallel": "Base Members Only Photo Variation Auto Black",
-   "page": 4,
-   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2025_26_topps_stadium_cl"
-  },
-  {
-   "id": "o175",
-   "kind": "serial",
-   "category": "Autograph",
-   "name": "Base Members Only Photo Variation Autographs",
-   "subjects": 49,
-   "serial_limit": 1,
-   "parallel": "Base Members Only Photo Variation Auto Superfractor",
-   "page": 4,
-   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2025_26_topps_stadium_cl"
   },
   {
    "id": "o176",
@@ -1758,63 +1695,8 @@
    "subjects": 25,
    "estimate": 57.16765984192333,
    "serial_limit": null,
-   "parallel": "Co-Signers",
+   "parallel": "",
    "page": 4
-  },
-  {
-   "id": "o177",
-   "kind": "serial",
-   "category": "Autograph",
-   "name": "Co-Signers",
-   "subjects": 25,
-   "serial_limit": 99,
-   "parallel": "Co-Signers Turquoise",
-   "page": 4,
-   "serial_source": "Print Run Lab: Manually entered numbering"
-  },
-  {
-   "id": "o178",
-   "kind": "serial",
-   "category": "Autograph",
-   "name": "Co-Signers",
-   "subjects": 25,
-   "serial_limit": 50,
-   "parallel": "Co-Signers Gold",
-   "page": 4,
-   "serial_source": "Print Run Lab: Manually entered numbering"
-  },
-  {
-   "id": "o179",
-   "kind": "serial",
-   "category": "Autograph",
-   "name": "Co-Signers",
-   "subjects": 25,
-   "serial_limit": 25,
-   "parallel": "Co-Signers Orange",
-   "page": 4,
-   "serial_source": "Print Run Lab: Manually entered numbering"
-  },
-  {
-   "id": "o180",
-   "kind": "serial",
-   "category": "Autograph",
-   "name": "Co-Signers",
-   "subjects": 25,
-   "serial_limit": 10,
-   "parallel": "Co-Signers Black",
-   "page": 4,
-   "serial_source": "Print Run Lab: Manually entered numbering"
-  },
-  {
-   "id": "o181",
-   "kind": "serial",
-   "category": "Autograph",
-   "name": "Co-Signers",
-   "subjects": 25,
-   "serial_limit": 1,
-   "parallel": "Co-Signers Gold Rainbow Foilboard",
-   "page": 4,
-   "serial_source": "Print Run Lab: Manually entered numbering"
   },
   {
    "id": "o182",
@@ -1870,6 +1752,207 @@
    "serial_limit": null,
    "parallel": "",
    "page": 5
+  },
+  {
+   "id": "o10",
+   "category": "Base",
+   "name": "Base",
+   "subjects": 200,
+   "parallel": "Lime Green",
+   "page": 1,
+   "kind": "estimate",
+   "estimate": 24317.261672712593,
+   "serial_limit": null,
+   "stable": false,
+   "max_change_pct": 11.4,
+   "worst_anchor": "LET'S GO SUPERFRACTOR"
+  },
+  {
+   "id": "o77",
+   "category": "Insert",
+   "name": "Gold Metal Frame",
+   "subjects": 0,
+   "parallel": "",
+   "page": 2,
+   "kind": "listed",
+   "serial_limit": null,
+   "listed_reason": "no print run can be determined from the odds"
+  },
+  {
+   "id": "o88",
+   "category": "Insert",
+   "name": "Let's Go",
+   "subjects": 5,
+   "parallel": "Superfractor",
+   "page": 2,
+   "kind": "listed",
+   "serial_limit": null,
+   "listed_reason": "the serial on this row is only assumed"
+  },
+  {
+   "id": "o49",
+   "kind": "listed",
+   "category": "Base",
+   "name": "Stadium Club Collection Chrome Base Card",
+   "subjects": 90,
+   "serial_limit": null,
+   "parallel": "The Stadium Club Collection Chrome Base Card Superfractor",
+   "page": 2,
+   "listed_reason": "the serial on this row is only assumed"
+  },
+  {
+   "id": "o100",
+   "kind": "listed",
+   "category": "Base",
+   "name": "Oversized Stadium Club Basketball Card",
+   "subjects": 16,
+   "serial_limit": null,
+   "parallel": "Orange",
+   "page": 3,
+   "listed_reason": "the serial on this row is only assumed"
+  },
+  {
+   "id": "o101",
+   "kind": "listed",
+   "category": "Base",
+   "name": "Oversized Stadium Club Basketball Card",
+   "subjects": 16,
+   "serial_limit": null,
+   "parallel": "Black",
+   "page": 3,
+   "listed_reason": "the serial on this row is only assumed"
+  },
+  {
+   "id": "o102",
+   "kind": "listed",
+   "category": "Base",
+   "name": "Oversized Stadium Club Basketball Card",
+   "subjects": 16,
+   "serial_limit": null,
+   "parallel": "Red",
+   "page": 3,
+   "listed_reason": "the serial on this row is only assumed"
+  },
+  {
+   "id": "o106",
+   "kind": "listed",
+   "category": "Base",
+   "name": "Rookie Shot",
+   "subjects": 10,
+   "serial_limit": null,
+   "parallel": "Green",
+   "page": 3,
+   "listed_reason": "the serial on this row is only assumed"
+  },
+  {
+   "id": "o108",
+   "kind": "listed",
+   "category": "Base",
+   "name": "Rookie Shot",
+   "subjects": 10,
+   "serial_limit": null,
+   "parallel": "Gold",
+   "page": 3,
+   "listed_reason": "the serial on this row is only assumed"
+  },
+  {
+   "id": "o109",
+   "kind": "listed",
+   "category": "Base",
+   "name": "Rookie Shot",
+   "subjects": 10,
+   "serial_limit": null,
+   "parallel": "Orange",
+   "page": 3,
+   "listed_reason": "the serial on this row is only assumed"
+  },
+  {
+   "id": "o110",
+   "kind": "listed",
+   "category": "Base",
+   "name": "Rookie Shot",
+   "subjects": 10,
+   "serial_limit": null,
+   "parallel": "Black",
+   "page": 3,
+   "listed_reason": "the serial on this row is only assumed"
+  },
+  {
+   "id": "o111",
+   "kind": "listed",
+   "category": "Base",
+   "name": "Rookie Shot",
+   "subjects": 10,
+   "serial_limit": null,
+   "parallel": "Red",
+   "page": 3,
+   "listed_reason": "the serial on this row is only assumed"
+  },
+  {
+   "id": "o114",
+   "kind": "listed",
+   "category": "Base",
+   "name": "Rookie Takeover",
+   "subjects": 10,
+   "serial_limit": null,
+   "parallel": "Green Refractor",
+   "page": 3,
+   "listed_reason": "the serial on this row is only assumed"
+  },
+  {
+   "id": "o116",
+   "kind": "listed",
+   "category": "Base",
+   "name": "Rookie Takeover",
+   "subjects": 10,
+   "serial_limit": null,
+   "parallel": "Gold Refractor",
+   "page": 3,
+   "listed_reason": "the serial on this row is only assumed"
+  },
+  {
+   "id": "o117",
+   "kind": "listed",
+   "category": "Base",
+   "name": "Rookie Takeover",
+   "subjects": 10,
+   "serial_limit": null,
+   "parallel": "Orange Refractor",
+   "page": 3,
+   "listed_reason": "the serial on this row is only assumed"
+  },
+  {
+   "id": "o118",
+   "kind": "listed",
+   "category": "Base",
+   "name": "Rookie Takeover",
+   "subjects": 10,
+   "serial_limit": null,
+   "parallel": "Black Refractor",
+   "page": 3,
+   "listed_reason": "the serial on this row is only assumed"
+  },
+  {
+   "id": "o119",
+   "kind": "listed",
+   "category": "Base",
+   "name": "Rookie Takeover",
+   "subjects": 10,
+   "serial_limit": null,
+   "parallel": "Red Refractor",
+   "page": 3,
+   "listed_reason": "the serial on this row is only assumed"
+  },
+  {
+   "id": "o120",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Rookie Takeover",
+   "subjects": 10,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 3,
+   "serial_source": "SuperFractor = 1/1 (Topps standard; not printed on this sheet)"
   }
  ],
  "numbered_input": {
