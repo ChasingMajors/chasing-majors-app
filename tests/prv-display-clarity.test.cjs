@@ -124,3 +124,14 @@ test('color-only parallels group by their source section note (Base, Variations)
   assert.match(row('Super Short Prints','Variations and short prints'),/<h3 class="entryGroup">Variations</);
   assert.match(row('MVP Buybacks Refractor','Inserts'),/<h3 class="entryGroup">Inserts</);
 });
+test('Finest tier parallels ("Common Refractors", "Rare Xfractors") group under Base with their tiers',()=>{
+  const nodes={entryQuery:{value:''},entryCategory:{value:''},entrySort:{value:'source'},entryCount:{textContent:''},entryList:{innerHTML:''},showMore:{hidden:false},entrySerials:{checked:true}};
+  const mk=(name,category,section)=>({...base,set_name:name,category,section,measurement:{value:100,kind:'estimate',scope:'per_card'},serial_limit:null,checklist_size:null});
+  const rows=[mk('Base Common','Base','Base'),mk('Base Rare','Base','Base'),mk('Common Refractors','Parallels','Parallel'),mk('Rare Xfractors','Parallels','Parallel'),mk('Arrivals Refractor','Inserts','Insert')];
+  const c={console,String,Number,Array,Boolean,JSON,Math,Date,Object,WeakMap,encodeURIComponent,activeProduct:{rows},visibleLimit:60,document:{getElementById:id=>nodes[id]},fmtNum:x=>String(x)};
+  vm.createContext(c);vm.runInContext(ESC+'\n'+GROUP_HELPERS+'\n'+RENDER_ENTRIES,c);c.renderEntries();
+  const html=nodes.entryList.innerHTML,baseAt=html.indexOf('>Base<'),insAt=html.indexOf('>Inserts<');
+  assert.ok(baseAt>=0&&insAt>baseAt);
+  for(const n of ['Common Refractors','Rare Xfractors'])assert.ok(html.indexOf(n)>baseAt&&html.indexOf(n)<insAt,n);
+  assert.ok(html.indexOf('Arrivals Refractor')>insAt);
+});
