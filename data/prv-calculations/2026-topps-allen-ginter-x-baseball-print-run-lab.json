@@ -12,7 +12,7 @@
  },
  "sources": {
   "estimate_url": "https://sentinel.chasingmajors.com/print-run-lab/?project=prl_a6bbfae1",
-  "reviewed_date": "2026-12-11"
+  "reviewed_date": "2026-12-12"
  },
  "method": {
   "name": "print_run_lab_estimates_v1",
@@ -54,7 +54,9 @@
    "odds_pdf": "2026_Topps_Allen_Ginter_X_Odds.pdf",
    "checklist_pdf": "2026_Topps_Allen_Ginter_X_Checklist.pdf"
   },
-  "excluded": {},
+  "excluded": {
+   "published (was held): provisional estimate": 2
+  },
   "serial_policy": "Serials published only when entered by the owner in Print Run Lab or listed in CV; color-ladder and SuperFractor assumptions are not published."
  },
  "records": [
@@ -66,7 +68,7 @@
    "subjects": 100,
    "estimate": 124.83333333333331,
    "serial_limit": null,
-   "parallel": "Base Card Chrome Variation Ginter X Chrome Parallel",
+   "parallel": "Ginter X Chrome Parallel",
    "page": 1
   },
   {
@@ -110,7 +112,7 @@
    "subjects": 100,
    "estimate": 24.96666666666667,
    "serial_limit": null,
-   "parallel": "Base Mini Card Chrome Variation Ginter X Parallel",
+   "parallel": "Ginter X Parallel",
    "page": 1
   },
   {
@@ -164,7 +166,7 @@
    "name": "MINI BASEBALL AUTOGRAPHS",
    "subjects": 177,
    "serial_limit": 25,
-   "parallel": "Mini Baseball Autograph Cards Framed Mini Size Black Frame",
+   "parallel": "Framed Mini Size Black Frame",
    "page": 1,
    "serial_source": "Print Run Lab: Manually entered numbering"
   },
@@ -175,9 +177,37 @@
    "name": "MINI NON BASEBALL AUTOGRAPHS",
    "subjects": 59,
    "serial_limit": 25,
-   "parallel": "Mini Non Baseball Autograph Cards Framed Mini Size Black",
+   "parallel": "Framed Mini Size Black",
    "page": 1,
    "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o5",
+   "category": "Insert",
+   "name": "50 Ways To Say Hello Min",
+   "subjects": 50,
+   "parallel": "50 Ways To Say Hello",
+   "page": 1,
+   "kind": "estimate",
+   "estimate": 321.0,
+   "serial_limit": null,
+   "stable": false,
+   "max_change_pct": 0.1,
+   "worst_anchor": "BASE CARD MINI SIZED RED PARALLEL"
+  },
+  {
+   "id": "o6",
+   "category": "Insert",
+   "name": "Musical Methods Mini",
+   "subjects": 20,
+   "parallel": "Musical Methods",
+   "page": 1,
+   "kind": "estimate",
+   "estimate": 321.0,
+   "serial_limit": null,
+   "stable": false,
+   "max_change_pct": 0.1,
+   "worst_anchor": "BASE CARD MINI SIZED RED PARALLEL"
   }
  ]
 }

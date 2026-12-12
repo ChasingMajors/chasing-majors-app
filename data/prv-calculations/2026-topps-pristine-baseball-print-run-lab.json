@@ -12,7 +12,7 @@
  },
  "sources": {
   "estimate_url": "https://sentinel.chasingmajors.com/print-run-lab/?project=prl_675ce13c",
-  "reviewed_date": "2026-12-11"
+  "reviewed_date": "2026-12-12"
  },
  "method": {
   "name": "print_run_lab_estimates_v1",
@@ -21,7 +21,7 @@
  "lab_provenance": {
   "status": "published",
   "project_id": "prl_675ce13c-7e9e-41dd-91fb-331db76ac2d4",
-  "revision_id": "7647300f-78e0-448b-a1ab-e187ca393230",
+  "revision_id": "bfd329a7-fb23-4aca-bdfd-3878551f89b3",
   "note": "project_id and revision_id are filled after the owner publishes this project in Print Run Lab.",
   "model_version": "weighted-median-v1",
   "engine_sha256": "6cdac98700c0f07d479532729a9515fe4e59f157e237570bd628c731aece3709",
@@ -56,8 +56,10 @@
   },
   "excluded": {
    "serial assumed (color ladder / SuperFractor rule)": 1,
-   "kept from the reviewed file": 7,
-   "estimate replaced by the reviewed serial": 1
+   "published (was held): provisional estimate": 2,
+   "published (was held): serial": 5,
+   "published (was held): SuperFractor 1/1": 1,
+   "estimate replaced by the reviewed serial": 2
   },
   "serial_policy": "Serials published only when entered by the owner in Print Run Lab or listed in CV; color-ladder and SuperFractor assumptions are not published."
  },
@@ -1020,81 +1022,98 @@
    "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_pristine_base"
   },
   {
-   "id": "reviewed:pristine-62",
+   "id": "o68",
+   "category": "Autograph",
+   "name": "Spotless Signatures",
+   "subjects": 26,
+   "parallel": "",
+   "page": 2,
+   "kind": "estimate",
+   "estimate": 49.2992125984252,
+   "serial_limit": null,
+   "stable": false,
+   "max_change_pct": 1.9,
+   "worst_anchor": "Pristine Autographs Black Pristine Refractor"
+  },
+  {
+   "id": "o69",
+   "category": "Autograph",
+   "name": "Spotless Signatures",
+   "subjects": 26,
+   "parallel": "Blue Refractor",
+   "page": 2,
+   "kind": "serial",
+   "serial_limit": 75,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_pristine_base"
+  },
+  {
+   "id": "o70",
+   "category": "Autograph",
+   "name": "Spotless Signatures",
+   "subjects": 26,
+   "parallel": "Gold Refractor",
+   "page": 2,
+   "kind": "serial",
+   "serial_limit": 50,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_pristine_base"
+  },
+  {
+   "id": "o71",
+   "category": "Autograph",
+   "name": "Spotless Signatures",
+   "subjects": 26,
+   "parallel": "Orange Refractor",
+   "page": 2,
+   "kind": "serial",
+   "serial_limit": 25,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_pristine_base"
+  },
+  {
+   "id": "o72",
+   "category": "Autograph",
+   "name": "Spotless Signatures",
+   "subjects": 26,
+   "parallel": "Primaries Refractor",
+   "page": 2,
+   "kind": "serial",
+   "serial_limit": 10,
+   "stable": false,
+   "max_change_pct": 1.9,
+   "worst_anchor": "Pristine Autographs Black Pristine Refractor",
+   "serial_source": "Reviewed PRV file pristine-2026.json"
+  },
+  {
+   "id": "o73",
+   "category": "Autograph",
+   "name": "Spotless Signatures",
+   "subjects": 26,
+   "parallel": "Red Refractor",
+   "page": 2,
+   "kind": "serial",
+   "serial_limit": 5,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_pristine_base"
+  },
+  {
+   "id": "o74",
+   "category": "Autograph",
+   "name": "Spotless Signatures",
+   "subjects": 26,
+   "parallel": "Superfractor",
+   "page": 2,
+   "kind": "serial",
+   "serial_limit": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_pristine_base"
+  },
+  {
+   "id": "o61",
    "kind": "serial",
    "category": "Autograph",
-   "name": "Italics Autographs",
+   "name": "Italics Auto",
    "subjects": 17,
    "serial_limit": 1,
    "parallel": "Superfractor",
    "page": 2,
-   "serial_source": "Reviewed PRV file pristine-2026.json"
-  },
-  {
-   "id": "reviewed:pristine-70",
-   "kind": "serial",
-   "category": "Autograph",
-   "name": "Spotless Signatures",
-   "subjects": 26,
-   "serial_limit": 75,
-   "parallel": "Blue Refractor",
-   "page": 2,
-   "serial_source": "Reviewed PRV file pristine-2026.json"
-  },
-  {
-   "id": "reviewed:pristine-71",
-   "kind": "serial",
-   "category": "Autograph",
-   "name": "Spotless Signatures",
-   "subjects": 26,
-   "serial_limit": 50,
-   "parallel": "Gold Refractor",
-   "page": 2,
-   "serial_source": "Reviewed PRV file pristine-2026.json"
-  },
-  {
-   "id": "reviewed:pristine-72",
-   "kind": "serial",
-   "category": "Autograph",
-   "name": "Spotless Signatures",
-   "subjects": 26,
-   "serial_limit": 25,
-   "parallel": "Orange Refractor",
-   "page": 2,
-   "serial_source": "Reviewed PRV file pristine-2026.json"
-  },
-  {
-   "id": "reviewed:pristine-73",
-   "kind": "serial",
-   "category": "Autograph",
-   "name": "Spotless Signatures",
-   "subjects": 26,
-   "serial_limit": 10,
-   "parallel": "Primaries Refractor",
-   "page": 2,
-   "serial_source": "Reviewed PRV file pristine-2026.json"
-  },
-  {
-   "id": "reviewed:pristine-74",
-   "kind": "serial",
-   "category": "Autograph",
-   "name": "Spotless Signatures",
-   "subjects": 26,
-   "serial_limit": 5,
-   "parallel": "Red Refractor",
-   "page": 2,
-   "serial_source": "Reviewed PRV file pristine-2026.json"
-  },
-  {
-   "id": "reviewed:pristine-75",
-   "kind": "serial",
-   "category": "Autograph",
-   "name": "Spotless Signatures",
-   "subjects": 26,
-   "serial_limit": 1,
-   "parallel": "Superfractor",
-   "page": 2,
-   "serial_source": "Reviewed PRV file pristine-2026.json"
+   "serial_source": "SuperFractor = 1/1 (Topps standard; not printed on this sheet)"
   }
  ]
 }

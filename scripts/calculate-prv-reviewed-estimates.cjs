@@ -24,13 +24,23 @@ function calculate(input){
  const rows=input.records.map((r,i)=>{
   if(typeof r.id!=='string'||!r.id||seen.has(r.id))throw Error('Duplicate or missing reviewed estimate ID');seen.add(r.id);
   if(typeof r.name!=='string'||!r.name.trim()||!Object.hasOwn(types,r.category)||!Number.isInteger(r.subjects)||r.subjects<0)throw Error('Invalid reviewed estimate label or checklist size');
-  const serialRow=lab&&r.kind==='serial';
+  const serialRow=lab&&r.kind==='serial',listedRow=lab&&r.kind==='listed';
   if(serialRow){if(!Number.isInteger(r.serial_limit)||r.serial_limit<=0||r.estimate!==undefined||typeof r.serial_source!=='string'||!r.serial_source)throw Error('Print Run Lab serial rows need a sourced serial limit and no estimate');}
+  else if(listedRow){if(r.estimate!==undefined||r.serial_limit!==null)throw Error('Listed rows carry no print run or serial');}
   else if(r.kind!=='estimate'||!Number.isFinite(r.estimate)||r.estimate<=0||r.estimate>Number.MAX_SAFE_INTEGER||r.serial_limit!==null)throw Error('Reviewed estimates must stay unnumbered estimates');
   if(['odds','odds_denominator','odds_by_format','proof','round_to'].some(k=>r[k]!==undefined))throw Error('Direct estimates cannot invent odds, proofs or rounding');
   if(r.parallel!==undefined&&typeof r.parallel!=='string')throw Error('Invalid reviewed estimate parallel');
   const group=JSON.stringify([r.category,r.name.trim(),r.parallel||'']);if(groups.has(group))throw Error('Duplicate reviewed estimate subset');groups.add(group);
   const notes=lab?'Print Run Lab estimate of copies per card (weighted fit of the official odds to numbered anchors; passed the leave-one-anchor-out stability rule). Not manufacturer-confirmed.':'Unverified creator estimate of copies per card; not manufacturer-confirmed. Source-reported estimate retained exactly, without rounding.';
+  if(listedRow){
+   // On the official odds sheet / checklist, but no print run can be determined: the row is shown, with no number.
+   const raw={code:input.code,setType:types[r.category],setLine:r.name.trim(),parallel:r.parallel||'',printRun:'',serial:'',subSetSize:r.subjects||'',
+    notes:'Listed on the official odds sheet; '+(r.listed_reason||'no print run can be determined from the odds')+'. No number is shown rather than guessing.',cmURL:url};
+   const row=model.row(raw,input.code,i+1);row.id=input.code+':print-run-lab:'+r.id;
+   row.measurement={value:null,kind:'unknown',unit:'cards',scope:'per_card',basis:'listed_without_print_run'};
+   row.source={url,reviewed_date:date};row.estimate_provenance={method:input.method.name,listed_only:true,source_page:r.page??null};
+   return row;
+  }
   if(serialRow){
    const v=r.serial_limit,raw={code:input.code,setType:types[r.category],setLine:r.name.trim(),parallel:r.parallel||'',printRun:v,serial:'/'+v,subSetSize:r.subjects||'',
     notes:v>1?'Serial-numbered parallel: at most '+v+' copies of each card ('+r.serial_source+'). Not an estimate.':'One-of-one serial designation per card ('+r.serial_source+').',cmURL:url};
@@ -39,11 +49,13 @@ function calculate(input){
    row.source={url,reviewed_date:date,serial_source:r.serial_source};row.estimate_provenance={method:input.method.name,serial_only:true,source_page:r.page??null};
    return row;
   }
-  const raw={code:input.code,setType:types[r.category],setLine:r.name.trim(),parallel:r.parallel||'',printRun:r.estimate,serial:'',subSetSize:r.subjects||'',notes,cmURL:url};
+  const provisional=lab&&r.stable===false;
+  const rowNotes=provisional?'Provisional Print Run Lab estimate of copies per card (weighted fit of the official odds to numbered anchors). It did not pass the stability check: it moves up to '+r.max_change_pct+'% when one anchor ('+(r.worst_anchor||'unknown')+') is removed. Treat as a rough figure; not manufacturer-confirmed.':notes;
+  const raw={code:input.code,setType:types[r.category],setLine:r.name.trim(),parallel:r.parallel||'',printRun:r.estimate,serial:'',subSetSize:r.subjects||'',notes:rowNotes,cmURL:url};
   const row=model.row(raw,input.code,i+1);
   if(row.serial_limit!==null)throw Error('Reviewed estimate label cannot claim a serial limit');
   row.id=input.code+(lab?':print-run-lab:':':reviewed-estimate:')+r.id;
-  row.measurement={value:r.estimate,kind:'estimate',unit:'cards',scope:'per_card',basis:lab?'print_run_lab_estimate':'reviewed_creator_estimate',verified:false};
+  row.measurement={value:r.estimate,kind:'estimate',unit:'cards',scope:'per_card',basis:lab?'print_run_lab_estimate':'reviewed_creator_estimate',verified:false,...(provisional?{confidence:'provisional'}:{})};
   row.source={url,reviewed_date:date};
   row.estimate_provenance={method:input.method.name,reported_value:r.estimate,rounded:false,source_page:r.page??null};
   return row;
