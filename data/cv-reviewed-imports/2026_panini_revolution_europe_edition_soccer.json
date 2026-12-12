@@ -1,0 +1,5412 @@
+{
+ "ok": true,
+ "meta": {
+  "code": "2026_panini_revolution_europe_edition_soccer",
+  "displayName": "2026 Panini Revolution Europe Edition Soccer",
+  "year": "2026",
+  "sport": "soccer",
+  "manufacturer": "Panini",
+  "product": "Revolution Europe Edition",
+  "keywords": "2026 Panini Revolution Europe Edition Soccer, 2026 Panini Revolution Europe Edition Soccer checklist, 2026 Panini Revolution Europe Edition Soccer cards, 2026 Panini Revolution Europe Edition Soccer autographs"
+ },
+ "rows": [
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "1",
+   "player": "Arda Guler",
+   "team": "Turkiye",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "2",
+   "player": "Kenan Yildiz",
+   "team": "Turkiye",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "3",
+   "player": "Zeki Celik",
+   "team": "Turkiye",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "4",
+   "player": "Orkun Kokcu",
+   "team": "Turkiye",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "5",
+   "player": "Hakan Calhanoglu",
+   "team": "Turkiye",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "6",
+   "player": "Ferdi Kadioglu",
+   "team": "Turkiye",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "7",
+   "player": "Ugurcan Cakir",
+   "team": "Turkiye",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "8",
+   "player": "Can Uzun",
+   "team": "Turkiye",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "9",
+   "player": "Baris Alper Yilmaz",
+   "team": "Turkiye",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "10",
+   "player": "Jude Bellingham",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "11",
+   "player": "Nico O'Reilly",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "12",
+   "player": "Elliot Anderson",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "13",
+   "player": "Bukayo Saka",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "14",
+   "player": "Reece James",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "15",
+   "player": "John Stones",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "16",
+   "player": "Harry Kane",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "17",
+   "player": "Jordan Pickford",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "18",
+   "player": "Noni Madueke",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "19",
+   "player": "Kobbie Mainoo",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "20",
+   "player": "Ezri Konsa",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "21",
+   "player": "Anthony rdon",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "22",
+   "player": "Eberechi Eze",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "23",
+   "player": "Marcus Rashford",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "24",
+   "player": "Morgan Rogers",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "25",
+   "player": "Declan Rice",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "26",
+   "player": "Marc Guehi",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "27",
+   "player": "Leandro Trossard",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "28",
+   "player": "Jeremy Doku",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "29",
+   "player": "Diego Moreira",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "30",
+   "player": "Charles De Ketelaere",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "31",
+   "player": "Thibaut Courtois",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "32",
+   "player": "Nicolas Raskin",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "33",
+   "player": "Nathan Ngoy",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "34",
+   "player": "Romelu Lukaku",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "35",
+   "player": "Brandon Mechele",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "36",
+   "player": "Alexis Saelemaekers",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "37",
+   "player": "Matias Fernandez-Pardo",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "38",
+   "player": "Kevin De Bruyne",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "39",
+   "player": "Maxim De Cuyper",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "40",
+   "player": "Dodi Lukebakio",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "41",
+   "player": "Amadou Onana",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "42",
+   "player": "Senne Lammens",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "43",
+   "player": "Youri Tielemans",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "44",
+   "player": "Erling Haaland",
+   "team": "Norway",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "45",
+   "player": "Henrik Falchener",
+   "team": "Norway",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "46",
+   "player": "Martin Odegaard",
+   "team": "Norway",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "47",
+   "player": "Sander Berge",
+   "team": "Norway",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "48",
+   "player": "Alexander Sorloth",
+   "team": "Norway",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "49",
+   "player": "Orjan Nyland",
+   "team": "Norway",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "50",
+   "player": "Antonio Nusa",
+   "team": "Norway",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "51",
+   "player": "Julian Ryerson",
+   "team": "Norway",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "52",
+   "player": "Andreas Schjelderup",
+   "team": "Norway",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "53",
+   "player": "Jaden Umeh",
+   "team": "Republic of Ireland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "54",
+   "player": "Caoimhin Kelleher",
+   "team": "Republic of Ireland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "55",
+   "player": "James Abankwah",
+   "team": "Republic of Ireland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "56",
+   "player": "Finn Azaz",
+   "team": "Republic of Ireland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "57",
+   "player": "Mason Melia",
+   "team": "Republic of Ireland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "58",
+   "player": "Nathan Collins",
+   "team": "Republic of Ireland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "59",
+   "player": "Chiedozie Ogbene",
+   "team": "Republic of Ireland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "60",
+   "player": "Jake O’Brien",
+   "team": "Republic of Ireland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "61",
+   "player": "Troy Parrott",
+   "team": "Republic of Ireland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "62",
+   "player": "Mike Maignan",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "63",
+   "player": "Lucas Digne",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "64",
+   "player": "Dayot Upamecano",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "65",
+   "player": "William Saliba",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "66",
+   "player": "Jules Kounde",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "67",
+   "player": "Manu Kone",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "68",
+   "player": "Adrien Rabiot",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "69",
+   "player": "Michael Olise",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "70",
+   "player": "Desire Doue",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "71",
+   "player": "Ousmane Dembele",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "72",
+   "player": "Kylian Mbappe",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "73",
+   "player": "Aurelien Tchouameni",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "74",
+   "player": "Warren Zaire-Emery",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "75",
+   "player": "Rayan Cherki",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "76",
+   "player": "Bradley Barcola",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "77",
+   "player": "Maghnes Akliouche",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "78",
+   "player": "Marcus Thuram",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "79",
+   "player": "Gianluigi Donnarumma",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "80",
+   "player": "Honest Ahanor",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "81",
+   "player": "Nicolo Barella",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "82",
+   "player": "Francesco Camarda",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "83",
+   "player": "Riccardo Calafiori",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "84",
+   "player": "Mateo Retegui",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "85",
+   "player": "Sandro Tonali",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "86",
+   "player": "Federico Dimarco",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "87",
+   "player": "Manuel Locatelli",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "88",
+   "player": "Samuele Inacio",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "89",
+   "player": "Niccolo Pisilli",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "90",
+   "player": "Moise Kean",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "91",
+   "player": "Seydou Fini",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "92",
+   "player": "Luca Reggiani",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "93",
+   "player": "Marco Palestra",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "94",
+   "player": "Pio Esposito",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "95",
+   "player": "Alessandro Bastoni",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "96",
+   "player": "Viktor Gyokeres",
+   "team": "Sweden",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "97",
+   "player": "Yasin Ayari",
+   "team": "Sweden",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "98",
+   "player": "Lucas Bergvall",
+   "team": "Sweden",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "99",
+   "player": "Victor Lindelof",
+   "team": "Sweden",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "100",
+   "player": "Elliot Stroud",
+   "team": "Sweden",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "101",
+   "player": "Anthony Elanga",
+   "team": "Sweden",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "102",
+   "player": "Daniel Svensson",
+   "team": "Sweden",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "103",
+   "player": "Jacob Widell Zetterstrom",
+   "team": "Sweden",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "104",
+   "player": "Alexander Isak",
+   "team": "Sweden",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "105",
+   "player": "Scott McTominay",
+   "team": "Scotland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "106",
+   "player": "Lennon Miller",
+   "team": "Scotland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "107",
+   "player": "Che Adams",
+   "team": "Scotland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "108",
+   "player": "John McGinn",
+   "team": "Scotland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "109",
+   "player": "Lewis Ferguson",
+   "team": "Scotland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "110",
+   "player": "Nathan Patterson",
+   "team": "Scotland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "111",
+   "player": "Tyler Fletcher",
+   "team": "Scotland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "112",
+   "player": "Ben Gannon-Doak",
+   "team": "Scotland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "113",
+   "player": "Andy Robertson",
+   "team": "Scotland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "114",
+   "player": "Nadiem Amiri",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "115",
+   "player": "Kai Havertz",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "116",
+   "player": "Felix Nmecha",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "117",
+   "player": "Maximilian Beier",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "118",
+   "player": "Nico Schlotterbeck",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "119",
+   "player": "Jonathan Tah",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "120",
+   "player": "Leroy Sane",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "121",
+   "player": "Malick Thiaw",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "122",
+   "player": "Nathaniel Brown",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "123",
+   "player": "Florian Wirtz",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "124",
+   "player": "Nick Woltemade",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "125",
+   "player": "Antonio Rudiger",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "126",
+   "player": "Leon Goretzka",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "127",
+   "player": "Oliver Baumann",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "128",
+   "player": "Deniz Undav",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "129",
+   "player": "Jamie Leweling",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "130",
+   "player": "David Raum",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "131",
+   "player": "Bruno Fernandes",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "132",
+   "player": "Nuno Mendes",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "133",
+   "player": "Joao Neves",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "134",
+   "player": "Pedro Neto",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "135",
+   "player": "Rafael Leao",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "136",
+   "player": "Renato Veiga",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "137",
+   "player": "Cristiano Ronaldo",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "138",
+   "player": "Francisco Conceicao",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "139",
+   "player": "Vitinha",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "140",
+   "player": "Ruben Dias",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "141",
+   "player": "Goncalo Ramos",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "142",
+   "player": "Bernardo Silva",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "143",
+   "player": "Joao Cancelo",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "144",
+   "player": "Diogo Costa",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "145",
+   "player": "Francisco Trincao",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "146",
+   "player": "Joao Felix",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "147",
+   "player": "Mateus Fernandes",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "148",
+   "player": "Pavel Sulc",
+   "team": "Czechia",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "149",
+   "player": "Matej Kovar",
+   "team": "Czechia",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "150",
+   "player": "Ladislav Krejci",
+   "team": "Czechia",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "151",
+   "player": "Michal Sadilek",
+   "team": "Czechia",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "152",
+   "player": "Adam Hlozek",
+   "team": "Czechia",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "153",
+   "player": "Tomas Soucek",
+   "team": "Czechia",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "154",
+   "player": "Robin Hranac",
+   "team": "Czechia",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "155",
+   "player": "Alexandr Sojka",
+   "team": "Czechia",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "156",
+   "player": "Vladimir Coufal",
+   "team": "Czechia",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "157",
+   "player": "Vangelis Pavlidis",
+   "team": "Greece",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "158",
+   "player": "Konstantinos Koulierakis",
+   "team": "Greece",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "159",
+   "player": "Christos Tzolis",
+   "team": "Greece",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "160",
+   "player": "Konstantinos Tzolakis",
+   "team": "Greece",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "161",
+   "player": "Christos Mouzakitis",
+   "team": "Greece",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "162",
+   "player": "Giannis Konstantelias",
+   "team": "Greece",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "163",
+   "player": "Georgios Masouras",
+   "team": "Greece",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "164",
+   "player": "Konstantinos Karetsas",
+   "team": "Greece",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "165",
+   "player": "Andreas Tetteh",
+   "team": "Greece",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "166",
+   "player": "Robert Lewandowski",
+   "team": "Poland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "167",
+   "player": "Nicola Zalewski",
+   "team": "Poland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "168",
+   "player": "Jakub Kaminski",
+   "team": "Poland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "169",
+   "player": "Oskar Pietuszewski",
+   "team": "Poland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "170",
+   "player": "Piotr Zielinski",
+   "team": "Poland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "171",
+   "player": "Karol Swiderski",
+   "team": "Poland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "172",
+   "player": "Jakub Kiwior",
+   "team": "Poland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "173",
+   "player": "Kacper Potulski",
+   "team": "Poland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "174",
+   "player": "Sebastian Szymanski",
+   "team": "Poland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "175",
+   "player": "Rasmus Hojlund",
+   "team": "Denmark",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "176",
+   "player": "Pierre-Emile Hojbjerg",
+   "team": "Denmark",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "177",
+   "player": "Gustav Isaksen",
+   "team": "Denmark",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "178",
+   "player": "Mads Hermansen",
+   "team": "Denmark",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "179",
+   "player": "Christian Eriksen",
+   "team": "Denmark",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "180",
+   "player": "Victor Froholdt",
+   "team": "Denmark",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "181",
+   "player": "Morten Hjulmand",
+   "team": "Denmark",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "182",
+   "player": "Joachim Andersen",
+   "team": "Denmark",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "183",
+   "player": "Mikkel Damsgaard",
+   "team": "Denmark",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "184",
+   "player": "Lukas Hornicek",
+   "team": "Czechia",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "185",
+   "player": "Hugo Sochurek",
+   "team": "Czechia",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "186",
+   "player": "Jan Bednarek",
+   "team": "Poland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "187",
+   "player": "Dara O'Shea",
+   "team": "Republic of Ireland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "188",
+   "player": "Kerem Akturkoglu",
+   "team": "Turkiye",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "189",
+   "player": "Angus Gunn",
+   "team": "Scotland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "190",
+   "player": "Kieran Tierney",
+   "team": "Scotland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "191",
+   "player": "Ryan Christie",
+   "team": "Scotland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "192",
+   "player": "Isak Hien",
+   "team": "Sweden",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "193",
+   "player": "Benjamin Nygren",
+   "team": "Sweden",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "194",
+   "player": "Gabriel Gudmundsson",
+   "team": "Sweden",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "195",
+   "player": "Patrick Berg",
+   "team": "Norway",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "196",
+   "player": "Oscar Bobb",
+   "team": "Norway",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "197",
+   "player": "Christos Zafeiris",
+   "team": "Greece",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "198",
+   "player": "Georgios Vagiannidis",
+   "team": "Greece",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "199",
+   "player": "Kasper Hogh",
+   "team": "Denmark",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Base",
+   "subset": "Base",
+   "card_no": "200",
+   "player": "Patrick Dorgu",
+   "team": "Denmark",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Goal Line Signatures",
+   "card_no": "1",
+   "player": "Kylian Mbappe",
+   "team": "France",
+   "tag": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Goal Line Signatures",
+   "card_no": "3",
+   "player": "Vangelis Pavlidis",
+   "team": "Greece",
+   "tag": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Goal Line Signatures",
+   "card_no": "4",
+   "player": "Tomas Soucek",
+   "team": "Czechia",
+   "tag": "/399"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Goal Line Signatures",
+   "card_no": "5",
+   "player": "Giacomo Raspadori",
+   "team": "Italy",
+   "tag": "/399"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Goal Line Signatures",
+   "card_no": "6",
+   "player": "Joshua Kimmich",
+   "team": "Germany",
+   "tag": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Goal Line Signatures",
+   "card_no": "7",
+   "player": "Goncalo Ramos",
+   "team": "Portugal",
+   "tag": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Goal Line Signatures",
+   "card_no": "8",
+   "player": "Yasin Ayari",
+   "team": "Sweden",
+   "tag": "/399"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Goal Line Signatures",
+   "card_no": "9",
+   "player": "Lewis Ferguson",
+   "team": "Scotland",
+   "tag": "/399"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Goal Line Signatures",
+   "card_no": "10",
+   "player": "Roberto Donadoni",
+   "team": "Italy",
+   "tag": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Goal Line Signatures",
+   "card_no": "11",
+   "player": "Stephane Guivarc’h",
+   "team": "France",
+   "tag": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Goal Line Signatures",
+   "card_no": "12",
+   "player": "Mark Hateley",
+   "team": "England",
+   "tag": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Goal Line Signatures",
+   "card_no": "13",
+   "player": "Luis Figo",
+   "team": "Portugal",
+   "tag": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Goal Line Signatures",
+   "card_no": "14",
+   "player": "Ilkay Gundogan",
+   "team": "Germany",
+   "tag": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Goal Line Signatures",
+   "card_no": "15",
+   "player": "Petr Cech",
+   "team": "Czechia",
+   "tag": "/399"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Goal Line Signatures",
+   "card_no": "16",
+   "player": "Francesco Totti",
+   "team": "Italy",
+   "tag": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Goal Line Signatures",
+   "card_no": "17",
+   "player": "Milan Baros",
+   "team": "Czechia",
+   "tag": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Goal Line Signatures",
+   "card_no": "18",
+   "player": "Marc Wilmots",
+   "team": "Belgium",
+   "tag": "/399"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Goal Line Signatures",
+   "card_no": "19",
+   "player": "Leonardo Bonucci",
+   "team": "Italy",
+   "tag": "/399"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Goal Line Signatures",
+   "card_no": "20",
+   "player": "Tomas Brolin",
+   "team": "Sweden",
+   "tag": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Goal Line Signatures",
+   "card_no": "21",
+   "player": "Paul Breitner",
+   "team": "Germany",
+   "tag": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Goal Line Signatures",
+   "card_no": "22",
+   "player": "Peter Schmeichel",
+   "team": "Denmark",
+   "tag": "/399"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Goal Line Signatures",
+   "card_no": "23",
+   "player": "Robert Lewandowski",
+   "team": "Poland",
+   "tag": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Goal Line Signatures",
+   "card_no": "24",
+   "player": "Marcus Thuram",
+   "team": "France",
+   "tag": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Goal Line Signatures",
+   "card_no": "25",
+   "player": "Allan Simonsen",
+   "team": "Denmark",
+   "tag": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Revolution Signatures",
+   "card_no": "1",
+   "player": "Aaron Hickey",
+   "team": "Scotland",
+   "tag": "/399"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Revolution Signatures",
+   "card_no": "2",
+   "player": "Kobbie Mainoo",
+   "team": "England",
+   "tag": "/399"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Revolution Signatures",
+   "card_no": "3",
+   "player": "Vladimir Darida",
+   "team": "Czechia",
+   "tag": "/399"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Revolution Signatures",
+   "card_no": "4",
+   "player": "Martin Odegaard",
+   "team": "Norway",
+   "tag": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Revolution Signatures",
+   "card_no": "5",
+   "player": "Maximilian Beier",
+   "team": "Germany",
+   "tag": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Revolution Signatures",
+   "card_no": "7",
+   "player": "Nicolo Barella",
+   "team": "Italy",
+   "tag": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Revolution Signatures",
+   "card_no": "8",
+   "player": "Jamal Musiala",
+   "team": "Germany",
+   "tag": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Revolution Signatures",
+   "card_no": "9",
+   "player": "Gianluigi Donnarumma",
+   "team": "Italy",
+   "tag": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Revolution Signatures",
+   "card_no": "10",
+   "player": "Mark Travers",
+   "team": "Republic of Ireland",
+   "tag": "/399"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Revolution Signatures",
+   "card_no": "11",
+   "player": "Des Walker",
+   "team": "England",
+   "tag": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Revolution Signatures",
+   "card_no": "12",
+   "player": "Johan Micoud",
+   "team": "France",
+   "tag": "/399"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Revolution Signatures",
+   "card_no": "13",
+   "player": "Florent Malouda",
+   "team": "France",
+   "tag": "/399"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Revolution Signatures",
+   "card_no": "14",
+   "player": "Alessandro Costacurta",
+   "team": "Italy",
+   "tag": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Revolution Signatures",
+   "card_no": "15",
+   "player": "Gennaro Gattuso",
+   "team": "Italy",
+   "tag": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Revolution Signatures",
+   "card_no": "16",
+   "player": "Patrik Berger",
+   "team": "Czechia",
+   "tag": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Revolution Signatures",
+   "card_no": "17",
+   "player": "Robbie Fowler",
+   "team": "England",
+   "tag": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Revolution Signatures",
+   "card_no": "18",
+   "player": "Lilian Thuram",
+   "team": "France",
+   "tag": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Revolution Signatures",
+   "card_no": "19",
+   "player": "Thomas Ravelli",
+   "team": "Sweden",
+   "tag": "/399"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Revolution Signatures",
+   "card_no": "20",
+   "player": "John Arne Riise",
+   "team": "Norway",
+   "tag": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Revolution Signatures",
+   "card_no": "21",
+   "player": "Alessandro Nesta",
+   "team": "Italy",
+   "tag": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Revolution Signatures",
+   "card_no": "22",
+   "player": "Thomas Hassler",
+   "team": "Germany",
+   "tag": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Revolution Signatures",
+   "card_no": "23",
+   "player": "Ebbe Sand",
+   "team": "Denmark",
+   "tag": "/399"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Revolution Signatures",
+   "card_no": "24",
+   "player": "Martin Jorgensen",
+   "team": "Denmark",
+   "tag": "/399"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Autograph",
+   "subset": "Revolution Signatures",
+   "card_no": "25",
+   "player": "Zbigniew Boniek",
+   "team": "Poland",
+   "tag": "/399"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Goal",
+   "card_no": "1",
+   "player": "Kenan Yildiz",
+   "team": "Turkiye",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Goal",
+   "card_no": "2",
+   "player": "Harry Kane",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Goal",
+   "card_no": "3",
+   "player": "Romelu Lukaku",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Goal",
+   "card_no": "4",
+   "player": "Erling Haaland",
+   "team": "Norway",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Goal",
+   "card_no": "5",
+   "player": "Troy Parrott",
+   "team": "Republic of Ireland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Goal",
+   "card_no": "6",
+   "player": "Ousmane Dembele",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Goal",
+   "card_no": "7",
+   "player": "Moise Kean",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Goal",
+   "card_no": "8",
+   "player": "Viktor Gyokeres",
+   "team": "Sweden",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Goal",
+   "card_no": "9",
+   "player": "Che Adams",
+   "team": "Scotland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Goal",
+   "card_no": "10",
+   "player": "Serge Gnabry",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Goal",
+   "card_no": "11",
+   "player": "Cristiano Ronaldo",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Goal",
+   "card_no": "12",
+   "player": "Adam Hlozek",
+   "team": "Czechia",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Goal",
+   "card_no": "13",
+   "player": "Georgios Masouras",
+   "team": "Greece",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Goal",
+   "card_no": "14",
+   "player": "Charles De Ketelaere",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Goal",
+   "card_no": "15",
+   "player": "Kai Havertz",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Goal",
+   "card_no": "16",
+   "player": "Leandro Trossard",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Goal",
+   "card_no": "17",
+   "player": "Mateo Retegui",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Goal",
+   "card_no": "18",
+   "player": "Jude Bellingham",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Goal",
+   "card_no": "19",
+   "player": "Bradley Barcola",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Goal",
+   "card_no": "20",
+   "player": "Anthony Gordon",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Goal",
+   "card_no": "21",
+   "player": "Pedro Neto",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Goal",
+   "card_no": "22",
+   "player": "Yasin Ayari",
+   "team": "Sweden",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Goal",
+   "card_no": "23",
+   "player": "Robert Lewandowski",
+   "team": "Poland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Goal",
+   "card_no": "24",
+   "player": "Rasmus Hojlund",
+   "team": "Denmark",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Goal",
+   "card_no": "25",
+   "player": "Alexander Sorloth",
+   "team": "Norway",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "New Wave",
+   "card_no": "1",
+   "player": "Diego Moreira",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "New Wave",
+   "card_no": "2",
+   "player": "Matias Fernandez-Pardo",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "New Wave",
+   "card_no": "3",
+   "player": "Alex Scott",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "New Wave",
+   "card_no": "4",
+   "player": "Ethan Nwaneri",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "New Wave",
+   "card_no": "5",
+   "player": "Desire Doue",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "New Wave",
+   "card_no": "6",
+   "player": "Warren Zaire-Emery",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "New Wave",
+   "card_no": "7",
+   "player": "Lennart Karl",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "New Wave",
+   "card_no": "8",
+   "player": "Nathaniel Brown",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "New Wave",
+   "card_no": "9",
+   "player": "Samuele Inacio",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "New Wave",
+   "card_no": "10",
+   "player": "Luca Reggiani",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "New Wave",
+   "card_no": "11",
+   "player": "Francesco Camarda",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "New Wave",
+   "card_no": "12",
+   "player": "Oscar Bobb",
+   "team": "Norway",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "New Wave",
+   "card_no": "13",
+   "player": "Antonio Nusa",
+   "team": "Norway",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "New Wave",
+   "card_no": "14",
+   "player": "Mateus Fernandes",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "New Wave",
+   "card_no": "15",
+   "player": "Lucas Bergvall",
+   "team": "Sweden",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "New Wave",
+   "card_no": "16",
+   "player": "Lennon Miller",
+   "team": "Scotland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "New Wave",
+   "card_no": "17",
+   "player": "Josh King",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "New Wave",
+   "card_no": "18",
+   "player": "Can Uzun",
+   "team": "Turkiye",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "New Wave",
+   "card_no": "19",
+   "player": "Konstantinos Karetsas",
+   "team": "Greece",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "New Wave",
+   "card_no": "20",
+   "player": "Christos Mouzakitis",
+   "team": "Greece",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "New Wave",
+   "card_no": "21",
+   "player": "Kacper Potulski",
+   "team": "Poland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "New Wave",
+   "card_no": "22",
+   "player": "Oskar Pietuszewski",
+   "team": "Poland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "New Wave",
+   "card_no": "23",
+   "player": "Rio Ngumoha",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "New Wave",
+   "card_no": "24",
+   "player": "Lucas Hogsberg",
+   "team": "Denmark",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "New Wave",
+   "card_no": "25",
+   "player": "Victor Froholdt",
+   "team": "Denmark",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Pitch Legacy",
+   "card_no": "1",
+   "player": "Marc Wilmots",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Pitch Legacy",
+   "card_no": "2",
+   "player": "Shay Given",
+   "team": "Republic of Ireland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Pitch Legacy",
+   "card_no": "3",
+   "player": "Frank Lampard",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Pitch Legacy",
+   "card_no": "4",
+   "player": "John Arne Riise",
+   "team": "Norway",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Pitch Legacy",
+   "card_no": "5",
+   "player": "Robbie Keane",
+   "team": "Republic of Ireland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Pitch Legacy",
+   "card_no": "6",
+   "player": "Zinedine Zidane",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Pitch Legacy",
+   "card_no": "7",
+   "player": "Paolo Maldini",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Pitch Legacy",
+   "card_no": "8",
+   "player": "Zlatan Ibrahimovic",
+   "team": "Sweden",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Pitch Legacy",
+   "card_no": "9",
+   "player": "Thomas Muller",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Pitch Legacy",
+   "card_no": "10",
+   "player": "Michel Platini",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Pitch Legacy",
+   "card_no": "11",
+   "player": "Oliver Kahn",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Pitch Legacy",
+   "card_no": "12",
+   "player": "Jan Koller",
+   "team": "Czechia",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Pitch Legacy",
+   "card_no": "13",
+   "player": "Henrik Larsson",
+   "team": "Sweden",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Pitch Legacy",
+   "card_no": "14",
+   "player": "Wayne Rooney",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Pitch Legacy",
+   "card_no": "15",
+   "player": "Thierry Henry",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Pitch Legacy",
+   "card_no": "16",
+   "player": "Michael Ballack",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Pitch Legacy",
+   "card_no": "17",
+   "player": "Peter Shilton",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Pitch Legacy",
+   "card_no": "18",
+   "player": "Andrea Pirlo",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Pitch Legacy",
+   "card_no": "19",
+   "player": "Petr Cech",
+   "team": "Czechia",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Pitch Legacy",
+   "card_no": "20",
+   "player": "Fabio Cannavaro",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Pitch Legacy",
+   "card_no": "21",
+   "player": "Alan Shearer",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Pitch Legacy",
+   "card_no": "22",
+   "player": "Ciro Immobile",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Pitch Legacy",
+   "card_no": "23",
+   "player": "Lothar Matthaus",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Pitch Legacy",
+   "card_no": "24",
+   "player": "Peter Schmeichel",
+   "team": "Denmark",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Pitch Legacy",
+   "card_no": "25",
+   "player": "Lilian Thuram",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Prime Time",
+   "card_no": "1",
+   "player": "Kerem Akturkoglu",
+   "team": "Turkiye",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Prime Time",
+   "card_no": "2",
+   "player": "Noni Madueke",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Prime Time",
+   "card_no": "3",
+   "player": "Hans Vanaken",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Prime Time",
+   "card_no": "4",
+   "player": "Andreas Schjelderup",
+   "team": "Norway",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Prime Time",
+   "card_no": "5",
+   "player": "Dara O'Shea",
+   "team": "Republic of Ireland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Prime Time",
+   "card_no": "6",
+   "player": "Jules Kounde",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Prime Time",
+   "card_no": "7",
+   "player": "Davide Bartesaghi",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Prime Time",
+   "card_no": "8",
+   "player": "Alexander Isak",
+   "team": "Sweden",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Prime Time",
+   "card_no": "9",
+   "player": "Angus Gunn",
+   "team": "Scotland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Prime Time",
+   "card_no": "10",
+   "player": "Waldemar Anton",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Prime Time",
+   "card_no": "11",
+   "player": "Bruno Fernandes",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Prime Time",
+   "card_no": "12",
+   "player": "Tomas Soucek",
+   "team": "Czechia",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Prime Time",
+   "card_no": "13",
+   "player": "Odysseas Vlachodimos",
+   "team": "Greece",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Prime Time",
+   "card_no": "14",
+   "player": "Jordan Henderson",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Prime Time",
+   "card_no": "15",
+   "player": "Gianluigi Donnarumma",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Prime Time",
+   "card_no": "16",
+   "player": "Jeremy Doku",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Prime Time",
+   "card_no": "17",
+   "player": "Ruben Dias",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Prime Time",
+   "card_no": "18",
+   "player": "Rayan Cherki",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Prime Time",
+   "card_no": "19",
+   "player": "Nicolo Barella",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Prime Time",
+   "card_no": "20",
+   "player": "Timothy Castagne",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Prime Time",
+   "card_no": "21",
+   "player": "Aleksandar Pavlovic",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Prime Time",
+   "card_no": "22",
+   "player": "Yunus Akgun",
+   "team": "Turkiye",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Prime Time",
+   "card_no": "23",
+   "player": "Jan Bednarek",
+   "team": "Poland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Prime Time",
+   "card_no": "24",
+   "player": "Mikkel Damsgaard",
+   "team": "Denmark",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Prime Time",
+   "card_no": "25",
+   "player": "Finn Azaz",
+   "team": "Republic of Ireland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Revolutionary",
+   "card_no": "1",
+   "player": "Gianluigi Donnarumma",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Revolutionary",
+   "card_no": "2",
+   "player": "Ousmane Dembele",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Revolutionary",
+   "card_no": "3",
+   "player": "Jamal Musiala",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Revolutionary",
+   "card_no": "4",
+   "player": "Bradley Barcola",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Revolutionary",
+   "card_no": "5",
+   "player": "Martin Odegaard",
+   "team": "Norway",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Revolutionary",
+   "card_no": "6",
+   "player": "Declan Rice",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Revolutionary",
+   "card_no": "7",
+   "player": "Desire Doue",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Revolutionary",
+   "card_no": "8",
+   "player": "Joao Neves",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Revolutionary",
+   "card_no": "9",
+   "player": "Anthony Gordon",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Revolutionary",
+   "card_no": "10",
+   "player": "Arda Guler",
+   "team": "Turkiye",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Revolutionary",
+   "card_no": "11",
+   "player": "Nico Schlotterbeck",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Revolutionary",
+   "card_no": "12",
+   "player": "Sandro Tonali",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Revolutionary",
+   "card_no": "13",
+   "player": "Scott McTominay",
+   "team": "Scotland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Revolutionary",
+   "card_no": "14",
+   "player": "Leandro Trossard",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Revolutionary",
+   "card_no": "15",
+   "player": "Bruno Fernandes",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Revolutionary",
+   "card_no": "16",
+   "player": "Deniz Undav",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Revolutionary",
+   "card_no": "17",
+   "player": "Alexander Isak",
+   "team": "Sweden",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Revolutionary",
+   "card_no": "18",
+   "player": "Jules Kounde",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Revolutionary",
+   "card_no": "19",
+   "player": "Christos Tzolis",
+   "team": "Greece",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Revolutionary",
+   "card_no": "20",
+   "player": "Paolo Maldini",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Revolutionary",
+   "card_no": "21",
+   "player": "Fabio Cannavaro",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Revolutionary",
+   "card_no": "22",
+   "player": "Michael Ballack",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Revolutionary",
+   "card_no": "23",
+   "player": "Frank Lampard",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Revolutionary",
+   "card_no": "24",
+   "player": "Zinedine Zidane",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Revolutionary",
+   "card_no": "25",
+   "player": "Konstantinos Karetsas",
+   "team": "Greece",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Shockwave",
+   "card_no": "1",
+   "player": "Hakan Calhanoglu",
+   "team": "Turkiye",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Shockwave",
+   "card_no": "2",
+   "player": "Ollie Watkins",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Shockwave",
+   "card_no": "3",
+   "player": "Mika Godts",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Shockwave",
+   "card_no": "4",
+   "player": "Kristoffer Ajer",
+   "team": "Norway",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Shockwave",
+   "card_no": "5",
+   "player": "Chiedozie Ogbene",
+   "team": "Republic of Ireland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Shockwave",
+   "card_no": "6",
+   "player": "Maghnes Akliouche",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Shockwave",
+   "card_no": "7",
+   "player": "Sandro Tonali",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Shockwave",
+   "card_no": "8",
+   "player": "Daniel Svensson",
+   "team": "Sweden",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Shockwave",
+   "card_no": "9",
+   "player": "John McGinn",
+   "team": "Scotland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Shockwave",
+   "card_no": "10",
+   "player": "Joshua Kimmich",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Shockwave",
+   "card_no": "11",
+   "player": "Vitinha",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Shockwave",
+   "card_no": "12",
+   "player": "Ladislav Krejci",
+   "team": "Czechia",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Shockwave",
+   "card_no": "13",
+   "player": "Kostas Tsimikas",
+   "team": "Greece",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Shockwave",
+   "card_no": "14",
+   "player": "Diogo Costa",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Shockwave",
+   "card_no": "15",
+   "player": "Maxim De Cuyper",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Shockwave",
+   "card_no": "16",
+   "player": "Adrien Rabiot",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Shockwave",
+   "card_no": "17",
+   "player": "Bernardo Silva",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Shockwave",
+   "card_no": "18",
+   "player": "Eberechi Eze",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Shockwave",
+   "card_no": "19",
+   "player": "Federico Dimarco",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Shockwave",
+   "card_no": "20",
+   "player": "David Raum",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Shockwave",
+   "card_no": "21",
+   "player": "Morten Hjulmand",
+   "team": "Denmark",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Shockwave",
+   "card_no": "22",
+   "player": "Andy Robertson",
+   "team": "Scotland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Shockwave",
+   "card_no": "23",
+   "player": "Kamil Grabara",
+   "team": "Poland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Shockwave",
+   "card_no": "24",
+   "player": "Joakim Maehle",
+   "team": "Denmark",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Shockwave",
+   "card_no": "25",
+   "player": "Piotr Zielinski",
+   "team": "Poland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Showstoppers",
+   "card_no": "1",
+   "player": "Kenan Yildiz",
+   "team": "Turkiye",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Showstoppers",
+   "card_no": "2",
+   "player": "Jordan Pickford",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Showstoppers",
+   "card_no": "3",
+   "player": "Jeremy Doku",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Showstoppers",
+   "card_no": "4",
+   "player": "Erling Haaland",
+   "team": "Norway",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Showstoppers",
+   "card_no": "5",
+   "player": "Caoimhin Kelleher",
+   "team": "Republic of Ireland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Showstoppers",
+   "card_no": "6",
+   "player": "Michael Olise",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Showstoppers",
+   "card_no": "7",
+   "player": "Gianluigi Donnarumma",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Showstoppers",
+   "card_no": "8",
+   "player": "Alexander Isak",
+   "team": "Sweden",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Showstoppers",
+   "card_no": "9",
+   "player": "Scott McTominay",
+   "team": "Scotland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Showstoppers",
+   "card_no": "10",
+   "player": "Florian Wirtz",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Showstoppers",
+   "card_no": "11",
+   "player": "Bruno Fernandes",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Showstoppers",
+   "card_no": "12",
+   "player": "Lukas Cerv",
+   "team": "Czechia",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Showstoppers",
+   "card_no": "13",
+   "player": "Christos Tzolis",
+   "team": "Greece",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Showstoppers",
+   "card_no": "14",
+   "player": "Riccardo Calafiori",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Showstoppers",
+   "card_no": "15",
+   "player": "Youri Tielemans",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Showstoppers",
+   "card_no": "16",
+   "player": "Cristiano Ronaldo",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Showstoppers",
+   "card_no": "17",
+   "player": "Leandro Trossard",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Showstoppers",
+   "card_no": "18",
+   "player": "Joao Neves",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Showstoppers",
+   "card_no": "19",
+   "player": "Assan Ouedraogo",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Showstoppers",
+   "card_no": "20",
+   "player": "Mike Maignan",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Showstoppers",
+   "card_no": "21",
+   "player": "Dan Burn",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Showstoppers",
+   "card_no": "22",
+   "player": "Jakub Kaminski",
+   "team": "Poland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Showstoppers",
+   "card_no": "23",
+   "player": "Karol Swiderski",
+   "team": "Poland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Showstoppers",
+   "card_no": "24",
+   "player": "Patrick Dorgu",
+   "team": "Denmark",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Showstoppers",
+   "card_no": "25",
+   "player": "Ferdi Kadioglu",
+   "team": "Turkiye",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Star Factor",
+   "card_no": "1",
+   "player": "Michael Olise",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Star Factor",
+   "card_no": "2",
+   "player": "Thibaut Courtois",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Star Factor",
+   "card_no": "3",
+   "player": "Viktor Gyokeres",
+   "team": "Sweden",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Star Factor",
+   "card_no": "4",
+   "player": "Mike Maignan",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Star Factor",
+   "card_no": "5",
+   "player": "Lennart Karl",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Star Factor",
+   "card_no": "6",
+   "player": "Nicolo Barella",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Star Factor",
+   "card_no": "7",
+   "player": "Kai Havertz",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Star Factor",
+   "card_no": "8",
+   "player": "Erling Haaland",
+   "team": "Norway",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Star Factor",
+   "card_no": "9",
+   "player": "Harry Kane",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Star Factor",
+   "card_no": "10",
+   "player": "Cristiano Ronaldo",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Star Factor",
+   "card_no": "11",
+   "player": "Jeremy Doku",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Star Factor",
+   "card_no": "12",
+   "player": "Alessandro Bastoni",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Star Factor",
+   "card_no": "13",
+   "player": "Kylian Mbappe",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Star Factor",
+   "card_no": "14",
+   "player": "Jude Bellingham",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Star Factor",
+   "card_no": "15",
+   "player": "Florian Wirtz",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Star Factor",
+   "card_no": "16",
+   "player": "Vitinha",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Star Factor",
+   "card_no": "17",
+   "player": "William Saliba",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Star Factor",
+   "card_no": "18",
+   "player": "Kenan Yildiz",
+   "team": "Turkiye",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Star Factor",
+   "card_no": "19",
+   "player": "Bukayo Saka",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Star Factor",
+   "card_no": "20",
+   "player": "Thierry Henry",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Star Factor",
+   "card_no": "21",
+   "player": "Manuel Neuer",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Star Factor",
+   "card_no": "22",
+   "player": "Zlatan Ibrahimovic",
+   "team": "Sweden",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Star Factor",
+   "card_no": "23",
+   "player": "Wayne Rooney",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Star Factor",
+   "card_no": "24",
+   "player": "Myles Lewis-Skelly",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Star Factor",
+   "card_no": "25",
+   "player": "Robert Lewandowski",
+   "team": "Poland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Supernova",
+   "card_no": "1",
+   "player": "Arda Guler",
+   "team": "Turkiye",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Supernova",
+   "card_no": "2",
+   "player": "Declan Rice",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Supernova",
+   "card_no": "3",
+   "player": "Youri Tielemans",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Supernova",
+   "card_no": "4",
+   "player": "Martin Odegaard",
+   "team": "Norway",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Supernova",
+   "card_no": "5",
+   "player": "Jake O’Brien",
+   "team": "Republic of Ireland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Supernova",
+   "card_no": "6",
+   "player": "Manu Kone",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Supernova",
+   "card_no": "7",
+   "player": "Manuel Locatelli",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Supernova",
+   "card_no": "8",
+   "player": "Anthony Elanga",
+   "team": "Sweden",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Supernova",
+   "card_no": "9",
+   "player": "Ryan Christie",
+   "team": "Scotland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Supernova",
+   "card_no": "10",
+   "player": "Pascal Gross",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Supernova",
+   "card_no": "11",
+   "player": "Joao Neves",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Supernova",
+   "card_no": "12",
+   "player": "Matej Kovar",
+   "team": "Czechia",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Supernova",
+   "card_no": "13",
+   "player": "Anastasios Douvikas",
+   "team": "Greece",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Supernova",
+   "card_no": "14",
+   "player": "Morgan Rogers",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Supernova",
+   "card_no": "15",
+   "player": "Dayot Upamecano",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Supernova",
+   "card_no": "16",
+   "player": "Djed Spence",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Supernova",
+   "card_no": "17",
+   "player": "Thibaut Courtois",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Supernova",
+   "card_no": "18",
+   "player": "Leroy Sane",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Supernova",
+   "card_no": "19",
+   "player": "Marcus Thuram",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Supernova",
+   "card_no": "20",
+   "player": "Nuno Mendes",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Supernova",
+   "card_no": "21",
+   "player": "Malick Thiaw",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Supernova",
+   "card_no": "22",
+   "player": "Pio Esposito",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Supernova",
+   "card_no": "23",
+   "player": "Nicola Zalewski",
+   "team": "Poland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Supernova",
+   "card_no": "24",
+   "player": "Victor Froholdt",
+   "team": "Denmark",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Supernova",
+   "card_no": "25",
+   "player": "Christos Tzolis",
+   "team": "Greece",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Vortex",
+   "card_no": "1",
+   "player": "Arda Guler",
+   "team": "Turkiye",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Vortex",
+   "card_no": "2",
+   "player": "Bukayo Saka",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Vortex",
+   "card_no": "3",
+   "player": "Charles De Ketelaere",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Vortex",
+   "card_no": "4",
+   "player": "Martin Odegaard",
+   "team": "Norway",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Vortex",
+   "card_no": "5",
+   "player": "Jason Knight",
+   "team": "Republic of Ireland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Vortex",
+   "card_no": "6",
+   "player": "Aurelien Tchouameni",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Vortex",
+   "card_no": "7",
+   "player": "Nicolo Barella",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Vortex",
+   "card_no": "8",
+   "player": "Viktor Gyokeres",
+   "team": "Sweden",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Vortex",
+   "card_no": "9",
+   "player": "Kieran Tierney",
+   "team": "Scotland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Vortex",
+   "card_no": "10",
+   "player": "Felix Nmecha",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Vortex",
+   "card_no": "11",
+   "player": "Rafael Leao",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Vortex",
+   "card_no": "12",
+   "player": "Vladimir Coufal",
+   "team": "Czechia",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Vortex",
+   "card_no": "13",
+   "player": "Giannis Konstantelias",
+   "team": "Greece",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Vortex",
+   "card_no": "14",
+   "player": "Nadiem Amiri",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Vortex",
+   "card_no": "15",
+   "player": "Kevin De Bruyne",
+   "team": "Belgium",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Vortex",
+   "card_no": "16",
+   "player": "Lucas Digne",
+   "team": "France",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Vortex",
+   "card_no": "17",
+   "player": "Sandro Tonali",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Vortex",
+   "card_no": "18",
+   "player": "Elliot Anderson",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Vortex",
+   "card_no": "19",
+   "player": "Angelo Stiller",
+   "team": "Germany",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Vortex",
+   "card_no": "20",
+   "player": "Jarell Quansah",
+   "team": "England",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Vortex",
+   "card_no": "21",
+   "player": "Alessandro Bastoni",
+   "team": "Italy",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Vortex",
+   "card_no": "22",
+   "player": "Vitinha",
+   "team": "Portugal",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Vortex",
+   "card_no": "23",
+   "player": "Robert Lewandowski",
+   "team": "Poland",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Vortex",
+   "card_no": "24",
+   "player": "William Osula",
+   "team": "Denmark",
+   "tag": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "section": "Insert",
+   "subset": "Vortex",
+   "card_no": "25",
+   "player": "Nathan Collins",
+   "team": "Republic of Ireland",
+   "tag": ""
+  }
+ ],
+ "parallels": [
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Base",
+   "applies_to_subset": "Base",
+   "parallel_name": "Astro",
+   "serial_no": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Base",
+   "applies_to_subset": "Base",
+   "parallel_name": "Galactic",
+   "serial_no": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Base",
+   "applies_to_subset": "Base",
+   "parallel_name": "Groove",
+   "serial_no": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Base",
+   "applies_to_subset": "Base",
+   "parallel_name": "Fractal",
+   "serial_no": "/99"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Base",
+   "applies_to_subset": "Base",
+   "parallel_name": "Lightning",
+   "serial_no": "/75"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Base",
+   "applies_to_subset": "Base",
+   "parallel_name": "Neutron",
+   "serial_no": "/60"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Base",
+   "applies_to_subset": "Base",
+   "parallel_name": "Cosmic",
+   "serial_no": "/49"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Base",
+   "applies_to_subset": "Base",
+   "parallel_name": "Sunburst",
+   "serial_no": "/25"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Base",
+   "applies_to_subset": "Base",
+   "parallel_name": "Cubic",
+   "serial_no": "/10"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Base",
+   "applies_to_subset": "Base",
+   "parallel_name": "Lava",
+   "serial_no": "/5"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Base",
+   "applies_to_subset": "Base",
+   "parallel_name": "Kaleido",
+   "serial_no": "/1"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Autograph",
+   "applies_to_subset": "Goal Line Signatures",
+   "parallel_name": "Galactic",
+   "serial_no": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Autograph",
+   "applies_to_subset": "Goal Line Signatures",
+   "parallel_name": "Cosmic",
+   "serial_no": "/49"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Autograph",
+   "applies_to_subset": "Goal Line Signatures",
+   "parallel_name": "Sunburst",
+   "serial_no": "/25"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Autograph",
+   "applies_to_subset": "Goal Line Signatures",
+   "parallel_name": "Kaleido",
+   "serial_no": "/1"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Autograph",
+   "applies_to_subset": "Revolution Signatures",
+   "parallel_name": "Galactic",
+   "serial_no": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Autograph",
+   "applies_to_subset": "Revolution Signatures",
+   "parallel_name": "Cosmic",
+   "serial_no": "/49"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Autograph",
+   "applies_to_subset": "Revolution Signatures",
+   "parallel_name": "Sunburst",
+   "serial_no": "/25"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Autograph",
+   "applies_to_subset": "Revolution Signatures",
+   "parallel_name": "Kaleido",
+   "serial_no": "/1"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "Goal",
+   "parallel_name": "Galactic",
+   "serial_no": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "Goal",
+   "parallel_name": "Cosmic",
+   "serial_no": "/49"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "Goal",
+   "parallel_name": "Sunburst",
+   "serial_no": "/25"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "Goal",
+   "parallel_name": "Kaleido",
+   "serial_no": "/1"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "New Wave",
+   "parallel_name": "Galactic",
+   "serial_no": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "New Wave",
+   "parallel_name": "Cosmic",
+   "serial_no": "/49"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "New Wave",
+   "parallel_name": "Sunburst",
+   "serial_no": "/25"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "New Wave",
+   "parallel_name": "Kaleido",
+   "serial_no": "/1"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "Pitch Legacy",
+   "parallel_name": "Galactic",
+   "serial_no": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "Pitch Legacy",
+   "parallel_name": "Cosmic",
+   "serial_no": "/49"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "Pitch Legacy",
+   "parallel_name": "Sunburst",
+   "serial_no": "/25"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "Pitch Legacy",
+   "parallel_name": "Kaleido",
+   "serial_no": "/1"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "Prime Time",
+   "parallel_name": "Galactic",
+   "serial_no": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "Prime Time",
+   "parallel_name": "Cosmic",
+   "serial_no": "/49"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "Prime Time",
+   "parallel_name": "Sunburst",
+   "serial_no": "/25"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "Prime Time",
+   "parallel_name": "Kaleido",
+   "serial_no": "/1"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "Shockwave",
+   "parallel_name": "Galactic",
+   "serial_no": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "Shockwave",
+   "parallel_name": "Cosmic",
+   "serial_no": "/49"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "Shockwave",
+   "parallel_name": "Sunburst",
+   "serial_no": "/25"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "Shockwave",
+   "parallel_name": "Kaleido",
+   "serial_no": "/1"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "Showstoppers",
+   "parallel_name": "Galactic",
+   "serial_no": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "Showstoppers",
+   "parallel_name": "Cosmic",
+   "serial_no": "/49"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "Showstoppers",
+   "parallel_name": "Sunburst",
+   "serial_no": "/25"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "Showstoppers",
+   "parallel_name": "Kaleido",
+   "serial_no": "/1"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "Supernova",
+   "parallel_name": "Galactic",
+   "serial_no": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "Supernova",
+   "parallel_name": "Cosmic",
+   "serial_no": "/49"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "Supernova",
+   "parallel_name": "Sunburst",
+   "serial_no": "/25"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "Supernova",
+   "parallel_name": "Kaleido",
+   "serial_no": "/1"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "Vortex",
+   "parallel_name": "Galactic",
+   "serial_no": ""
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "Vortex",
+   "parallel_name": "Cosmic",
+   "serial_no": "/49"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "Vortex",
+   "parallel_name": "Sunburst",
+   "serial_no": "/25"
+  },
+  {
+   "code": "2026_panini_revolution_europe_edition_soccer",
+   "sport": "soccer",
+   "applies_to_section": "Insert",
+   "applies_to_subset": "Vortex",
+   "parallel_name": "Kaleido",
+   "serial_no": "/1"
+  }
+ ],
+ "source_provenance": {
+  "authority": "Owner-supplied Panini checklist",
+  "source": "CLs.docx (owner, 2026-12-11)",
+  "document_sha256": "af069ffa01057ce95c7fb13621947b47ee7fbf952a0442352f02bd665f8c0046",
+  "url": "https://library.chasingmajors.com/sha256/af069ffa01057ce95c7fb13621947b47ee7fbf952a0442352f02bd665f8c0046.docx",
+  "withheld_source_records": 0,
+  "scope": "card lines as listed by Panini; exact serials only (ranges like \"/49 or less\" left blank); no print-run estimates"
+ }
+}
