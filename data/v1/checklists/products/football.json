@@ -58,7 +58,8 @@
     "football-reviewed-2024-topps-now-rookie-campaign-quarterbacks-football.json",
     "football-product-2026-panini-obsidian-football.json",
     "football-product-2026-topps-holiday-football.json",
-    "football-product-2026-bowman-sapphire-football-football-checklist.json"
+    "football-product-2026-bowman-sapphire-football-football-checklist.json",
+    "football-reviewed-2026-panini-absolute-football.json"
   ],
   "product_map": {
     "2024-bowman-university-best-football": "football-reviewed-2024-bowman-university-best-football.json",
@@ -205,6 +206,7 @@
     "2024-panini-luminance-football": "football-reviewed-2024-panini-luminance-football.json",
     "2026_panini_obsidian_football": "football-product-2026-panini-obsidian-football.json",
     "2026_topps_holiday_football": "football-product-2026-topps-holiday-football.json",
-    "2026_bowman_sapphire_football_football_checklist": "football-product-2026-bowman-sapphire-football-football-checklist.json"
+    "2026_bowman_sapphire_football_football_checklist": "football-product-2026-bowman-sapphire-football-football-checklist.json",
+    "2026_panini_absolute_football": "football-reviewed-2026-panini-absolute-football.json"
   }
 }
