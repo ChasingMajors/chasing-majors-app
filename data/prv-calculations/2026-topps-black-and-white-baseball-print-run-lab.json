@@ -1,0 +1,642 @@
+{
+ "schema_version": 4,
+ "code": "2026_topps_black_and_white_baseball",
+ "meta": {
+  "code": "2026_topps_black_and_white_baseball",
+  "displayName": "2026 Topps Black and White Baseball",
+  "keywords": "2026 Topps Black and White Baseball",
+  "year": "2026",
+  "manufacturer": "Topps",
+  "product": "Black and White",
+  "sport": "baseball"
+ },
+ "sources": {
+  "estimate_url": "https://sentinel.chasingmajors.com/print-run-lab/?project=prl_3879a844",
+  "reviewed_date": "2026-12-13"
+ },
+ "method": {
+  "name": "print_run_lab_estimates_v1",
+  "calibration": "Print Run Lab weighted-median fit of 2 Topps pack formats to numbered anchors. Only rows passing the leave-one-anchor-out stability rule (per-card change <= 5% in every refit) are published. Provisional; not manufacturer-confirmed. Serial-numbered parallels are published as serial limits, not estimates."
+ },
+ "lab_provenance": {
+  "status": "published",
+  "project_id": "prl_3879a844-74b2-4639-871f-afdc5500bcba",
+  "revision_id": "20ea4fba-9e02-4f04-8915-255bc23e6aea",
+  "note": "project_id and revision_id are filled after the owner publishes this project in Print Run Lab.",
+  "model_version": "weighted-median-v1",
+  "engine_sha256": "6cdac98700c0f07d479532729a9515fe4e59f157e237570bd628c731aece3709",
+  "corrected_project": {
+   "file": "artifact.json",
+   "sha256": null
+  },
+  "formats": [
+   "Hobby",
+   "Mega Box"
+  ],
+  "stability_rule": {
+   "name": "leave-one-anchor-out stability",
+   "max_relative_change": 0.05,
+   "anchors_tested": 31,
+   "invalid_refits": [],
+   "relic_handling": "hold"
+  },
+  "counts": {
+   "rows": 51,
+   "published": 43,
+   "held": 8,
+   "held_by_reason": {
+    "subset not in the CV checklist for this product": 8
+   },
+   "relic_rows_held": 0
+  },
+  "families_not_in_cv": [],
+  "card_accounting": {
+   "version": "card-accounting/1",
+   "baseRowId": null,
+   "baseFamilyId": "f0",
+   "baseFamilyName": "BASE CARDS:",
+   "baseSetSize": 120,
+   "perBaseCardOdds": null,
+   "status": "uncalibrated_packs",
+   "methodUsed": "experimental-fit",
+   "validated": false,
+   "validatedAt": null,
+   "non_base_rows": 0
+  },
+  "source_documents": {
+   "odds_pdf": "2026 Topps Black and White Baseball Odds.pdf",
+   "checklist_pdf": "2026 Topps Black and White Baseball Checklist.pdf"
+  },
+  "excluded": {
+   "published (was held): serial": 7,
+   "published (was held): provisional estimate": 1
+  },
+  "serial_policy": "Serials published only when entered by the owner in Print Run Lab or listed in CV; color-ladder and SuperFractor assumptions are not published."
+ },
+ "records": [
+  {
+   "id": "o0",
+   "kind": "estimate",
+   "category": "Base",
+   "name": "BASE CARDS",
+   "subjects": 120,
+   "estimate": 188.7286752798683,
+   "serial_limit": null,
+   "parallel": "Film Strip Parallel",
+   "page": 1
+  },
+  {
+   "id": "o1",
+   "kind": "serial",
+   "category": "Base",
+   "name": "BASE CARDS",
+   "subjects": 120,
+   "serial_limit": 99,
+   "parallel": "Green",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o2",
+   "kind": "serial",
+   "category": "Base",
+   "name": "BASE CARDS",
+   "subjects": 120,
+   "serial_limit": 75,
+   "parallel": "Yellow",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o3",
+   "kind": "estimate",
+   "category": "Base",
+   "name": "BASE CARDS",
+   "subjects": 120,
+   "estimate": 74.43879339035287,
+   "serial_limit": null,
+   "parallel": "Negative",
+   "page": 1
+  },
+  {
+   "id": "o4",
+   "kind": "serial",
+   "category": "Base",
+   "name": "BASE CARDS",
+   "subjects": 120,
+   "serial_limit": 50,
+   "parallel": "Blue",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o5",
+   "kind": "serial",
+   "category": "Base",
+   "name": "BASE CARDS",
+   "subjects": 120,
+   "serial_limit": 25,
+   "parallel": "Purple",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o6",
+   "kind": "serial",
+   "category": "Base",
+   "name": "BASE CARDS",
+   "subjects": 120,
+   "serial_limit": 10,
+   "parallel": "Red",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o7",
+   "kind": "serial",
+   "category": "Base",
+   "name": "BASE CARDS",
+   "subjects": 120,
+   "serial_limit": 5,
+   "parallel": "Orange",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o8",
+   "kind": "serial",
+   "category": "Base",
+   "name": "BASE CARDS",
+   "subjects": 120,
+   "serial_limit": 1,
+   "parallel": "Full Color",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o9",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "DEVELOPMENTAL",
+   "subjects": 30,
+   "estimate": 1244.3272979207518,
+   "serial_limit": null,
+   "parallel": "",
+   "page": 1
+  },
+  {
+   "id": "o10",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "DEPTH OF FIELD",
+   "subjects": 20,
+   "estimate": 388.39648339861503,
+   "serial_limit": null,
+   "parallel": "",
+   "page": 1
+  },
+  {
+   "id": "o11",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "FRAME RATE",
+   "subjects": 10,
+   "estimate": 2509.100202330156,
+   "serial_limit": null,
+   "parallel": "",
+   "page": 1
+  },
+  {
+   "id": "o12",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "SHUTTER SPEED",
+   "subjects": 15,
+   "estimate": 1669.9580465248118,
+   "serial_limit": null,
+   "parallel": "",
+   "page": 1
+  },
+  {
+   "id": "o13",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "DEVELOPMENTAL",
+   "subjects": 30,
+   "serial_limit": 25,
+   "parallel": "Purple",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o14",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "DEPTH OF FIELD",
+   "subjects": 20,
+   "serial_limit": 25,
+   "parallel": "Purple",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o15",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "FRAME RATE",
+   "subjects": 10,
+   "serial_limit": 25,
+   "parallel": "Purple",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o16",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "SHUTTER SPEED",
+   "subjects": 15,
+   "serial_limit": 25,
+   "parallel": "Purple",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o17",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "DEVELOPMENTAL",
+   "subjects": 30,
+   "serial_limit": 10,
+   "parallel": "Red",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o18",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "DEPTH OF FIELD",
+   "subjects": 20,
+   "serial_limit": 10,
+   "parallel": "Red",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o19",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "FRAME RATE",
+   "subjects": 10,
+   "serial_limit": 10,
+   "parallel": "Red",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o20",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "SHUTTER SPEED",
+   "subjects": 15,
+   "serial_limit": 10,
+   "parallel": "Red",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o21",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "DEVELOPMENTAL",
+   "subjects": 30,
+   "serial_limit": 5,
+   "parallel": "Orange",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o22",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "DEPTH OF FIELD",
+   "subjects": 20,
+   "serial_limit": 5,
+   "parallel": "Orange",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o23",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "FRAME RATE",
+   "subjects": 10,
+   "serial_limit": 5,
+   "parallel": "Orange",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o24",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "SHUTTER SPEED",
+   "subjects": 15,
+   "serial_limit": 5,
+   "parallel": "Orange",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o25",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "DEVELOPMENTAL",
+   "subjects": 30,
+   "serial_limit": 1,
+   "parallel": "Full Color",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o26",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "DEPTH OF FIELD",
+   "subjects": 20,
+   "serial_limit": 1,
+   "parallel": "Full Color",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o27",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "FRAME RATE",
+   "subjects": 10,
+   "serial_limit": 1,
+   "parallel": "Full Color",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o28",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "SHUTTER SPEED",
+   "subjects": 15,
+   "serial_limit": 1,
+   "parallel": "Full Color",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o29",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "PRIZED PORTRAITS",
+   "subjects": 10,
+   "estimate": 165.16767156308683,
+   "serial_limit": null,
+   "parallel": "Silver Framed Boarder",
+   "page": 1
+  },
+  {
+   "id": "o30",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "PRIZED PORTRAITS",
+   "subjects": 10,
+   "serial_limit": 25,
+   "parallel": "Gold Framed Boarder",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o31",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "PRIZED PORTRAITS",
+   "subjects": 10,
+   "serial_limit": 1,
+   "parallel": "Gold Framed Boarder Full Color",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o32",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "GOLDEN HOUR",
+   "subjects": 15,
+   "serial_limit": 50,
+   "parallel": "",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o33",
+   "kind": "estimate",
+   "category": "Base",
+   "name": "SHORTPRINT IMAGE VARIATIONS",
+   "subjects": 20,
+   "estimate": 407.73378242654474,
+   "serial_limit": null,
+   "parallel": "Image Variation Short Prints",
+   "page": 1
+  },
+  {
+   "id": "o34",
+   "kind": "estimate",
+   "category": "Base",
+   "name": "SUPER SHORTPRINT IMAGE VARIATION",
+   "subjects": 10,
+   "estimate": 124.79901578151832,
+   "serial_limit": null,
+   "parallel": "Image Variation Super Short Prints",
+   "page": 1
+  },
+  {
+   "id": "o43",
+   "kind": "estimate",
+   "category": "Autograph",
+   "name": "ON-CARD AUTOGRAPHS",
+   "subjects": 10,
+   "estimate": 5.224986319500441,
+   "serial_limit": null,
+   "parallel": "On Card Autographs",
+   "page": 1
+  },
+  {
+   "id": "o44",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "ON-CARD AUTOGRAPHS",
+   "subjects": 10,
+   "serial_limit": 1,
+   "parallel": "On Card Autographs Full Color",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o45",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "VINTAGE VANTAGE (MEGA BOX EXCLUSIVE)",
+   "subjects": 10,
+   "estimate": 754.9147011194732,
+   "serial_limit": null,
+   "parallel": "Vintage Vantage",
+   "page": 1
+  },
+  {
+   "id": "o46",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "VINTAGE VANTAGE (MEGA BOX EXCLUSIVE)",
+   "subjects": 10,
+   "serial_limit": 25,
+   "parallel": "Vintage Vantage Orange",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o47",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "VINTAGE VANTAGE (MEGA BOX EXCLUSIVE)",
+   "subjects": 10,
+   "serial_limit": 10,
+   "parallel": "Vintage Vantage Black",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o48",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "VINTAGE VANTAGE (MEGA BOX EXCLUSIVE)",
+   "subjects": 10,
+   "serial_limit": 5,
+   "parallel": "Vintage Vantage Red",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o49",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "VINTAGE VANTAGE (MEGA BOX EXCLUSIVE)",
+   "subjects": 10,
+   "serial_limit": 1,
+   "parallel": "Vintage Vantage Full Color",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o50",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "FLASHPOINT",
+   "subjects": 5,
+   "estimate": 20.263104840167912,
+   "serial_limit": null,
+   "parallel": "",
+   "page": 2
+  },
+  {
+   "id": "o35",
+   "category": "Autograph",
+   "name": "Base Sticker Autographs ",
+   "subjects": 70,
+   "parallel": "Autographs Green",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 99,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o36",
+   "category": "Autograph",
+   "name": "Base Sticker Autographs ",
+   "subjects": 70,
+   "parallel": "Autographs Yellow",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 75,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o37",
+   "category": "Autograph",
+   "name": "Base Sticker Autographs ",
+   "subjects": 70,
+   "parallel": "Autographs Negative",
+   "page": 1,
+   "kind": "estimate",
+   "estimate": 29.93122420818862,
+   "serial_limit": null,
+   "stable": false,
+   "max_change_pct": 0.6,
+   "worst_anchor": "FRAME RATE FULL COLOR"
+  },
+  {
+   "id": "o38",
+   "category": "Autograph",
+   "name": "Base Sticker Autographs ",
+   "subjects": 70,
+   "parallel": "Autographs Blue",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 50,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o39",
+   "category": "Autograph",
+   "name": "Base Sticker Autographs ",
+   "subjects": 70,
+   "parallel": "Autographs Purple",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 25,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o40",
+   "category": "Autograph",
+   "name": "Base Sticker Autographs ",
+   "subjects": 70,
+   "parallel": "Autographs Red",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 10,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o41",
+   "category": "Autograph",
+   "name": "Base Sticker Autographs ",
+   "subjects": 70,
+   "parallel": "Autographs Orange",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 5,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o42",
+   "category": "Autograph",
+   "name": "Base Sticker Autographs ",
+   "subjects": 70,
+   "parallel": "Autographs Full Color",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  }
+ ]
+}
