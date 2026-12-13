@@ -1,0 +1,293 @@
+{
+ "schema_version": 4,
+ "code": "2026_bowman_sapphire_baseball",
+ "meta": {
+  "code": "2026_bowman_sapphire_baseball",
+  "displayName": "2026 Bowman Sapphire Baseball",
+  "keywords": "2026 Bowman Sapphire Baseball, 2026 Bowman Sapphire Baseball checklist, 2026 Bowman Sapphire Baseball cards, 2026 Bowman Sapphire Baseball parallels, 2026 Bowman Sapphire Baseball autographs, Bowman Sapphire baseball, Sapphire baseball checklist",
+  "year": "2026",
+  "manufacturer": "Bowman",
+  "product": "Sapphire",
+  "sport": "baseball"
+ },
+ "sources": {
+  "estimate_url": "https://sentinel.chasingmajors.com/print-run-lab/?project=prl_bc7a73c3",
+  "reviewed_date": "2026-12-12"
+ },
+ "method": {
+  "name": "print_run_lab_estimates_v1",
+  "calibration": "Print Run Lab weighted-median fit of 1 Topps pack formats to numbered anchors. Only rows passing the leave-one-anchor-out stability rule (per-card change <= 5% in every refit) are published. Provisional; not manufacturer-confirmed. Serial-numbered parallels are published as serial limits, not estimates."
+ },
+ "lab_provenance": {
+  "status": "published",
+  "project_id": "prl_bc7a73c3-78f7-467c-9fad-2b42cb0aefac",
+  "revision_id": "b119d56c-795d-4937-a384-dc7af09ab214",
+  "note": "project_id and revision_id are filled after the owner publishes this project in Print Run Lab.",
+  "model_version": "weighted-median-v1",
+  "engine_sha256": "6cdac98700c0f07d479532729a9515fe4e59f157e237570bd628c731aece3709",
+  "corrected_project": {
+   "file": "artifact.json",
+   "sha256": null
+  },
+  "formats": [
+   "Hobby"
+  ],
+  "stability_rule": {
+   "name": "leave-one-anchor-out stability",
+   "max_relative_change": 0.05,
+   "anchors_tested": 9,
+   "invalid_refits": [],
+   "relic_handling": "hold"
+  },
+  "counts": {
+   "rows": 19,
+   "published": 4,
+   "held": 15,
+   "held_by_reason": {
+    "subset not in the CV checklist for this product": 15
+   },
+   "relic_rows_held": 0
+  },
+  "families_not_in_cv": [],
+  "card_accounting": {
+   "version": "card-accounting/1",
+   "baseRowId": null,
+   "baseFamilyId": null,
+   "baseFamilyName": null,
+   "baseSetSize": null,
+   "perBaseCardOdds": null,
+   "status": "no_base_set",
+   "validated": false,
+   "validatedAt": null,
+   "non_base_rows": 0
+  },
+  "source_documents": {
+   "odds_pdf": "2026_Bowman_Baseball_Sapphire_Odds.pdf",
+   "checklist_pdf": "2026_Bowman_Chrome_Baseball_Sapphire_Edition_Checklist.pdf"
+  },
+  "excluded": {
+   "serial assumed (color ladder / SuperFractor rule)": 1,
+   "published (was held): provisional estimate": 2,
+   "published (was held): serial": 13,
+   "published (was held): listed without print run": 1
+  },
+  "serial_policy": "Serials published only when entered by the owner in Print Run Lab or listed in CV; color-ladder and SuperFractor assumptions are not published."
+ },
+ "records": [
+  {
+   "id": "o15",
+   "kind": "estimate",
+   "category": "Autograph",
+   "name": "Sapphire Selections Auto",
+   "subjects": 9,
+   "estimate": 103.04659498207886,
+   "serial_limit": null,
+   "parallel": "",
+   "page": 1
+  },
+  {
+   "id": "o16",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Sapphire Selections Auto",
+   "subjects": 9,
+   "serial_limit": 25,
+   "parallel": "Orange Sapphire",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o17",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Sapphire Selections Auto",
+   "subjects": 9,
+   "serial_limit": 5,
+   "parallel": "Red Sapphire",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o0",
+   "category": "Insert",
+   "name": "Bowman Chrome Prospects",
+   "subjects": 150,
+   "parallel": "Chrome Prospects Sapphire",
+   "page": 1,
+   "kind": "estimate",
+   "estimate": 575.0,
+   "serial_limit": null,
+   "stable": false,
+   "max_change_pct": 2.6,
+   "worst_anchor": "CHROME PROSPECTS GREEN SAPPHIRE"
+  },
+  {
+   "id": "o1",
+   "category": "Insert",
+   "name": "Bowman Chrome Prospects",
+   "subjects": 150,
+   "parallel": "Chrome Prospects Green Sapphire",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 99,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o2",
+   "category": "Insert",
+   "name": "Bowman Chrome Prospects",
+   "subjects": 150,
+   "parallel": "Chrome Prospects Yellow Sapphire",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 75,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o3",
+   "category": "Insert",
+   "name": "Bowman Chrome Prospects",
+   "subjects": 150,
+   "parallel": "Chrome Prospects Gold Sapphire",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 50,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o4",
+   "category": "Insert",
+   "name": "Bowman Chrome Prospects",
+   "subjects": 150,
+   "parallel": "Chrome Prospects Orange Sapphire",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 25,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o5",
+   "category": "Insert",
+   "name": "Bowman Chrome Prospects",
+   "subjects": 150,
+   "parallel": "Chrome Prospects Black Sapphire",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 10,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o6",
+   "category": "Insert",
+   "name": "Bowman Chrome Prospects",
+   "subjects": 150,
+   "parallel": "Chrome Prospects Red Sapphire",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 5,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o7",
+   "category": "Insert",
+   "name": "Bowman Chrome Prospects",
+   "subjects": 150,
+   "parallel": "Chrome Prospects Padpradascha",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o8",
+   "category": "Autograph",
+   "name": "Bowman Sapphire Chrome Prospects Autographs",
+   "subjects": 31,
+   "parallel": "",
+   "page": 1,
+   "kind": "estimate",
+   "estimate": 185.48387096774192,
+   "serial_limit": null,
+   "stable": false,
+   "max_change_pct": 2.6,
+   "worst_anchor": "CHROME PROSPECTS GREEN SAPPHIRE"
+  },
+  {
+   "id": "o9",
+   "category": "Autograph",
+   "name": "Bowman Sapphire Chrome Prospects Autographs",
+   "subjects": 31,
+   "parallel": "Green Sapphire",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 99,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o10",
+   "category": "Autograph",
+   "name": "Bowman Sapphire Chrome Prospects Autographs",
+   "subjects": 31,
+   "parallel": "Gold Sapphire",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 50,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o11",
+   "category": "Autograph",
+   "name": "Bowman Sapphire Chrome Prospects Autographs",
+   "subjects": 31,
+   "parallel": "Orange Sapphire",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 25,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o12",
+   "category": "Autograph",
+   "name": "Bowman Sapphire Chrome Prospects Autographs",
+   "subjects": 31,
+   "parallel": "Black Sapphire",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 10,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o13",
+   "category": "Autograph",
+   "name": "Bowman Sapphire Chrome Prospects Autographs",
+   "subjects": 31,
+   "parallel": "Red Sapphire",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 5,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o14",
+   "category": "Autograph",
+   "name": "Bowman Sapphire Chrome Prospects Autographs",
+   "subjects": 31,
+   "parallel": "Papradascha Sapphire",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o18",
+   "kind": "listed",
+   "category": "Autograph",
+   "name": "Sapphire Selections Auto",
+   "subjects": 9,
+   "serial_limit": null,
+   "parallel": "Superfractor",
+   "page": 1,
+   "listed_reason": "the serial on this row is only assumed"
+  }
+ ]
+}
