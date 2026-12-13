@@ -52,7 +52,7 @@ test('2023 Bowman Sapphire records the gate override with its justification',()=
 
 test('gate parameters default to today (20, 3) and leave non-overriding files unchanged',()=>{
  // A file that relaxes nothing produces no gate_override block.
- const bowman2026=require('../data/prv-calculations/bowman-2026.json');
+ const bowman2026=require('./fixtures/bowman-sapphire-2026-odds-input.json');
  const p=calculate(bowman2026);
  assert.equal(p.calculation_provenance.gate_override,undefined);
 });
