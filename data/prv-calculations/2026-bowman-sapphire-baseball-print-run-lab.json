@@ -12,7 +12,7 @@
  },
  "sources": {
   "estimate_url": "https://sentinel.chasingmajors.com/print-run-lab/?project=prl_bc7a73c3",
-  "reviewed_date": "2026-12-12"
+  "reviewed_date": "2026-12-13"
  },
  "method": {
   "name": "print_run_lab_estimates_v1",
@@ -21,7 +21,7 @@
  "lab_provenance": {
   "status": "published",
   "project_id": "prl_bc7a73c3-78f7-467c-9fad-2b42cb0aefac",
-  "revision_id": "b119d56c-795d-4937-a384-dc7af09ab214",
+  "revision_id": "9534d3df-ce64-4d4a-a016-17eb5eb1087b",
   "note": "project_id and revision_id are filled after the owner publishes this project in Print Run Lab.",
   "model_version": "weighted-median-v1",
   "engine_sha256": "6cdac98700c0f07d479532729a9515fe4e59f157e237570bd628c731aece3709",
@@ -80,7 +80,7 @@
    "category": "Autograph",
    "name": "Sapphire Selections Auto",
    "subjects": 9,
-   "estimate": 103.04659498207886,
+   "estimate": 103.08243727598568,
    "serial_limit": null,
    "parallel": "",
    "page": 1
@@ -115,11 +115,11 @@
    "parallel": "Chrome Prospects Sapphire",
    "page": 1,
    "kind": "estimate",
-   "estimate": 575.0,
+   "estimate": 575.2,
    "serial_limit": null,
    "stable": false,
-   "max_change_pct": 2.6,
-   "worst_anchor": "CHROME PROSPECTS GREEN SAPPHIRE"
+   "max_change_pct": 0,
+   "worst_anchor": null
   },
   {
    "id": "o1",
@@ -206,11 +206,11 @@
    "parallel": "",
    "page": 1,
    "kind": "estimate",
-   "estimate": 185.48387096774192,
+   "estimate": 185.5483870967742,
    "serial_limit": null,
    "stable": false,
-   "max_change_pct": 2.6,
-   "worst_anchor": "CHROME PROSPECTS GREEN SAPPHIRE"
+   "max_change_pct": 0,
+   "worst_anchor": null
   },
   {
    "id": "o9",
