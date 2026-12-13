@@ -12,7 +12,7 @@
  },
  "sources": {
   "estimate_url": "https://sentinel.chasingmajors.com/print-run-lab/?project=prl_a6bbfae1",
-  "reviewed_date": "2026-12-12"
+  "reviewed_date": "2026-12-13"
  },
  "method": {
   "name": "print_run_lab_estimates_v1",
@@ -21,7 +21,7 @@
  "lab_provenance": {
   "status": "published",
   "project_id": "prl_a6bbfae1-c5d3-454a-82be-f4db49cd149c",
-  "revision_id": "19f4dff9-38de-4583-bcfd-a9ec33f9e312",
+  "revision_id": "eca57fc0-b4b8-4927-9d1c-973953b94e06",
   "note": "project_id and revision_id are filled after the owner publishes this project in Print Run Lab.",
   "model_version": "weighted-median-v1",
   "engine_sha256": "6cdac98700c0f07d479532729a9515fe4e59f157e237570bd628c731aece3709",
@@ -40,8 +40,8 @@
    "relic_handling": "hold"
   },
   "counts": {
-   "rows": 17,
-   "published": 11,
+   "rows": 18,
+   "published": 12,
    "held": 6,
    "held_by_reason": {
     "subset not in the CV checklist for this product": 2,
@@ -50,12 +50,39 @@
    "relic_rows_held": 0
   },
   "families_not_in_cv": [],
+  "card_accounting": {
+   "version": "card-accounting/1",
+   "baseRowId": null,
+   "baseFamilyId": "f0",
+   "baseFamilyName": "BASE CARDS",
+   "baseSetSize": 300,
+   "perBaseCardOdds": null,
+   "cardsPrinted": 1797600,
+   "nonBaseCards": 425140,
+   "baseCards": 1372460,
+   "byKind": {
+    "Insert (pack odds)": 179760,
+    "Base (pack odds)": 224700,
+    "Base (numbered)": 1800,
+    "Autograph / memorabilia (numbered)": 18880
+   },
+   "notCounted": [],
+   "otherOneToOne": [
+    "BASE CARD MINI SIZED BLACK PARALLEL"
+   ],
+   "basePerPack": 6.107966177125055,
+   "status": "ok",
+   "perBaseCard": 4574.866666666667,
+   "validated": true,
+   "validatedAt": "2026-12-13",
+   "non_base_rows": 17
+  },
   "source_documents": {
    "odds_pdf": "2026_Topps_Allen_Ginter_X_Odds.pdf",
    "checklist_pdf": "2026_Topps_Allen_Ginter_X_Checklist.pdf"
   },
   "excluded": {
-   "published (was held): provisional estimate": 2
+   "published (was held): estimate (set name not in CV)": 2
   },
   "serial_policy": "Serials published only when entered by the owner in Print Run Lab or listed in CV; color-ladder and SuperFractor assumptions are not published."
  },
@@ -182,6 +209,18 @@
    "serial_source": "Print Run Lab: Manually entered numbering"
   },
   {
+   "id": "card-accounting-base",
+   "kind": "estimate",
+   "category": "Base",
+   "name": "BASE CARDS",
+   "subjects": 300,
+   "estimate": 4574.866666666667,
+   "serial_limit": null,
+   "parallel": "",
+   "page": null,
+   "basis": "card_accounting"
+  },
+  {
    "id": "o5",
    "category": "Insert",
    "name": "50 Ways To Say Hello Min",
@@ -190,10 +229,7 @@
    "page": 1,
    "kind": "estimate",
    "estimate": 321.0,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 0.1,
-   "worst_anchor": "BASE CARD MINI SIZED RED PARALLEL"
+   "serial_limit": null
   },
   {
    "id": "o6",
@@ -204,10 +240,7 @@
    "page": 1,
    "kind": "estimate",
    "estimate": 321.0,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 0.1,
-   "worst_anchor": "BASE CARD MINI SIZED RED PARALLEL"
+   "serial_limit": null
   }
  ]
 }
