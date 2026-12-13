@@ -1,0 +1,851 @@
+{
+ "schema_version": 4,
+ "code": "2026_Topps_Chrome_Black",
+ "meta": {
+  "code": "2026_Topps_Chrome_Black",
+  "displayName": "2026 Topps Chrome Black Baseball",
+  "keywords": "2026 Topps Chrome Black Baseball, 2026 Topps Chrome Black, 26 Topps Chrome Black, Topps Chrome Black Baseball, Topps Chrome Black",
+  "year": "2026",
+  "manufacturer": "Topps",
+  "product": "Chrome Black",
+  "sport": "baseball"
+ },
+ "sources": {
+  "estimate_url": "https://sentinel.chasingmajors.com/print-run-lab/?project=prl_06382bd2",
+  "reviewed_date": "2026-12-13"
+ },
+ "method": {
+  "name": "print_run_lab_estimates_v1",
+  "calibration": "Print Run Lab weighted-median fit of 1 Topps pack formats to numbered anchors. Only rows passing the leave-one-anchor-out stability rule (per-card change <= 5% in every refit) are published. Provisional; not manufacturer-confirmed. Serial-numbered parallels are published as serial limits, not estimates."
+ },
+ "lab_provenance": {
+  "status": "published",
+  "project_id": "prl_06382bd2-b453-405d-b0e1-afa970a9dcc6",
+  "revision_id": "fb2344d0-6200-4109-9ad6-cd71c30ee9d0",
+  "note": "project_id and revision_id are filled after the owner publishes this project in Print Run Lab.",
+  "model_version": "weighted-median-v1",
+  "engine_sha256": "6cdac98700c0f07d479532729a9515fe4e59f157e237570bd628c731aece3709",
+  "corrected_project": {
+   "file": "artifact.json",
+   "sha256": null
+  },
+  "formats": [
+   "Hobby"
+  ],
+  "stability_rule": {
+   "name": "leave-one-anchor-out stability",
+   "max_relative_change": 0.05,
+   "anchors_tested": 30,
+   "invalid_refits": [],
+   "relic_handling": "hold"
+  },
+  "counts": {
+   "rows": 68,
+   "published": 47,
+   "held": 21,
+   "held_by_reason": {
+    "subset not in the CV checklist for this product": 21
+   },
+   "relic_rows_held": 0
+  },
+  "families_not_in_cv": [],
+  "card_accounting": {
+   "version": "card-accounting/1",
+   "baseRowId": "o0",
+   "baseFamilyId": "f1",
+   "baseFamilyName": "BASE CARDS",
+   "baseSetSize": 200,
+   "perBaseCardOdds": 1175,
+   "cardsPrinted": 1410000,
+   "nonBaseCards": 335183.5677206918,
+   "baseCards": 1074816.4322793083,
+   "byKind": {
+    "Base (numbered)": 188800,
+    "Insert (pack odds)": 21084.139149263236,
+    "Insert (numbered)": 5190,
+    "Autograph / memorabilia (pack odds)": 33571.42857142857,
+    "Autograph / memorabilia (numbered)": 86538
+   },
+   "notCounted": [],
+   "otherOneToOne": [],
+   "basePerPack": 4.573686945869397,
+   "status": "ok",
+   "perBaseCard": 5374.082161396542,
+   "validated": false,
+   "validatedAt": null,
+   "non_base_rows": 67
+  },
+  "source_documents": {
+   "odds_pdf": "2026_Topps_Chrome_Black_Baseball_Odds (1).pdf",
+   "checklist_pdf": "2026_Topps_Chrome_Black_Baseball_Checklist_--Subject_to_Change.pdf"
+  },
+  "excluded": {
+   "serial assumed (color ladder / SuperFractor rule)": 2,
+   "published (was held): provisional estimate": 2,
+   "published (was held): serial": 17,
+   "published (was held): listed without print run": 4
+  },
+  "serial_policy": "Serials published only when entered by the owner in Print Run Lab or listed in CV; color-ladder and SuperFractor assumptions are not published."
+ },
+ "records": [
+  {
+   "id": "o0",
+   "kind": "estimate",
+   "category": "Base",
+   "name": "[Base]",
+   "subjects": 200,
+   "estimate": 1175,
+   "serial_limit": null,
+   "parallel": "",
+   "page": 1,
+   "bound": "at_least"
+  },
+  {
+   "id": "o1",
+   "kind": "serial",
+   "category": "Base",
+   "name": "[Base]",
+   "subjects": 200,
+   "serial_limit": 199,
+   "parallel": "Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_Topps_Chrome_Black"
+  },
+  {
+   "id": "o2",
+   "kind": "serial",
+   "category": "Base",
+   "name": "[Base]",
+   "subjects": 200,
+   "serial_limit": 150,
+   "parallel": "Blue Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_Topps_Chrome_Black"
+  },
+  {
+   "id": "o3",
+   "kind": "serial",
+   "category": "Base",
+   "name": "[Base]",
+   "subjects": 200,
+   "serial_limit": 99,
+   "parallel": "Green Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_Topps_Chrome_Black"
+  },
+  {
+   "id": "o4",
+   "kind": "serial",
+   "category": "Base",
+   "name": "[Base]",
+   "subjects": 200,
+   "serial_limit": 75,
+   "parallel": "Purple Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_Topps_Chrome_Black"
+  },
+  {
+   "id": "o5",
+   "kind": "serial",
+   "category": "Base",
+   "name": "[Base]",
+   "subjects": 200,
+   "serial_limit": 75,
+   "parallel": "Purple Mini-Diamond Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_Topps_Chrome_Black"
+  },
+  {
+   "id": "o6",
+   "kind": "serial",
+   "category": "Base",
+   "name": "[Base]",
+   "subjects": 200,
+   "serial_limit": 75,
+   "parallel": "Purple Wave Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_Topps_Chrome_Black"
+  },
+  {
+   "id": "o7",
+   "kind": "serial",
+   "category": "Base",
+   "name": "[Base]",
+   "subjects": 200,
+   "serial_limit": 50,
+   "parallel": "Gold Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_Topps_Chrome_Black"
+  },
+  {
+   "id": "o8",
+   "kind": "serial",
+   "category": "Base",
+   "name": "[Base]",
+   "subjects": 200,
+   "serial_limit": 50,
+   "parallel": "Gold Mini Diamond Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_Topps_Chrome_Black"
+  },
+  {
+   "id": "o9",
+   "kind": "serial",
+   "category": "Base",
+   "name": "[Base]",
+   "subjects": 200,
+   "serial_limit": 50,
+   "parallel": "Gold Wave Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_Topps_Chrome_Black"
+  },
+  {
+   "id": "o10",
+   "kind": "serial",
+   "category": "Base",
+   "name": "[Base]",
+   "subjects": 200,
+   "serial_limit": 25,
+   "parallel": "Orange Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_Topps_Chrome_Black"
+  },
+  {
+   "id": "o11",
+   "kind": "serial",
+   "category": "Base",
+   "name": "[Base]",
+   "subjects": 200,
+   "serial_limit": 25,
+   "parallel": "Orange Mini Diamond Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_Topps_Chrome_Black"
+  },
+  {
+   "id": "o12",
+   "kind": "serial",
+   "category": "Base",
+   "name": "[Base]",
+   "subjects": 200,
+   "serial_limit": 25,
+   "parallel": "Orange Wave Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_Topps_Chrome_Black"
+  },
+  {
+   "id": "o13",
+   "kind": "serial",
+   "category": "Base",
+   "name": "[Base]",
+   "subjects": 200,
+   "serial_limit": 10,
+   "parallel": "Rose Gold Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_Topps_Chrome_Black"
+  },
+  {
+   "id": "o14",
+   "kind": "serial",
+   "category": "Base",
+   "name": "[Base]",
+   "subjects": 200,
+   "serial_limit": 10,
+   "parallel": "Rose Gold Mini Diamond Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_Topps_Chrome_Black"
+  },
+  {
+   "id": "o15",
+   "kind": "serial",
+   "category": "Base",
+   "name": "[Base]",
+   "subjects": 200,
+   "serial_limit": 10,
+   "parallel": "Rose Gold Wave Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_Topps_Chrome_Black"
+  },
+  {
+   "id": "o16",
+   "kind": "serial",
+   "category": "Base",
+   "name": "[Base]",
+   "subjects": 200,
+   "serial_limit": 5,
+   "parallel": "Red Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_Topps_Chrome_Black"
+  },
+  {
+   "id": "o17",
+   "kind": "serial",
+   "category": "Base",
+   "name": "[Base]",
+   "subjects": 200,
+   "serial_limit": 5,
+   "parallel": "Red Mini Diamond Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_Topps_Chrome_Black"
+  },
+  {
+   "id": "o18",
+   "kind": "serial",
+   "category": "Base",
+   "name": "[Base]",
+   "subjects": 200,
+   "serial_limit": 5,
+   "parallel": "Red Wave Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_Topps_Chrome_Black"
+  },
+  {
+   "id": "o19",
+   "kind": "serial",
+   "category": "Base",
+   "name": "[Base]",
+   "subjects": 200,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_Topps_Chrome_Black"
+  },
+  {
+   "id": "o27",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "Damascus",
+   "subjects": 30,
+   "estimate": 107.30593607305936,
+   "serial_limit": null,
+   "parallel": "",
+   "page": 1
+  },
+  {
+   "id": "o28",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Damascus",
+   "subjects": 30,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_Topps_Chrome_Black"
+  },
+  {
+   "id": "o29",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "Nocturnal",
+   "subjects": 40,
+   "estimate": 119.89795918367346,
+   "serial_limit": null,
+   "parallel": "",
+   "page": 1
+  },
+  {
+   "id": "o30",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Nocturnal",
+   "subjects": 40,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_Topps_Chrome_Black"
+  },
+  {
+   "id": "o31",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "Home Field",
+   "subjects": 20,
+   "estimate": 66.76136363636364,
+   "serial_limit": null,
+   "parallel": "",
+   "page": 1
+  },
+  {
+   "id": "o32",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Home Field",
+   "subjects": 20,
+   "serial_limit": 1,
+   "parallel": "Black Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_Topps_Chrome_Black"
+  },
+  {
+   "id": "o33",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "Depth of Darkness",
+   "subjects": 20,
+   "estimate": 97.10743801652893,
+   "serial_limit": null,
+   "parallel": "Refractor",
+   "page": 1
+  },
+  {
+   "id": "o34",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Depth of Darkness",
+   "subjects": 20,
+   "serial_limit": 5,
+   "parallel": "Red Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_Topps_Chrome_Black"
+  },
+  {
+   "id": "o35",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Depth of Darkness",
+   "subjects": 20,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_Topps_Chrome_Black"
+  },
+  {
+   "id": "o50",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Paint It",
+   "subjects": 19,
+   "serial_limit": 10,
+   "parallel": "",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o51",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Paint It",
+   "subjects": 19,
+   "serial_limit": 5,
+   "parallel": "Red Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_Topps_Chrome_Black"
+  },
+  {
+   "id": "o52",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Paint It",
+   "subjects": 19,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_Topps_Chrome_Black"
+  },
+  {
+   "id": "o53",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Pitch Black Pairings Dual Autographs",
+   "subjects": 14,
+   "serial_limit": 30,
+   "parallel": "Pitch Black Dual Pairing Autographs",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o54",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Pitch Black Pairings Dual Autographs",
+   "subjects": 14,
+   "serial_limit": 25,
+   "parallel": "Pitch Black Dual Pairing Autographs Orange Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o55",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Pitch Black Pairings Dual Autographs",
+   "subjects": 14,
+   "serial_limit": 10,
+   "parallel": "Pitch Black Dual Pairing Autographs Rose Gold Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o56",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Pitch Black Pairings Dual Autographs",
+   "subjects": 14,
+   "serial_limit": 5,
+   "parallel": "Pitch Black Dual Pairing Autographs Red Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o58",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Super Futures Autographs",
+   "subjects": 22,
+   "serial_limit": 99,
+   "parallel": "Super Future Autographs",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o59",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Super Futures Autographs",
+   "subjects": 22,
+   "serial_limit": 50,
+   "parallel": "Super Future Autographs Gold Refractor",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o60",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Super Futures Autographs",
+   "subjects": 22,
+   "serial_limit": 25,
+   "parallel": "Super Future Autographs Orange Refractor",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o61",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Super Futures Autographs",
+   "subjects": 22,
+   "serial_limit": 10,
+   "parallel": "Super Future Autographs Rose Gold Refractor",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o62",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Super Futures Autographs",
+   "subjects": 22,
+   "serial_limit": 5,
+   "parallel": "Super Future Autographs Red Refractor",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o64",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Ivory Autographs",
+   "subjects": 36,
+   "serial_limit": 50,
+   "parallel": "",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o65",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Ivory Autographs",
+   "subjects": 36,
+   "serial_limit": 25,
+   "parallel": "Orange Trim",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o66",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Ivory Autographs",
+   "subjects": 36,
+   "serial_limit": 5,
+   "parallel": "Red Trim",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o67",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Ivory Autographs",
+   "subjects": 36,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 2,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_Topps_Chrome_Black"
+  },
+  {
+   "id": "o20",
+   "category": "Base",
+   "name": "Base Rookie Design Variation",
+   "subjects": 30,
+   "parallel": "",
+   "page": 1,
+   "kind": "estimate",
+   "estimate": 326.38888888888886,
+   "serial_limit": null,
+   "stable": false,
+   "max_change_pct": 0,
+   "worst_anchor": null
+  },
+  {
+   "id": "o21",
+   "category": "Base",
+   "name": "Base Rookie Design Variation",
+   "subjects": 30,
+   "parallel": "Purple Refractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 75,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o22",
+   "category": "Base",
+   "name": "Base Rookie Design Variation",
+   "subjects": 30,
+   "parallel": "Gold Refractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 50,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o23",
+   "category": "Base",
+   "name": "Base Rookie Design Variation",
+   "subjects": 30,
+   "parallel": "Orange Refractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 25,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o24",
+   "category": "Base",
+   "name": "Base Rookie Design Variation",
+   "subjects": 30,
+   "parallel": "Rose Gold Refractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 10,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o25",
+   "category": "Base",
+   "name": "Base Rookie Design Variation",
+   "subjects": 30,
+   "parallel": "Red Refractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 5,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o26",
+   "category": "Base",
+   "name": "Base Rookie Design Variation",
+   "subjects": 30,
+   "parallel": "Superfractor",
+   "page": 1,
+   "kind": "listed",
+   "serial_limit": null,
+   "listed_reason": "the serial on this row is only assumed"
+  },
+  {
+   "id": "o36",
+   "category": "Autograph",
+   "name": "Autographs",
+   "subjects": 111,
+   "parallel": "Chrome Black Autograph Cards",
+   "page": 1,
+   "kind": "estimate",
+   "estimate": 302.44530244530245,
+   "serial_limit": null,
+   "stable": false,
+   "max_change_pct": 0,
+   "worst_anchor": null
+  },
+  {
+   "id": "o37",
+   "category": "Autograph",
+   "name": "Autographs",
+   "subjects": 111,
+   "parallel": "Chrome Black Autograph Cards Refractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 199,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o38",
+   "category": "Autograph",
+   "name": "Autographs",
+   "subjects": 111,
+   "parallel": "Chrome Black Autograph Cards Blue Refractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 150,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o39",
+   "category": "Autograph",
+   "name": "Autographs",
+   "subjects": 111,
+   "parallel": "Chrome Black Autograph Cards Green Refractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 99,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o40",
+   "category": "Autograph",
+   "name": "Autographs",
+   "subjects": 111,
+   "parallel": "Chrome Black Autograph Cards Purple Refractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 75,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o41",
+   "category": "Autograph",
+   "name": "Autographs",
+   "subjects": 111,
+   "parallel": "Chrome Black Autograph Cards Gold Refractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 50,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o42",
+   "category": "Autograph",
+   "name": "Autographs",
+   "subjects": 111,
+   "parallel": "Chrome Black Autograph Cards Gold Mini Diamond Refractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 50,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o43",
+   "category": "Autograph",
+   "name": "Autographs",
+   "subjects": 111,
+   "parallel": "Chrome Black Autograph Cards Orange Refractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 25,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o44",
+   "category": "Autograph",
+   "name": "Autographs",
+   "subjects": 111,
+   "parallel": "Chrome Black Autograph Cards Orange Mini Diamond Refractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 25,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o45",
+   "category": "Autograph",
+   "name": "Autographs",
+   "subjects": 111,
+   "parallel": "Chrome Black Autograph Cards Rose Gold Refractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 10,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o46",
+   "category": "Autograph",
+   "name": "Autographs",
+   "subjects": 111,
+   "parallel": "Chrome Black Autograph Cards Rose Gold Mini Diamond Refractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 10,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o47",
+   "category": "Autograph",
+   "name": "Autographs",
+   "subjects": 111,
+   "parallel": "Chrome Black Autograph Cards Red Refractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 5,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o48",
+   "category": "Autograph",
+   "name": "Autographs",
+   "subjects": 111,
+   "parallel": "Chrome Black Autograph Cards Red Mini Diamond Refractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 5,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o49",
+   "category": "Autograph",
+   "name": "Autographs",
+   "subjects": 111,
+   "parallel": "Chrome Black Autograph Cards Superfractor",
+   "page": 1,
+   "kind": "listed",
+   "serial_limit": null,
+   "listed_reason": "the serial on this row is only assumed"
+  },
+  {
+   "id": "o57",
+   "kind": "listed",
+   "category": "Autograph",
+   "name": "Pitch Black Pairings Dual Autographs",
+   "subjects": 14,
+   "serial_limit": null,
+   "parallel": "Pitch Black Dual Pairing Autographs Superfractor",
+   "page": 1,
+   "listed_reason": "the serial on this row is only assumed"
+  },
+  {
+   "id": "o63",
+   "kind": "listed",
+   "category": "Autograph",
+   "name": "Super Futures Autographs",
+   "subjects": 22,
+   "serial_limit": null,
+   "parallel": "Super Future Autographs Superfractor",
+   "page": 2,
+   "listed_reason": "the serial on this row is only assumed"
+  }
+ ],
+ "replaces_source": {
+  "source_fingerprint": "23f07aff26efd0605277eae702ab93f080e11e59d945aafb93079e77547d57fd",
+  "reason": "The owner updated the Print Run Lab project and ran Update PRV: the Lab calculation replaces the 7 older Sheets-export rows (kept in this product's provenance)."
+ }
+}
