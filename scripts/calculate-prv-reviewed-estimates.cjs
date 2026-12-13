@@ -50,12 +50,23 @@ function calculate(input){
    return row;
   }
   const provisional=lab&&r.stable===false;
-  const rowNotes=provisional?'Provisional Print Run Lab estimate of copies per card (weighted fit of the official odds to numbered anchors). It did not pass the stability check: it moves up to '+r.max_change_pct+'% when one anchor ('+(r.worst_anchor||'unknown')+') is removed. Treat as a rough figure; not manufacturer-confirmed.':notes;
+  // Base cards (owner method, Dec 2026). Topps lists base as 1:1 even when packs hold several base cards.
+  //  basis card_accounting: cards printed (packs x cards per pack) minus every other card on the odds sheet, over the base set.
+  //  bound at_least: the pack-odds value, published as a minimum because the pack makeup isn't known for every format.
+  const accounted=lab&&r.basis==='card_accounting',minimum=lab&&r.bound==='at_least';
+  if(r.basis!==undefined&&r.basis!=='card_accounting')throw Error('Unknown estimate basis');
+  if(r.bound!==undefined&&r.bound!=='at_least')throw Error('Unknown estimate bound');
+  if(r.estimate_from_odds!==undefined&&!(accounted&&Number.isFinite(r.estimate_from_odds)&&r.estimate_from_odds>0))throw Error('Odds comparison is only for card-accounted base rows');
+  const rowNotes=accounted?'Copies of each base card, from Print Run Lab card accounting: every card printed (packs x cards per pack) minus every parallel, insert, autograph and relic on the official odds sheet, divided by the base set size.'+(r.estimate_from_odds?' The odds sheet alone (base listed as 1:1) gives '+Math.round(r.estimate_from_odds).toLocaleString('en-US')+', which undercounts packs with several base cards.':'')+' Not manufacturer-confirmed.'
+   :minimum?'At least this many copies of each base card. Topps lists base as 1:1, but packs often hold several base cards, so the pack odds can only undercount; the exact figure needs the cards per pack of every format. Not manufacturer-confirmed.'
+   :provisional?'Provisional Print Run Lab estimate of copies per card (weighted fit of the official odds to numbered anchors). It did not pass the stability check: it moves up to '+r.max_change_pct+'% when one anchor ('+(r.worst_anchor||'unknown')+') is removed. Treat as a rough figure; not manufacturer-confirmed.':notes;
   const raw={code:input.code,setType:types[r.category],setLine:r.name.trim(),parallel:r.parallel||'',printRun:r.estimate,serial:'',subSetSize:r.subjects||'',notes:rowNotes,cmURL:url};
   const row=model.row(raw,input.code,i+1);
   if(row.serial_limit!==null)throw Error('Reviewed estimate label cannot claim a serial limit');
   row.id=input.code+(lab?':print-run-lab:':':reviewed-estimate:')+r.id;
-  row.measurement={value:r.estimate,kind:'estimate',unit:'cards',scope:'per_card',basis:lab?'print_run_lab_estimate':'reviewed_creator_estimate',verified:false,...(provisional?{confidence:'provisional'}:{})};
+  row.measurement=minimum?{value:r.estimate,kind:'lower_bound',unit:'cards',scope:'per_card',basis:'print_run_lab_odds_minimum',lower_bound:r.estimate,verified:false,...(provisional?{confidence:'provisional'}:{})}
+   :{value:r.estimate,kind:'estimate',unit:'cards',scope:'per_card',basis:accounted?'print_run_lab_card_accounting':lab?'print_run_lab_estimate':'reviewed_creator_estimate',verified:false,...(provisional?{confidence:'provisional'}:{}),
+     ...(accounted&&r.estimate_from_odds?{estimate_from_odds:r.estimate_from_odds}:{})};
   row.source={url,reviewed_date:date};
   row.estimate_provenance={method:input.method.name,reported_value:r.estimate,rounded:false,source_page:r.page??null};
   return row;
