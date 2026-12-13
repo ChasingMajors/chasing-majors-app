@@ -21,7 +21,7 @@
  "lab_provenance": {
   "status": "published",
   "project_id": "prl_06382bd2-b453-405d-b0e1-afa970a9dcc6",
-  "revision_id": "fb2344d0-6200-4109-9ad6-cd71c30ee9d0",
+  "revision_id": "fc351ee8-a3d9-40ae-891c-872f18c9fdde",
   "note": "project_id and revision_id are filled after the owner publishes this project in Print Run Lab.",
   "model_version": "weighted-median-v1",
   "engine_sha256": "6cdac98700c0f07d479532729a9515fe4e59f157e237570bd628c731aece3709",
@@ -71,8 +71,8 @@
    "basePerPack": 4.573686945869397,
    "status": "ok",
    "perBaseCard": 5374.082161396542,
-   "validated": false,
-   "validatedAt": null,
+   "validated": true,
+   "validatedAt": "2026-12-13",
    "non_base_rows": 67
   },
   "source_documents": {
@@ -81,7 +81,7 @@
   },
   "excluded": {
    "serial assumed (color ladder / SuperFractor rule)": 2,
-   "published (was held): provisional estimate": 2,
+   "published (was held): estimate (set name not in CV)": 2,
    "published (was held): serial": 17,
    "published (was held): listed without print run": 4
   },
@@ -94,11 +94,12 @@
    "category": "Base",
    "name": "[Base]",
    "subjects": 200,
-   "estimate": 1175,
+   "estimate": 5374.082161396542,
    "serial_limit": null,
    "parallel": "",
    "page": 1,
-   "bound": "at_least"
+   "basis": "card_accounting",
+   "estimate_from_odds": 1175
   },
   {
    "id": "o1",
@@ -593,10 +594,7 @@
    "page": 1,
    "kind": "estimate",
    "estimate": 326.38888888888886,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 0,
-   "worst_anchor": null
+   "serial_limit": null
   },
   {
    "id": "o21",
@@ -673,10 +671,7 @@
    "page": 1,
    "kind": "estimate",
    "estimate": 302.44530244530245,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 0,
-   "worst_anchor": null
+   "serial_limit": null
   },
   {
    "id": "o37",
