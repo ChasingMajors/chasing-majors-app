@@ -1,0 +1,830 @@
+{
+ "schema_version": 4,
+ "code": "2026_topps_chrome_logofractor_baseball",
+ "meta": {
+  "code": "2026_topps_chrome_logofractor_baseball",
+  "displayName": "2026 Topps Chrome LogoFractor Baseball",
+  "keywords": "2026 Topps Chrome LogoFractor Baseball, 2026 Topps Chrome LogoFractor Baseball checklist, 2026 Topps Chrome LogoFractor Baseball cards, 2026 Topps Chrome LogoFractor Baseball parallels, 2026 Topps Chrome LogoFractor Baseball autographs, Topps Chrome LogoFractor baseball, Chrome LogoFractor baseball checklist",
+  "year": "2026",
+  "manufacturer": "Topps",
+  "product": "Chrome LogoFractor",
+  "sport": "baseball"
+ },
+ "sources": {
+  "estimate_url": "https://sentinel.chasingmajors.com/print-run-lab/?project=prl_c1cd99f4",
+  "reviewed_date": "2026-12-13"
+ },
+ "method": {
+  "name": "print_run_lab_estimates_v1",
+  "calibration": "Print Run Lab weighted-median fit of 1 Topps pack formats to numbered anchors. Only rows passing the leave-one-anchor-out stability rule (per-card change <= 5% in every refit) are published. Provisional; not manufacturer-confirmed. Serial-numbered parallels are published as serial limits, not estimates."
+ },
+ "lab_provenance": {
+  "status": "published",
+  "project_id": "prl_c1cd99f4-6872-4955-9764-950026de374b",
+  "revision_id": "88a079b6-da61-4381-8f72-fa34819c9fdb",
+  "note": "project_id and revision_id are filled after the owner publishes this project in Print Run Lab.",
+  "model_version": "weighted-median-v1",
+  "engine_sha256": "6cdac98700c0f07d479532729a9515fe4e59f157e237570bd628c731aece3709",
+  "corrected_project": {
+   "file": "artifact.json",
+   "sha256": null
+  },
+  "formats": [
+   "Hobby"
+  ],
+  "stability_rule": {
+   "name": "leave-one-anchor-out stability",
+   "max_relative_change": 0.05,
+   "anchors_tested": 49,
+   "invalid_refits": [],
+   "relic_handling": "hold"
+  },
+  "counts": {
+   "rows": 67,
+   "published": 0,
+   "held": 67,
+   "held_by_reason": {
+    "subset not in the CV checklist for this product": 67
+   },
+   "relic_rows_held": 0
+  },
+  "families_not_in_cv": [],
+  "card_accounting": {
+   "version": "card-accounting/1",
+   "baseRowId": null,
+   "baseFamilyId": "f0",
+   "baseFamilyName": "BASE CARDS",
+   "baseSetSize": 300,
+   "perBaseCardOdds": null,
+   "cardsPrinted": 3485000,
+   "nonBaseCards": 1198577.976190476,
+   "baseCards": 2286422.0238095243,
+   "byKind": {
+    "Base (pack odds)": 697000,
+    "Base (numbered)": 199500,
+    "Insert (pack odds)": 242290.4761904762,
+    "Insert (numbered)": 31050,
+    "Autograph / memorabilia (pack odds)": 8712.5,
+    "Autograph / memorabilia (numbered)": 20025
+   },
+   "notCounted": [],
+   "otherOneToOne": [
+    "BASE CARDS MLB LOGOFRACTOR"
+   ],
+   "basePerPack": 3.2803759308601497,
+   "status": "ok",
+   "perBaseCard": 7621.406746031747,
+   "validated": true,
+   "validatedAt": "2026-12-13",
+   "non_base_rows": 66
+  },
+  "source_documents": {
+   "odds_pdf": "2026_Topps_Chrome_Logofractor_Odds.pdf",
+   "checklist_pdf": "2026_Topps_Chrome_Logofractor_Checklist.pdf"
+  },
+  "excluded": {
+   "published (was held): estimate (set name not in CV)": 9,
+   "published (was held): serial": 58
+  },
+  "serial_policy": "Serials published only when entered by the owner in Print Run Lab or listed in CV; color-ladder and SuperFractor assumptions are not published."
+ },
+ "records": [
+  {
+   "id": "o0",
+   "category": "Base",
+   "name": "Base Cards",
+   "subjects": 300,
+   "parallel": "Mlb Logofractor",
+   "page": 1,
+   "kind": "estimate",
+   "estimate": 2323.3333333333335,
+   "serial_limit": null
+  },
+  {
+   "id": "o1",
+   "category": "Base",
+   "name": "Base Cards",
+   "subjects": 300,
+   "parallel": "Pink Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 250,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o2",
+   "category": "Base",
+   "name": "Base Cards",
+   "subjects": 300,
+   "parallel": "Blue Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 150,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o3",
+   "category": "Base",
+   "name": "Base Cards",
+   "subjects": 300,
+   "parallel": "Green Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 99,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o4",
+   "category": "Base",
+   "name": "Base Cards",
+   "subjects": 300,
+   "parallel": "Purple Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 75,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o5",
+   "category": "Base",
+   "name": "Base Cards",
+   "subjects": 300,
+   "parallel": "Gold Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 50,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o6",
+   "category": "Base",
+   "name": "Base Cards",
+   "subjects": 300,
+   "parallel": "Orange Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 25,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o7",
+   "category": "Base",
+   "name": "Base Cards",
+   "subjects": 300,
+   "parallel": "Black Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 10,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o8",
+   "category": "Base",
+   "name": "Base Cards",
+   "subjects": 300,
+   "parallel": "Red Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 5,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o9",
+   "category": "Base",
+   "name": "Base Cards",
+   "subjects": 300,
+   "parallel": "Rose Gold Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o10",
+   "category": "Base",
+   "name": "Base Cards Image Variations",
+   "subjects": 50,
+   "parallel": "Mlb Logofractor",
+   "page": 1,
+   "kind": "estimate",
+   "estimate": 199.14285714285714,
+   "serial_limit": null
+  },
+  {
+   "id": "o11",
+   "category": "Base",
+   "name": "Base Cards Image Variations",
+   "subjects": 50,
+   "parallel": "Gold Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 50,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o12",
+   "category": "Base",
+   "name": "Base Cards Image Variations",
+   "subjects": 50,
+   "parallel": "Orange Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 25,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o13",
+   "category": "Base",
+   "name": "Base Cards Image Variations",
+   "subjects": 50,
+   "parallel": "Black Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 10,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o14",
+   "category": "Base",
+   "name": "Base Cards Image Variations",
+   "subjects": 50,
+   "parallel": "Red Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 5,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o15",
+   "category": "Base",
+   "name": "Base Cards Image Variations",
+   "subjects": 50,
+   "parallel": "Rose Gold Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o16",
+   "category": "Insert",
+   "name": "1991 Topps Baseball",
+   "subjects": 30,
+   "parallel": "Mlb Logofractor",
+   "page": 1,
+   "kind": "estimate",
+   "estimate": 2323.3333333333335,
+   "serial_limit": null
+  },
+  {
+   "id": "o17",
+   "category": "Insert",
+   "name": "1991 Topps Baseball",
+   "subjects": 30,
+   "parallel": "Green Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 99,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o18",
+   "category": "Insert",
+   "name": "1991 Topps Baseball",
+   "subjects": 30,
+   "parallel": "Purple Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 75,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o19",
+   "category": "Insert",
+   "name": "1991 Topps Baseball",
+   "subjects": 30,
+   "parallel": "Gold Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 50,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o20",
+   "category": "Insert",
+   "name": "1991 Topps Baseball",
+   "subjects": 30,
+   "parallel": "Orange Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 25,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o21",
+   "category": "Insert",
+   "name": "1991 Topps Baseball",
+   "subjects": 30,
+   "parallel": "Black Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 10,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o22",
+   "category": "Insert",
+   "name": "1991 Topps Baseball",
+   "subjects": 30,
+   "parallel": "Red Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 5,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o23",
+   "category": "Insert",
+   "name": "1991 Topps Baseball",
+   "subjects": 30,
+   "parallel": "Rose Gold Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o24",
+   "category": "Insert",
+   "name": "Big Ticket Players",
+   "subjects": 25,
+   "parallel": "Mlb Logofractor",
+   "page": 1,
+   "kind": "estimate",
+   "estimate": 2323.333333333333,
+   "serial_limit": null
+  },
+  {
+   "id": "o25",
+   "category": "Insert",
+   "name": "Big Ticket Players",
+   "subjects": 25,
+   "parallel": "Green Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 99,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o26",
+   "category": "Insert",
+   "name": "Big Ticket Players",
+   "subjects": 25,
+   "parallel": "Purple Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 75,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o27",
+   "category": "Insert",
+   "name": "Big Ticket Players",
+   "subjects": 25,
+   "parallel": "Gold Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 50,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o28",
+   "category": "Insert",
+   "name": "Big Ticket Players",
+   "subjects": 25,
+   "parallel": "Orange Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 25,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o29",
+   "category": "Insert",
+   "name": "Big Ticket Players",
+   "subjects": 25,
+   "parallel": "Black Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 10,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o30",
+   "category": "Insert",
+   "name": "Big Ticket Players",
+   "subjects": 25,
+   "parallel": "Red Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 5,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o31",
+   "category": "Insert",
+   "name": "Big Ticket Players",
+   "subjects": 25,
+   "parallel": "Rose Gold Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o32",
+   "category": "Insert",
+   "name": "Future Stars",
+   "subjects": 10,
+   "parallel": "Mlb Logofractor",
+   "page": 1,
+   "kind": "estimate",
+   "estimate": 2323.333333333333,
+   "serial_limit": null
+  },
+  {
+   "id": "o33",
+   "category": "Insert",
+   "name": "Future Stars",
+   "subjects": 10,
+   "parallel": "Green Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 99,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o34",
+   "category": "Insert",
+   "name": "Future Stars",
+   "subjects": 10,
+   "parallel": "Purple Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 75,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o35",
+   "category": "Insert",
+   "name": "Future Stars",
+   "subjects": 10,
+   "parallel": "Gold Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 50,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o36",
+   "category": "Insert",
+   "name": "Future Stars",
+   "subjects": 10,
+   "parallel": "Orange Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 25,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o37",
+   "category": "Insert",
+   "name": "Future Stars",
+   "subjects": 10,
+   "parallel": "Black Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 10,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o38",
+   "category": "Insert",
+   "name": "Future Stars",
+   "subjects": 10,
+   "parallel": "Red Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 5,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o39",
+   "category": "Insert",
+   "name": "Future Stars",
+   "subjects": 10,
+   "parallel": "Rose Gold Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o40",
+   "category": "Insert",
+   "name": "Perspectives",
+   "subjects": 10,
+   "parallel": "Mlb Logofractor",
+   "page": 1,
+   "kind": "estimate",
+   "estimate": 2323.333333333333,
+   "serial_limit": null
+  },
+  {
+   "id": "o41",
+   "category": "Insert",
+   "name": "Perspectives",
+   "subjects": 10,
+   "parallel": "Green Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 99,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o42",
+   "category": "Insert",
+   "name": "Perspectives",
+   "subjects": 10,
+   "parallel": "Purple Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 75,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o43",
+   "category": "Insert",
+   "name": "Perspectives",
+   "subjects": 10,
+   "parallel": "Gold Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 50,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o44",
+   "category": "Insert",
+   "name": "Perspectives",
+   "subjects": 10,
+   "parallel": "Orange Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 25,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o45",
+   "category": "Insert",
+   "name": "Perspectives",
+   "subjects": 10,
+   "parallel": "Black Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 10,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o46",
+   "category": "Insert",
+   "name": "Perspectives",
+   "subjects": 10,
+   "parallel": "Red Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 5,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o47",
+   "category": "Insert",
+   "name": "Perspectives",
+   "subjects": 10,
+   "parallel": "Rose Gold Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o48",
+   "category": "Insert",
+   "name": "Wrecking Crew",
+   "subjects": 25,
+   "parallel": "Mlb Logofractor",
+   "page": 1,
+   "kind": "estimate",
+   "estimate": 2323.333333333333,
+   "serial_limit": null
+  },
+  {
+   "id": "o49",
+   "category": "Insert",
+   "name": "Wrecking Crew",
+   "subjects": 25,
+   "parallel": "Green Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 99,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o50",
+   "category": "Insert",
+   "name": "Wrecking Crew",
+   "subjects": 25,
+   "parallel": "Purple Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 75,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o51",
+   "category": "Insert",
+   "name": "Wrecking Crew",
+   "subjects": 25,
+   "parallel": "Gold Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 50,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o52",
+   "category": "Insert",
+   "name": "Wrecking Crew",
+   "subjects": 25,
+   "parallel": "Orange Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 25,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o53",
+   "category": "Insert",
+   "name": "Wrecking Crew",
+   "subjects": 25,
+   "parallel": "Black Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 10,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o54",
+   "category": "Insert",
+   "name": "Wrecking Crew",
+   "subjects": 25,
+   "parallel": "Red Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 5,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o55",
+   "category": "Insert",
+   "name": "Wrecking Crew",
+   "subjects": 25,
+   "parallel": "Rose Gold Mlb Logofractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o56",
+   "category": "Autograph",
+   "name": "Topps Chrome Logofractor Autographs",
+   "subjects": 45,
+   "parallel": "Mlb Refractor",
+   "page": 1,
+   "kind": "estimate",
+   "estimate": 193.61111111111111,
+   "serial_limit": null
+  },
+  {
+   "id": "o57",
+   "category": "Autograph",
+   "name": "Topps Chrome Logofractor Autographs",
+   "subjects": 45,
+   "parallel": "Blue Mlb Refractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 150,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o58",
+   "category": "Autograph",
+   "name": "Topps Chrome Logofractor Autographs",
+   "subjects": 45,
+   "parallel": "Green Mlb Refractor",
+   "page": 1,
+   "kind": "serial",
+   "serial_limit": 99,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o59",
+   "category": "Autograph",
+   "name": "Topps Chrome Logofractor Autographs",
+   "subjects": 45,
+   "parallel": "Purple Mlb Refractor",
+   "page": 2,
+   "kind": "serial",
+   "serial_limit": 75,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o60",
+   "category": "Autograph",
+   "name": "Topps Chrome Logofractor Autographs",
+   "subjects": 45,
+   "parallel": "Gold Mlb Refractor",
+   "page": 2,
+   "kind": "serial",
+   "serial_limit": 50,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o61",
+   "category": "Autograph",
+   "name": "Topps Chrome Logofractor Autographs",
+   "subjects": 45,
+   "parallel": "White Mlb Refractor",
+   "page": 2,
+   "kind": "serial",
+   "serial_limit": 30,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o62",
+   "category": "Autograph",
+   "name": "Topps Chrome Logofractor Autographs",
+   "subjects": 45,
+   "parallel": "Orange Mlb Refractor",
+   "page": 2,
+   "kind": "serial",
+   "serial_limit": 25,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o63",
+   "category": "Autograph",
+   "name": "Topps Chrome Logofractor Autographs",
+   "subjects": 45,
+   "parallel": "Black Mlb Refractor",
+   "page": 2,
+   "kind": "serial",
+   "serial_limit": 10,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o64",
+   "category": "Autograph",
+   "name": "Topps Chrome Logofractor Autographs",
+   "subjects": 45,
+   "parallel": "Red Mlb Refractor",
+   "page": 2,
+   "kind": "serial",
+   "serial_limit": 5,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "o65",
+   "category": "Autograph",
+   "name": "Topps Chrome Logofractor Autographs",
+   "subjects": 45,
+   "parallel": "Rose Gold Mlb Refractor",
+   "page": 2,
+   "kind": "serial",
+   "serial_limit": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_logofr"
+  },
+  {
+   "id": "card-accounting-base",
+   "category": "Base",
+   "name": "Base Cards",
+   "subjects": 300,
+   "parallel": "",
+   "page": null,
+   "kind": "estimate",
+   "estimate": 7621.406746031747,
+   "serial_limit": null
+  }
+ ]
+}
