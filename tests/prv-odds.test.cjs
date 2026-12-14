@@ -2,7 +2,7 @@ const {test}=require('node:test');
 const assert=require('node:assert/strict');
 const {calculate}=require('../scripts/calculate-prv-odds.cjs');
 const bowman=require('./fixtures/bowman-sapphire-2026-odds-input.json');
-const logo=require('../data/prv-calculations/logofractor-2026.json');
+const logo=require('./fixtures/logofractor-2026-odds-input.json');
 const clone=x=>JSON.parse(JSON.stringify(x));
 test('independent numbered anchors agree before any estimates are published',()=>{
  const b=calculate(bowman),l=calculate(logo);
