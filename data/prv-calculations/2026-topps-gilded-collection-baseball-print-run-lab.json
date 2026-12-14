@@ -1,0 +1,736 @@
+{
+ "schema_version": 4,
+ "code": "2026_topps_gilded_collection_baseball",
+ "meta": {
+  "code": "2026_topps_gilded_collection_baseball",
+  "displayName": "2026 Topps Gilded Collection Baseball",
+  "keywords": "2026 Topps Gilded Collection Baseball, 2026 Topps Gilded Collection Baseball checklist, 2026 Topps Gilded Collection Baseball cards, 2026 Topps Gilded Collection Baseball autographs",
+  "year": "2026",
+  "manufacturer": "Topps",
+  "product": "Gilded Collection",
+  "sport": "baseball"
+ },
+ "sources": {
+  "estimate_url": "https://sentinel.chasingmajors.com/print-run-lab/?project=prl_72d1724a",
+  "reviewed_date": "2026-12-13"
+ },
+ "method": {
+  "name": "print_run_lab_estimates_v1",
+  "calibration": "Print Run Lab weighted-median fit of 1 Topps pack formats to numbered anchors. Only rows passing the leave-one-anchor-out stability rule (per-card change <= 5% in every refit) are published. Provisional; not manufacturer-confirmed. Serial-numbered parallels are published as serial limits, not estimates."
+ },
+ "lab_provenance": {
+  "status": "published",
+  "project_id": "prl_72d1724a-908d-4c88-b255-f08667f82eaa",
+  "revision_id": "50387a14-ee19-4c4a-866f-72cab0ad344d",
+  "note": "project_id and revision_id are filled after the owner publishes this project in Print Run Lab.",
+  "model_version": "weighted-median-v1",
+  "engine_sha256": "6cdac98700c0f07d479532729a9515fe4e59f157e237570bd628c731aece3709",
+  "corrected_project": {
+   "file": "artifact.json",
+   "sha256": null
+  },
+  "formats": [
+   "Hobby"
+  ],
+  "stability_rule": {
+   "name": "leave-one-anchor-out stability",
+   "max_relative_change": 0.05,
+   "anchors_tested": 19,
+   "invalid_refits": [],
+   "relic_handling": "hold"
+  },
+  "counts": {
+   "rows": 59,
+   "published": 59,
+   "held": 0,
+   "held_by_reason": {},
+   "relic_rows_held": 0
+  },
+  "families_not_in_cv": [],
+  "card_accounting": {
+   "version": "card-accounting/1",
+   "baseRowId": null,
+   "baseFamilyId": "f0",
+   "baseFamilyName": "BASE CARDS",
+   "baseSetSize": 199,
+   "perBaseCardOdds": null,
+   "cardsPrinted": 130000,
+   "nonBaseCards": 126549.08536585367,
+   "baseCards": 3450.9146341463347,
+   "byKind": {
+    "Base (numbered)": 52735,
+    "Insert (numbered)": 17703,
+    "Insert (pack odds)": 99.08536585365854,
+    "Autograph / memorabilia (numbered)": 56012
+   },
+   "notCounted": [],
+   "otherOneToOne": [],
+   "basePerPack": 0.10618198874296414,
+   "status": "doesnt_fit",
+   "oddsCoverPack": true,
+   "validated": true,
+   "validatedAt": "2026-12-13",
+   "non_base_rows": 59
+  },
+  "source_documents": {
+   "odds_pdf": "2026 Topps Baseball Gilded Collection Odds.pdf",
+   "checklist_pdf": "2026 Topps Gilded Collection Baseball Checklist.pdf"
+  },
+  "excluded": {
+   "serial assumed (color ladder / SuperFractor rule)": 1,
+   "published (was held): listed without print run": 1
+  },
+  "serial_policy": "Serials published only when entered by the owner in Print Run Lab or listed in CV; color-ladder and SuperFractor assumptions are not published."
+ },
+ "records": [
+  {
+   "id": "o0",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base",
+   "subjects": 199,
+   "serial_limit": 99,
+   "parallel": "Card",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o1",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base",
+   "subjects": 199,
+   "serial_limit": 75,
+   "parallel": "Card Gold Wave",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_gilded_collec"
+  },
+  {
+   "id": "o2",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base",
+   "subjects": 199,
+   "serial_limit": 50,
+   "parallel": "Card Gold Mini Diamond Parallel",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_gilded_collec"
+  },
+  {
+   "id": "o3",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base",
+   "subjects": 199,
+   "serial_limit": 25,
+   "parallel": "Card Gold Raywave Parallel",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_gilded_collec"
+  },
+  {
+   "id": "o4",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base",
+   "subjects": 199,
+   "serial_limit": 10,
+   "parallel": "Card Gold Lava Parallel",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_gilded_collec"
+  },
+  {
+   "id": "o5",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base",
+   "subjects": 199,
+   "serial_limit": 5,
+   "parallel": "Card Electro Black Gold Parallel",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o6",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base",
+   "subjects": 199,
+   "serial_limit": 1,
+   "parallel": "Card Superfractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_gilded_collec"
+  },
+  {
+   "id": "o7",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "24K",
+   "subjects": 24,
+   "serial_limit": 1,
+   "parallel": "",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o8",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Gold Regalia",
+   "subjects": 100,
+   "serial_limit": 79,
+   "parallel": "",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o9",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Gold Regalia",
+   "subjects": 100,
+   "serial_limit": 50,
+   "parallel": "Gold Ingot",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_gilded_collec"
+  },
+  {
+   "id": "o10",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Gold Regalia",
+   "subjects": 100,
+   "serial_limit": 25,
+   "parallel": "Gold Bullion",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_gilded_collec"
+  },
+  {
+   "id": "o11",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Gold Regalia",
+   "subjects": 100,
+   "serial_limit": 10,
+   "parallel": "Gold Lava",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_gilded_collec"
+  },
+  {
+   "id": "o12",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Gold Regalia",
+   "subjects": 100,
+   "serial_limit": 5,
+   "parallel": "Gold Dust",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_gilded_collec"
+  },
+  {
+   "id": "o13",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Gold Regalia",
+   "subjects": 100,
+   "serial_limit": 1,
+   "parallel": "Foilfractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_gilded_collec"
+  },
+  {
+   "id": "o14",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Gold Storm",
+   "subjects": 25,
+   "serial_limit": 26,
+   "parallel": "",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o15",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Gold Storm",
+   "subjects": 25,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_gilded_collec"
+  },
+  {
+   "id": "o16",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "Statuesque",
+   "subjects": 4,
+   "estimate": 24.771341463414636,
+   "serial_limit": null,
+   "parallel": "",
+   "page": 1
+  },
+  {
+   "id": "o17",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Statuesque",
+   "subjects": 4,
+   "serial_limit": 1,
+   "parallel": "Gold Variation",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o18",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Gilded Champions",
+   "subjects": 27,
+   "serial_limit": 99,
+   "parallel": "",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o19",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Gilded Champions",
+   "subjects": 27,
+   "serial_limit": 75,
+   "parallel": "Canasite",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_gilded_collec"
+  },
+  {
+   "id": "o20",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Gilded Champions",
+   "subjects": 27,
+   "serial_limit": 50,
+   "parallel": "Rose Gold",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_gilded_collec"
+  },
+  {
+   "id": "o21",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Gilded Champions",
+   "subjects": 27,
+   "serial_limit": 25,
+   "parallel": "Emerald",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_gilded_collec"
+  },
+  {
+   "id": "o22",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Gilded Champions",
+   "subjects": 27,
+   "serial_limit": 10,
+   "parallel": "Onyx",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_gilded_collec"
+  },
+  {
+   "id": "o23",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Gilded Champions",
+   "subjects": 27,
+   "serial_limit": 5,
+   "parallel": "Ruby",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_gilded_collec"
+  },
+  {
+   "id": "o24",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Gilded Champions",
+   "subjects": 27,
+   "serial_limit": 1,
+   "parallel": "Platinum",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_gilded_collec"
+  },
+  {
+   "id": "o25",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Gilded Ink",
+   "subjects": 34,
+   "serial_limit": 99,
+   "parallel": "",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o26",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Gilded Ink",
+   "subjects": 34,
+   "serial_limit": 75,
+   "parallel": "Canasite",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_gilded_collec"
+  },
+  {
+   "id": "o27",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Gilded Ink",
+   "subjects": 34,
+   "serial_limit": 50,
+   "parallel": "Rose Gold",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_gilded_collec"
+  },
+  {
+   "id": "o28",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Gilded Ink",
+   "subjects": 34,
+   "serial_limit": 25,
+   "parallel": "Emerald",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_gilded_collec"
+  },
+  {
+   "id": "o29",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Gilded Ink",
+   "subjects": 34,
+   "serial_limit": 10,
+   "parallel": "Onyx",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_gilded_collec"
+  },
+  {
+   "id": "o30",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Gilded Ink",
+   "subjects": 34,
+   "serial_limit": 5,
+   "parallel": "Ruby",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_gilded_collec"
+  },
+  {
+   "id": "o31",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Gilded Ink",
+   "subjects": 34,
+   "serial_limit": 1,
+   "parallel": "Platinum",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_gilded_collec"
+  },
+  {
+   "id": "o32",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Gold Framed Hall of Famers Autographs",
+   "subjects": 38,
+   "serial_limit": 99,
+   "parallel": "",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o33",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Gold Framed Hall of Famers Autographs",
+   "subjects": 38,
+   "serial_limit": 50,
+   "parallel": "Rose Gold",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o34",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Gold Framed Hall of Famers Autographs",
+   "subjects": 38,
+   "serial_limit": 25,
+   "parallel": "Emerald",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o35",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Gold Framed Hall of Famers Autographs",
+   "subjects": 38,
+   "serial_limit": 10,
+   "parallel": "Onyx",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o36",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Gold Framed Hall of Famers Autographs",
+   "subjects": 38,
+   "serial_limit": 5,
+   "parallel": "Ruby",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o37",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Gold Framed Hall of Famers Autographs",
+   "subjects": 38,
+   "serial_limit": 1,
+   "parallel": "Platinum",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o38",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Gold Framed Hall of Famers Plaque Autographs",
+   "subjects": 4,
+   "serial_limit": 25,
+   "parallel": "",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o39",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Gold Framed Hall of Famers Plaque Autographs",
+   "subjects": 4,
+   "serial_limit": 10,
+   "parallel": "Onyx",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_gilded_collec"
+  },
+  {
+   "id": "o40",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Gold Framed Hall of Famers Plaque Autographs",
+   "subjects": 4,
+   "serial_limit": 5,
+   "parallel": "Ruby",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_gilded_collec"
+  },
+  {
+   "id": "o41",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Gold Framed Hall of Famers Plaque Autographs",
+   "subjects": 4,
+   "serial_limit": 1,
+   "parallel": "Platinum",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_gilded_collec"
+  },
+  {
+   "id": "o42",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Topps Chrome Cast in Gold Variation Autographs",
+   "subjects": 6,
+   "serial_limit": 199,
+   "parallel": "Topps Chrome Cast In Gold Autographs",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o44",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Topps Chrome Gold Autographs",
+   "subjects": 67,
+   "serial_limit": 99,
+   "parallel": "",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o45",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Topps Chrome Gold Autographs",
+   "subjects": 67,
+   "serial_limit": 79,
+   "parallel": "Purple/Gold",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o46",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Topps Chrome Gold Autographs",
+   "subjects": 67,
+   "serial_limit": 75,
+   "parallel": "Yellow/Gold",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o47",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Topps Chrome Gold Autographs",
+   "subjects": 67,
+   "serial_limit": 50,
+   "parallel": "Blue/Gold",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o48",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Topps Chrome Gold Autographs",
+   "subjects": 67,
+   "serial_limit": 25,
+   "parallel": "Orange/Gold",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o49",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Topps Chrome Gold Autographs",
+   "subjects": 67,
+   "serial_limit": 10,
+   "parallel": "Black/Gold",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o50",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Topps Chrome Gold Autographs",
+   "subjects": 67,
+   "serial_limit": 5,
+   "parallel": "Red/Gold",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o51",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Topps Chrome Gold Autographs",
+   "subjects": 67,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 2,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_gilded_collec"
+  },
+  {
+   "id": "o52",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Topps Gallery of Gold Autographs",
+   "subjects": 31,
+   "serial_limit": 99,
+   "parallel": "",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o53",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Topps Gallery of Gold Autographs",
+   "subjects": 31,
+   "serial_limit": 75,
+   "parallel": "Canasite",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o54",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Topps Gallery of Gold Autographs",
+   "subjects": 31,
+   "serial_limit": 50,
+   "parallel": "Rose Gold",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o55",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Topps Gallery of Gold Autographs",
+   "subjects": 31,
+   "serial_limit": 25,
+   "parallel": "Emerald",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o56",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Topps Gallery of Gold Autographs",
+   "subjects": 31,
+   "serial_limit": 10,
+   "parallel": "Onyx",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o57",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Topps Gallery of Gold Autographs",
+   "subjects": 31,
+   "serial_limit": 5,
+   "parallel": "Ruby",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o58",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Topps Gallery of Gold Autographs",
+   "subjects": 31,
+   "serial_limit": 1,
+   "parallel": "Platinum",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o43",
+   "kind": "listed",
+   "category": "Autograph",
+   "name": "Topps Chrome Cast in Gold Variation Autographs",
+   "subjects": 6,
+   "serial_limit": null,
+   "parallel": "Topps Chrome Cast In Gold Autographs Superfractor",
+   "page": 1,
+   "listed_reason": "the serial on this row is only assumed"
+  }
+ ]
+}
