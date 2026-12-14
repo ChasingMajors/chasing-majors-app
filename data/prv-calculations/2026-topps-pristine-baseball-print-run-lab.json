@@ -12,7 +12,7 @@
  },
  "sources": {
   "estimate_url": "https://sentinel.chasingmajors.com/print-run-lab/?project=prl_675ce13c",
-  "reviewed_date": "2026-12-13"
+  "reviewed_date": "2026-12-12"
  },
  "method": {
   "name": "print_run_lab_estimates_v1",
@@ -21,7 +21,7 @@
  "lab_provenance": {
   "status": "published",
   "project_id": "prl_675ce13c-7e9e-41dd-91fb-331db76ac2d4",
-  "revision_id": "8417c7d4-6241-449b-b38d-2003cb183b31",
+  "revision_id": "bfd329a7-fb23-4aca-bdfd-3878551f89b3",
   "note": "project_id and revision_id are filled after the owner publishes this project in Print Run Lab.",
   "model_version": "weighted-median-v1",
   "engine_sha256": "6cdac98700c0f07d479532729a9515fe4e59f157e237570bd628c731aece3709",
@@ -50,42 +50,16 @@
    "relic_rows_held": 0
   },
   "families_not_in_cv": [],
-  "card_accounting": {
-   "version": "card-accounting/1",
-   "baseRowId": "o0",
-   "baseFamilyId": "f0",
-   "baseFamilyName": "BASE CARDS I",
-   "baseSetSize": 200,
-   "perBaseCardOdds": 1627.86,
-   "cardsPrinted": 2604576,
-   "nonBaseCards": 735466.1376708351,
-   "baseCards": 1869109.862329165,
-   "byKind": {
-    "Base (pack odds)": 162786,
-    "Base (numbered)": 125800,
-    "Insert (pack odds)": 303072.60520993033,
-    "Insert (numbered)": 25600,
-    "Autograph / memorabilia (pack odds)": 52293.53246090477,
-    "Autograph / memorabilia (numbered)": 65914
-   },
-   "notCounted": [],
-   "otherOneToOne": [],
-   "basePerPack": null,
-   "status": "ok",
-   "perBaseCard": 9345.549311645826,
-   "validated": true,
-   "validatedAt": "2026-12-13",
-   "non_base_rows": 94
-  },
   "source_documents": {
    "odds_pdf": "2026_Topps_Pristine_Baseball_Odds (1).pdf",
    "checklist_pdf": "2026_Pristine_Checklist.pdf"
   },
   "excluded": {
    "serial assumed (color ladder / SuperFractor rule)": 1,
-   "published (was held): estimate (set name not in CV)": 2,
+   "published (was held): provisional estimate": 2,
    "published (was held): serial": 5,
-   "published (was held): SuperFractor 1/1": 1
+   "published (was held): SuperFractor 1/1": 1,
+   "estimate replaced by the reviewed serial": 2
   },
   "serial_policy": "Serials published only when entered by the owner in Print Run Lab or listed in CV; color-ladder and SuperFractor assumptions are not published."
  },
@@ -96,12 +70,10 @@
    "category": "Base",
    "name": "Base",
    "subjects": 200,
-   "estimate": 9345.549311645826,
+   "estimate": 1625,
    "serial_limit": null,
    "parallel": "Refractor",
-   "page": 1,
-   "basis": "card_accounting",
-   "estimate_from_odds": 1627.86
+   "page": 1
   },
   {
    "id": "o1",
@@ -109,7 +81,7 @@
    "category": "Base",
    "name": "Base",
    "subjects": 200,
-   "estimate": 813.93,
+   "estimate": 812.5,
    "serial_limit": null,
    "parallel": "Paint The Corners Refractor",
    "page": 1
@@ -230,7 +202,7 @@
    "category": "Insert",
    "name": "Plated & Polished",
    "subjects": 40,
-   "estimate": 2713.1,
+   "estimate": 2708.333333333333,
    "serial_limit": null,
    "parallel": "",
    "page": 1
@@ -307,7 +279,7 @@
    "category": "Insert",
    "name": "Pristine Wilderness",
    "subjects": 25,
-   "estimate": 3255.72,
+   "estimate": 3250,
    "serial_limit": null,
    "parallel": "",
    "page": 1
@@ -384,7 +356,7 @@
    "category": "Insert",
    "name": "Spotless",
    "subjects": 35,
-   "estimate": 3100.6857142857143,
+   "estimate": 3095.238095238095,
    "serial_limit": null,
    "parallel": "",
    "page": 1
@@ -461,7 +433,7 @@
    "category": "Insert",
    "name": "Amped",
    "subjects": 20,
-   "estimate": 50.088,
+   "estimate": 50,
    "serial_limit": null,
    "parallel": "",
    "page": 1
@@ -483,7 +455,7 @@
    "category": "Insert",
    "name": "Monogram",
    "subjects": 30,
-   "estimate": 50.0110599078341,
+   "estimate": 49.92319508448541,
    "serial_limit": null,
    "parallel": "",
    "page": 1
@@ -505,7 +477,7 @@
    "category": "Insert",
    "name": "Pearlescent",
    "subjects": 25,
-   "estimate": 50.088,
+   "estimate": 50,
    "serial_limit": null,
    "parallel": "",
    "page": 1
@@ -527,7 +499,7 @@
    "category": "Insert",
    "name": "Pristine Pops",
    "subjects": 10,
-   "estimate": 50.088,
+   "estimate": 50,
    "serial_limit": null,
    "parallel": "",
    "page": 1
@@ -549,7 +521,7 @@
    "category": "Insert",
    "name": "Rushmore",
    "subjects": 5,
-   "estimate": 25.16012364760433,
+   "estimate": 25.115919629057185,
    "serial_limit": null,
    "parallel": "",
    "page": 1
@@ -571,7 +543,7 @@
    "category": "Insert",
    "name": "Timeless Connections",
    "subjects": 10,
-   "estimate": 25.06327944572748,
+   "estimate": 25.019245573518088,
    "serial_limit": null,
    "parallel": "",
    "page": 1
@@ -802,7 +774,7 @@
    "category": "Autograph",
    "name": "Pristine Personal Endorsements Auto",
    "subjects": 31,
-   "estimate": 33.55374626404205,
+   "estimate": 33.49479542409564,
    "serial_limit": null,
    "parallel": "",
    "page": 2
@@ -842,14 +814,14 @@
   },
   {
    "id": "o76",
-   "kind": "estimate",
+   "kind": "serial",
    "category": "Autograph",
    "name": "Pristine Pieces Auto Relics",
    "subjects": 77,
-   "estimate": 57.920654687777976,
-   "serial_limit": null,
+   "serial_limit": 99,
    "parallel": "Pristine Refractor",
-   "page": 2
+   "page": 2,
+   "serial_source": "Reviewed PRV file pristine-2026.json"
   },
   {
    "id": "o77",
@@ -1058,7 +1030,10 @@
    "page": 2,
    "kind": "estimate",
    "estimate": 49.2992125984252,
-   "serial_limit": null
+   "serial_limit": null,
+   "stable": false,
+   "max_change_pct": 1.9,
+   "worst_anchor": "Pristine Autographs Black Pristine Refractor"
   },
   {
    "id": "o69",
@@ -1100,9 +1075,12 @@
    "subjects": 26,
    "parallel": "Primaries Refractor",
    "page": 2,
-   "kind": "estimate",
-   "estimate": 9.714507370054305,
-   "serial_limit": null
+   "kind": "serial",
+   "serial_limit": 10,
+   "stable": false,
+   "max_change_pct": 1.9,
+   "worst_anchor": "Pristine Autographs Black Pristine Refractor",
+   "serial_source": "Reviewed PRV file pristine-2026.json"
   },
   {
    "id": "o73",
