@@ -1,7 +1,7 @@
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
 const {calculate}=require('../scripts/calculate-prv-odds.cjs');
-const source=require('../data/prv-calculations/kaws-2026.json');
+const source=require('./fixtures/kaws-2026-input.json');
 test('KAWS uses three non-autograph anchors and distinguishes the unnumbered parallel',()=>{
  const p=calculate(source),pr=p.calculation_provenance;
  assert.equal(p.rows.length,22);assert.equal(pr.estimated_packs,55800);

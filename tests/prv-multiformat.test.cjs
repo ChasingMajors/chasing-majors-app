@@ -1,7 +1,7 @@
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
 const {calculate}=require('../scripts/calculate-prv-odds.cjs');
-const source=require('../data/prv-calculations/series2-2026.json');
+const source=require('./fixtures/series2-2026-input.json');
 const copy=()=>JSON.parse(JSON.stringify(source));
 test('Series 2 aggregates are supported by feasible optimal bound certificates',()=>{
  const p=calculate(source);assert.equal(p.rows.length,59);
