@@ -1,0 +1,190 @@
+{
+ "schema_version": 4,
+ "code": "2026_topps_brooklyn_collection_baseball",
+ "meta": {
+  "code": "2026_topps_brooklyn_collection_baseball",
+  "displayName": "2026 Topps Brooklyn Collection Baseball",
+  "keywords": "2026 Topps Brooklyn Collection Baseball",
+  "year": "2026",
+  "manufacturer": "Topps",
+  "product": "Brooklyn Collection",
+  "sport": "baseball"
+ },
+ "sources": {
+  "estimate_url": "https://sentinel.chasingmajors.com/print-run-lab/?project=prl_6ae059aa",
+  "reviewed_date": "2026-12-13"
+ },
+ "method": {
+  "name": "print_run_lab_estimates_v1",
+  "calibration": "Print Run Lab weighted-median fit of 1 Topps pack formats to numbered anchors. Only rows passing the leave-one-anchor-out stability rule (per-card change <= 5% in every refit) are published. Provisional; not manufacturer-confirmed. Serial-numbered parallels are published as serial limits, not estimates."
+ },
+ "lab_provenance": {
+  "status": "published",
+  "project_id": "prl_6ae059aa-9867-4703-bcec-ed2400bcefc7",
+  "revision_id": "7cfbf9c3-4fd2-4778-9741-2c5e358df32f",
+  "note": "project_id and revision_id are filled after the owner publishes this project in Print Run Lab.",
+  "model_version": "weighted-median-v1",
+  "engine_sha256": "6cdac98700c0f07d479532729a9515fe4e59f157e237570bd628c731aece3709",
+  "corrected_project": {
+   "file": "artifact.json",
+   "sha256": null
+  },
+  "formats": [
+   "Hobby"
+  ],
+  "stability_rule": {
+   "name": "leave-one-anchor-out stability",
+   "max_relative_change": 0.05,
+   "anchors_tested": 4,
+   "invalid_refits": [],
+   "relic_handling": "hold"
+  },
+  "counts": {
+   "rows": 29,
+   "published": 7,
+   "held": 22,
+   "held_by_reason": {
+    "zero/undetermined base-fit per-card estimate": 22
+   },
+   "relic_rows_held": 0
+  },
+  "families_not_in_cv": [],
+  "card_accounting": {
+   "version": "card-accounting/1",
+   "baseRowId": "o0",
+   "baseFamilyId": "f0",
+   "baseFamilyName": "BASE CARDS",
+   "baseSetSize": 50,
+   "perBaseCardOdds": 250,
+   "status": "missing_pack_makeup",
+   "missingFormats": [
+    "Hobby"
+   ],
+   "validated": false,
+   "validatedAt": null,
+   "non_base_rows": 0
+  },
+  "source_documents": {
+   "odds_pdf": "2026_Topps_Brooklyn_Collection_Odds.pdf",
+   "checklist_pdf": "2026_Topps_Brooklyn_Collection_Checklist.pdf"
+  },
+  "excluded": {
+   "serial assumed (color ladder / SuperFractor rule)": 4,
+   "published (was held): listed without print run": 7
+  },
+  "serial_policy": "Serials published only when entered by the owner in Print Run Lab or listed in CV; color-ladder and SuperFractor assumptions are not published."
+ },
+ "records": [
+  {
+   "id": "o0",
+   "kind": "estimate",
+   "category": "Base",
+   "name": "BASE CARDS",
+   "subjects": 50,
+   "estimate": 250,
+   "serial_limit": null,
+   "parallel": "Set",
+   "page": 1,
+   "bound": "at_least"
+  },
+  {
+   "id": "o15",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "TEAM CAP",
+   "subjects": 25,
+   "estimate": 500,
+   "serial_limit": null,
+   "parallel": "",
+   "page": 2
+  },
+  {
+   "id": "o26",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "LIVING LEGEND",
+   "subjects": 25,
+   "estimate": 100,
+   "serial_limit": null,
+   "parallel": "",
+   "page": 3
+  },
+  {
+   "id": "o14",
+   "category": "Insert",
+   "name": "Heroes",
+   "subjects": 0,
+   "parallel": "",
+   "page": 2,
+   "kind": "listed",
+   "serial_limit": null,
+   "listed_reason": "no print run can be determined from the odds"
+  },
+  {
+   "id": "o58",
+   "category": "Autograph",
+   "name": "Auto",
+   "subjects": 0,
+   "parallel": "",
+   "page": 8,
+   "kind": "listed",
+   "serial_limit": null,
+   "listed_reason": "no print run can be determined from the odds"
+  },
+  {
+   "id": "o59",
+   "category": "Insert",
+   "name": "Sketch Cards",
+   "subjects": 0,
+   "parallel": "",
+   "page": 8,
+   "kind": "listed",
+   "serial_limit": null,
+   "listed_reason": "no print run can be determined from the odds"
+  },
+  {
+   "id": "o2",
+   "kind": "listed",
+   "category": "Base",
+   "name": "BASE CARDS",
+   "subjects": 50,
+   "serial_limit": null,
+   "parallel": "Set Black",
+   "page": 1,
+   "listed_reason": "the serial on this row is only assumed"
+  },
+  {
+   "id": "o3",
+   "kind": "listed",
+   "category": "Base",
+   "name": "BASE CARDS",
+   "subjects": 50,
+   "serial_limit": null,
+   "parallel": "Set Gold",
+   "page": 1,
+   "listed_reason": "the serial on this row is only assumed"
+  },
+  {
+   "id": "o7",
+   "kind": "listed",
+   "category": "Base",
+   "name": "BASE CARDS",
+   "subjects": 50,
+   "serial_limit": null,
+   "parallel": "Set Red",
+   "page": 1,
+   "listed_reason": "the serial on this row is only assumed"
+  },
+  {
+   "id": "o18",
+   "kind": "listed",
+   "category": "Insert",
+   "name": "TEAM CAP",
+   "subjects": 25,
+   "serial_limit": null,
+   "parallel": "Red",
+   "page": 2,
+   "listed_reason": "the serial on this row is only assumed"
+  }
+ ]
+}
