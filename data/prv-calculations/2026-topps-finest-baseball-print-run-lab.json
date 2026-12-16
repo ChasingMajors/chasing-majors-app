@@ -12,7 +12,7 @@
  },
  "sources": {
   "estimate_url": "https://sentinel.chasingmajors.com/print-run-lab/?project=prl_228b33a0",
-  "reviewed_date": "2026-12-13"
+  "reviewed_date": "2026-12-16"
  },
  "method": {
   "name": "print_run_lab_estimates_v1",
@@ -21,7 +21,7 @@
  "lab_provenance": {
   "status": "published",
   "project_id": "prl_228b33a0-b0f9-45ae-9bae-f14637a94388",
-  "revision_id": "3895e944-46c9-43b4-b70f-8891274e5834",
+  "revision_id": "101501e2-50c0-48cc-a9d7-4e5156960656",
   "note": "project_id and revision_id are filled after the owner publishes this project in Print Run Lab.",
   "model_version": "weighted-median-v1",
   "engine_sha256": "6cdac98700c0f07d479532729a9515fe4e59f157e237570bd628c731aece3709",
@@ -43,11 +43,10 @@
    "relic_handling": "hold"
   },
   "counts": {
-   "rows": 272,
-   "published": 197,
-   "held": 75,
+   "rows": 273,
+   "published": 254,
+   "held": 19,
    "held_by_reason": {
-    "max change": 56,
     "subset not in the CV checklist for this product": 18,
     "zero/undetermined base-fit per-card estimate": 1
    },
@@ -61,22 +60,37 @@
    "baseFamilyName": "BASE COMMON",
    "baseSetSize": 100,
    "perBaseCardOdds": null,
-   "status": "uncalibrated_packs",
-   "methodUsed": "experimental-fit",
-   "validated": false,
-   "validatedAt": null,
-   "non_base_rows": 0
+   "cardsPrinted": 15741770,
+   "nonBaseCards": 6496941.2505715825,
+   "baseCards": 9244828.749428418,
+   "byKind": {
+    "Base (pack odds)": 3568489.822348553,
+    "Base (numbered)": 744900,
+    "Insert (pack odds)": 1858065.0567592494,
+    "Insert (numbered)": 33920,
+    "Autograph / memorabilia (pack odds)": 134373.3714637776,
+    "Autograph / memorabilia (numbered)": 157193
+   },
+   "notCounted": [],
+   "otherOneToOne": [
+    "Base Cards Uncommon",
+    "Finest Phenoms"
+   ],
+   "basePerPack": null,
+   "status": "ok",
+   "perBaseCard": 92448.28749428417,
+   "validated": true,
+   "validatedAt": "2026-12-17",
+   "non_base_rows": 272
   },
   "source_documents": {
    "odds_pdf": "2026_Topps_Finest_Baseball_Odds.pdf",
    "checklist_pdf": "2026_Finest_Baseball_FDI_Checklist.pdf"
   },
   "excluded": {
-   "serial assumed (color ladder / SuperFractor rule)": 4,
-   "published (was held): provisional estimate": 7,
    "published (was held): estimate (set name not in CV)": 4,
-   "published (was held): serial": 30,
-   "published (was held): listed without print run": 8
+   "published (was held): serial": 14,
+   "published (was held): listed without print run": 1
   },
   "serial_policy": "Serials published only when entered by the owner in Print Run Lab or listed in CV; color-ladder and SuperFractor assumptions are not published."
  },
@@ -87,7 +101,7 @@
    "category": "Base",
    "name": "Base Common",
    "subjects": 100,
-   "estimate": 3557.0548952970025,
+   "estimate": 3557.055555555555,
    "serial_limit": null,
    "parallel": "Refractor",
    "page": 1
@@ -98,7 +112,7 @@
    "category": "Base",
    "name": "Base Common",
    "subjects": 100,
-   "estimate": 31.204035310843263,
+   "estimate": 31.204045801526714,
    "serial_limit": null,
    "parallel": "Oil Spill Refractor",
    "page": 1
@@ -109,7 +123,7 @@
    "category": "Base",
    "name": "Base Common",
    "subjects": 100,
-   "estimate": 2043.8643128602341,
+   "estimate": 2043.865,
    "serial_limit": null,
    "parallel": "X-Fractor",
    "page": 1
@@ -263,7 +277,7 @@
    "category": "Base",
    "name": "Base Common",
    "subjects": 100,
-   "estimate": 57.690195589612486,
+   "estimate": 57.69,
    "serial_limit": null,
    "parallel": "Geometric Refractor",
    "page": 1
@@ -412,12 +426,133 @@
    "serial_source": "Print Run Lab: Manually entered numbering"
   },
   {
+   "id": "o30",
+   "kind": "estimate",
+   "category": "Base",
+   "name": "Base Common",
+   "subjects": 100,
+   "estimate": 6410.366666666666,
+   "serial_limit": null,
+   "parallel": "Mini Diamond",
+   "page": 1
+  },
+  {
+   "id": "o31",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Common",
+   "subjects": 100,
+   "serial_limit": 150,
+   "parallel": "Blue Mini Diamond",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o32",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Common",
+   "subjects": 100,
+   "serial_limit": 99,
+   "parallel": "Green Mini Diamond",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o33",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Common",
+   "subjects": 100,
+   "serial_limit": 75,
+   "parallel": "Purple Mini Diamond",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o34",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Common",
+   "subjects": 100,
+   "serial_limit": 50,
+   "parallel": "Gold Mini Diamond",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o35",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Common",
+   "subjects": 100,
+   "serial_limit": 30,
+   "parallel": "White Mini Diamond",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o36",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Common",
+   "subjects": 100,
+   "serial_limit": 25,
+   "parallel": "Orange Mini Diamond",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o37",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Common",
+   "subjects": 100,
+   "serial_limit": 10,
+   "parallel": "Black Mini Diamond",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o38",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Common",
+   "subjects": 100,
+   "serial_limit": 5,
+   "parallel": "Red Mini Diamond",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o39",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Common",
+   "subjects": 100,
+   "serial_limit": 250,
+   "parallel": "Pink Mini Diamond",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o40",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Common",
+   "subjects": 100,
+   "serial_limit": 199,
+   "parallel": "Aqua Mini Diamond",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
    "id": "o41",
    "kind": "estimate",
    "category": "Base",
    "name": "Base Uncommon",
    "subjects": 100,
-   "estimate": 13703.276835823022,
+   "estimate": 13703.28,
    "serial_limit": null,
    "parallel": "",
    "page": 1
@@ -428,7 +563,7 @@
    "category": "Base",
    "name": "Base Uncommon",
    "subjects": 100,
-   "estimate": 694.5910115882106,
+   "estimate": 694.5910416666666,
    "serial_limit": null,
    "parallel": "Refractor",
    "page": 1
@@ -439,7 +574,7 @@
    "category": "Base",
    "name": "Base Uncommon",
    "subjects": 100,
-   "estimate": 12.935850081393886,
+   "estimate": 12.935854430379747,
    "serial_limit": null,
    "parallel": "Oil Spill Refractor",
    "page": 1
@@ -450,7 +585,7 @@
    "category": "Base",
    "name": "Base Uncommon",
    "subjects": 100,
-   "estimate": 1021.9321564301171,
+   "estimate": 1021.9325,
    "serial_limit": null,
    "parallel": "X-Fractor",
    "page": 1
@@ -593,7 +728,7 @@
    "category": "Base",
    "name": "Base Uncommon",
    "subjects": 100,
-   "estimate": 38.46013039307499,
+   "estimate": 38.46,
    "serial_limit": null,
    "parallel": "Geometric Refractor",
    "page": 1
@@ -742,12 +877,133 @@
    "serial_source": "Print Run Lab: Manually entered numbering"
   },
   {
+   "id": "o71",
+   "kind": "estimate",
+   "category": "Base",
+   "name": "Base Uncommon",
+   "subjects": 100,
+   "estimate": 2136.788888888889,
+   "serial_limit": null,
+   "parallel": "Mini Diamond",
+   "page": 2
+  },
+  {
+   "id": "o72",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Uncommon",
+   "subjects": 100,
+   "serial_limit": 150,
+   "parallel": "Blue Mini Diamond",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o73",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Uncommon",
+   "subjects": 100,
+   "serial_limit": 99,
+   "parallel": "Green Mini Diamond",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o74",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Uncommon",
+   "subjects": 100,
+   "serial_limit": 75,
+   "parallel": "Purple Mini Diamond",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o75",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Uncommon",
+   "subjects": 100,
+   "serial_limit": 50,
+   "parallel": "Gold Mini Diamond",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o76",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Uncommon",
+   "subjects": 100,
+   "serial_limit": 30,
+   "parallel": "White Mini Diamond",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o77",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Uncommon",
+   "subjects": 100,
+   "serial_limit": 25,
+   "parallel": "Orange Mini Diamond",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o78",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Uncommon",
+   "subjects": 100,
+   "serial_limit": 10,
+   "parallel": "Black Mini Diamond",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o79",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Uncommon",
+   "subjects": 100,
+   "serial_limit": 5,
+   "parallel": "Red Mini Diamond",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o80",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Uncommon",
+   "subjects": 100,
+   "serial_limit": 250,
+   "parallel": "Pink Mini Diamond",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o81",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Uncommon",
+   "subjects": 100,
+   "serial_limit": 199,
+   "parallel": "Aqua Mini Diamond",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
    "id": "o82",
    "kind": "estimate",
    "category": "Base",
    "name": "Base Rare",
    "subjects": 100,
-   "estimate": 4567.7589452743405,
+   "estimate": 4567.76,
    "serial_limit": null,
    "parallel": "",
    "page": 2
@@ -758,7 +1014,7 @@
    "category": "Base",
    "name": "Base Rare",
    "subjects": 100,
-   "estimate": 247.5553915265181,
+   "estimate": 247.5553472222222,
    "serial_limit": null,
    "parallel": "Refractor",
    "page": 2
@@ -769,7 +1025,7 @@
    "category": "Base",
    "name": "Base Rare",
    "subjects": 100,
-   "estimate": 5.174340032557555,
+   "estimate": 5.174341772151898,
    "serial_limit": null,
    "parallel": "Oil Spill Refractor",
    "page": 2
@@ -780,7 +1036,7 @@
    "category": "Base",
    "name": "Base Rare",
    "subjects": 100,
-   "estimate": 340.64405214337233,
+   "estimate": 340.64416666666665,
    "serial_limit": null,
    "parallel": "X-Fractor",
    "page": 2
@@ -912,7 +1168,7 @@
    "category": "Base",
    "name": "Base Rare",
    "subjects": 100,
-   "estimate": 28.845097794806243,
+   "estimate": 28.845,
    "serial_limit": null,
    "parallel": "Geometric Refractor",
    "page": 2
@@ -1061,12 +1317,133 @@
    "serial_source": "Print Run Lab: Manually entered numbering"
   },
   {
+   "id": "o111",
+   "kind": "estimate",
+   "category": "Base",
+   "name": "Base Rare",
+   "subjects": 100,
+   "estimate": 712.2629629629629,
+   "serial_limit": null,
+   "parallel": "Mini Diamond",
+   "page": 2
+  },
+  {
+   "id": "o112",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Rare",
+   "subjects": 100,
+   "serial_limit": 150,
+   "parallel": "Blue Mini Diamond",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o113",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Rare",
+   "subjects": 100,
+   "serial_limit": 99,
+   "parallel": "Green Mini Diamond",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o114",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Rare",
+   "subjects": 100,
+   "serial_limit": 75,
+   "parallel": "Purple Mini Diamond",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o115",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Rare",
+   "subjects": 100,
+   "serial_limit": 50,
+   "parallel": "Gold Mini Diamond",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o116",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Rare",
+   "subjects": 100,
+   "serial_limit": 30,
+   "parallel": "White Mini Diamond",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o117",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Rare",
+   "subjects": 100,
+   "serial_limit": 25,
+   "parallel": "Orange Mini Diamond",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o118",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Rare",
+   "subjects": 100,
+   "serial_limit": 10,
+   "parallel": "Black Mini Diamond",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o119",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Rare",
+   "subjects": 100,
+   "serial_limit": 5,
+   "parallel": "Red Mini Diamond",
+   "page": 3,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o120",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Rare",
+   "subjects": 100,
+   "serial_limit": 250,
+   "parallel": "Pink Mini Diamond",
+   "page": 3,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o121",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Rare",
+   "subjects": 100,
+   "serial_limit": 199,
+   "parallel": "Aqua Mini Diamond",
+   "page": 3,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
    "id": "o122",
    "kind": "estimate",
    "category": "Insert",
    "name": "Arrivals",
    "subjects": 30,
-   "estimate": 13699.585657247397,
+   "estimate": 13699.588888888888,
    "serial_limit": null,
    "parallel": "",
    "page": 3
@@ -1077,7 +1454,7 @@
    "category": "Insert",
    "name": "Arrivals",
    "subjects": 30,
-   "estimate": 3772.9228236064714,
+   "estimate": 3772.923611111111,
    "serial_limit": null,
    "parallel": "Refractor",
    "page": 3
@@ -1165,7 +1542,7 @@
    "category": "Insert",
    "name": "Finest Timelines",
    "subjects": 10,
-   "estimate": 19834.869774403724,
+   "estimate": 19834.875,
    "serial_limit": null,
    "parallel": "",
    "page": 3
@@ -1176,7 +1553,7 @@
    "category": "Insert",
    "name": "Finest Timelines",
    "subjects": 10,
-   "estimate": 4227.114893130968,
+   "estimate": 4227.115833333333,
    "serial_limit": null,
    "parallel": "Refractor",
    "page": 3
@@ -1264,7 +1641,7 @@
    "category": "Insert",
    "name": "Worlds Finest",
    "subjects": 35,
-   "estimate": 13050.739843640971,
+   "estimate": 13050.742857142857,
    "serial_limit": null,
    "parallel": "",
    "page": 3
@@ -1275,7 +1652,7 @@
    "category": "Insert",
    "name": "Worlds Finest",
    "subjects": 35,
-   "estimate": 3539.189347538961,
+   "estimate": 3539.190079365079,
    "serial_limit": null,
    "parallel": "Refractor",
    "page": 3
@@ -1363,7 +1740,7 @@
    "category": "Insert",
    "name": "Aura",
    "subjects": 10,
-   "estimate": 49.36684007213475,
+   "estimate": 49.36684341351837,
    "serial_limit": null,
    "parallel": "",
    "page": 3
@@ -1385,7 +1762,7 @@
    "category": "Insert",
    "name": "Gusto",
    "subjects": 20,
-   "estimate": 172.82688750707024,
+   "estimate": 172.8269028453239,
    "serial_limit": null,
    "parallel": "",
    "page": 3
@@ -1429,7 +1806,7 @@
    "category": "Insert",
    "name": "Headliners",
    "subjects": 15,
-   "estimate": 49.37157169286057,
+   "estimate": 49.3715771597318,
    "serial_limit": null,
    "parallel": "",
    "page": 3
@@ -1451,7 +1828,7 @@
    "category": "Insert",
    "name": "Nightmare Fuel",
    "subjects": 20,
-   "estimate": 49.38318338162213,
+   "estimate": 49.38318651577878,
    "serial_limit": null,
    "parallel": "",
    "page": 3
@@ -1473,7 +1850,7 @@
    "category": "Insert",
    "name": "Smashing Through",
    "subjects": 20,
-   "estimate": 172.82688750707024,
+   "estimate": 172.8269028453239,
    "serial_limit": null,
    "parallel": "",
    "page": 3
@@ -1484,7 +1861,7 @@
    "category": "Insert",
    "name": "Smashing Through",
    "subjects": 20,
-   "estimate": 9.937673642220952,
+   "estimate": 9.937674945924755,
    "serial_limit": null,
    "parallel": "Oil Spill Refractor",
    "page": 3
@@ -1517,7 +1894,7 @@
    "category": "Insert",
    "name": "The Man",
    "subjects": 10,
-   "estimate": 172.45270916332544,
+   "estimate": 172.45272477213302,
    "serial_limit": null,
    "parallel": "",
    "page": 3
@@ -1528,7 +1905,7 @@
    "category": "Insert",
    "name": "The Man",
    "subjects": 10,
-   "estimate": 9.728205554730273,
+   "estimate": 9.728203585250931,
    "serial_limit": null,
    "parallel": "Oil Spill Refractor",
    "page": 3
@@ -1561,7 +1938,7 @@
    "category": "Autograph",
    "name": "Finest Auto",
    "subjects": 159,
-   "estimate": 267.8553411901135,
+   "estimate": 267.8552048329393,
    "serial_limit": null,
    "parallel": "",
    "page": 3
@@ -1572,7 +1949,7 @@
    "category": "Autograph",
    "name": "Finest Auto",
    "subjects": 159,
-   "estimate": 139.43141292524234,
+   "estimate": 139.43134083410084,
    "serial_limit": null,
    "parallel": "Refractor",
    "page": 3
@@ -1583,7 +1960,7 @@
    "category": "Autograph",
    "name": "Finest Auto",
    "subjects": 159,
-   "estimate": 71.22394288056213,
+   "estimate": 71.22390614371746,
    "serial_limit": null,
    "parallel": "Sky Blue Refractor",
    "page": 3
@@ -1677,6 +2054,17 @@
    "serial_source": "Print Run Lab: Manually entered numbering"
   },
   {
+   "id": "o187",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Finest Auto",
+   "subjects": 159,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 4,
+   "serial_source": "SuperFractor = 1/1 (Topps standard)"
+  },
+  {
    "id": "o188",
    "kind": "serial",
    "category": "Autograph",
@@ -1737,7 +2125,7 @@
    "category": "Autograph",
    "name": "Finest Ink",
    "subjects": 24,
-   "estimate": 174.23199352093607,
+   "estimate": 174.23190194585615,
    "serial_limit": null,
    "parallel": "",
    "page": 4
@@ -1814,7 +2202,7 @@
    "category": "Autograph",
    "name": "Finest Moments Auto",
    "subjects": 36,
-   "estimate": 166.15517015747236,
+   "estimate": 166.15532898925213,
    "serial_limit": null,
    "parallel": "",
    "page": 4
@@ -1862,6 +2250,17 @@
    "parallel": "Red Refractor",
    "page": 4,
    "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o205",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Finest Moments Auto",
+   "subjects": 36,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 4,
+   "serial_source": "SuperFractor = 1/1 (Topps standard)"
   },
   {
    "id": "o206",
@@ -1913,7 +2312,7 @@
    "category": "Autograph",
    "name": "Finest Personality Auto",
    "subjects": 15,
-   "estimate": 222.59380324670627,
+   "estimate": 222.5936892474863,
    "serial_limit": null,
    "parallel": "",
    "page": 4
@@ -1963,12 +2362,23 @@
    "serial_source": "Print Run Lab: Manually entered numbering"
   },
   {
+   "id": "o215",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Finest Personality Auto",
+   "subjects": 15,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 4,
+   "serial_source": "SuperFractor = 1/1 (Topps standard)"
+  },
+  {
    "id": "o216",
    "kind": "estimate",
    "category": "Insert",
    "name": "Gustographs",
    "subjects": 41,
-   "estimate": 26.736228792952826,
+   "estimate": 26.736215132964595,
    "serial_limit": null,
    "parallel": "",
    "page": 4
@@ -2012,7 +2422,7 @@
    "category": "Autograph",
    "name": "Finest Rookie Patch Auto",
    "subjects": 37,
-   "estimate": 108.33833917923164,
+   "estimate": 108.33828330427303,
    "serial_limit": null,
    "parallel": "",
    "page": 4
@@ -2084,12 +2494,23 @@
    "serial_source": "Print Run Lab: Manually entered numbering"
   },
   {
+   "id": "o236",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Finest Rookie Patch Auto",
+   "subjects": 37,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 4,
+   "serial_source": "SuperFractor = 1/1 (Topps standard)"
+  },
+  {
    "id": "o238",
    "kind": "estimate",
    "category": "Base",
    "name": "Base Super Rare",
    "subjects": 50,
-   "estimate": 148.97381029360812,
+   "estimate": 148.9737037037037,
    "serial_limit": null,
    "parallel": "",
    "page": 4
@@ -2128,12 +2549,265 @@
    "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_finest_baseba"
   },
   {
+   "id": "o242",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "Finest Forces",
+   "subjects": 25,
+   "estimate": 320.5183333333333,
+   "serial_limit": null,
+   "parallel": "",
+   "page": 5
+  },
+  {
+   "id": "o243",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Finest Forces",
+   "subjects": 25,
+   "serial_limit": 50,
+   "parallel": "Gold Mini Diamond",
+   "page": 5,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o244",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Finest Forces",
+   "subjects": 25,
+   "serial_limit": 25,
+   "parallel": "Orange Mini Diamond",
+   "page": 5,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o245",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Finest Forces",
+   "subjects": 25,
+   "serial_limit": 10,
+   "parallel": "Black Mini Diamond",
+   "page": 5,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o246",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Finest Forces",
+   "subjects": 25,
+   "serial_limit": 5,
+   "parallel": "Red Mini Diamond",
+   "page": 5,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o247",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Finest Forces",
+   "subjects": 25,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 5,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_finest_baseba"
+  },
+  {
+   "id": "o248",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "Finest Futures",
+   "subjects": 25,
+   "estimate": 320.5183333333333,
+   "serial_limit": null,
+   "parallel": "",
+   "page": 5
+  },
+  {
+   "id": "o249",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Finest Futures",
+   "subjects": 25,
+   "serial_limit": 50,
+   "parallel": "Gold Mini Diamond",
+   "page": 5,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o250",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Finest Futures",
+   "subjects": 25,
+   "serial_limit": 25,
+   "parallel": "Orange Mini Diamond",
+   "page": 5,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o251",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Finest Futures",
+   "subjects": 25,
+   "serial_limit": 10,
+   "parallel": "Black Mini Diamond",
+   "page": 5,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o252",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Finest Futures",
+   "subjects": 25,
+   "serial_limit": 5,
+   "parallel": "Red Mini Diamond",
+   "page": 5,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o253",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Finest Futures",
+   "subjects": 25,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 5,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_finest_baseba"
+  },
+  {
+   "id": "o254",
+   "kind": "estimate",
+   "category": "Autograph",
+   "name": "Finest Mega Auto",
+   "subjects": 86,
+   "estimate": 333.757375911142,
+   "serial_limit": null,
+   "parallel": "",
+   "page": 5
+  },
+  {
+   "id": "o255",
+   "kind": "estimate",
+   "category": "Autograph",
+   "name": "Finest Mega Auto",
+   "subjects": 86,
+   "estimate": 116.4674176356589,
+   "serial_limit": null,
+   "parallel": "Mini Diamond Refractor",
+   "page": 5
+  },
+  {
+   "id": "o256",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Finest Mega Auto",
+   "subjects": 86,
+   "serial_limit": 199,
+   "parallel": "Aqua Mini Diamond",
+   "page": 5,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o257",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Finest Mega Auto",
+   "subjects": 86,
+   "serial_limit": 150,
+   "parallel": "Blue Mini Diamond",
+   "page": 5,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o258",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Finest Mega Auto",
+   "subjects": 86,
+   "serial_limit": 99,
+   "parallel": "Green Mini Diamond",
+   "page": 5,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o259",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Finest Mega Auto",
+   "subjects": 86,
+   "serial_limit": 75,
+   "parallel": "Purple Mini Diamond",
+   "page": 5,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o260",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Finest Mega Auto",
+   "subjects": 86,
+   "serial_limit": 50,
+   "parallel": "Gold Mini Diamond",
+   "page": 5,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o261",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Finest Mega Auto",
+   "subjects": 86,
+   "serial_limit": 25,
+   "parallel": "Orange Mini Diamond",
+   "page": 5,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o262",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Finest Mega Auto",
+   "subjects": 86,
+   "serial_limit": 10,
+   "parallel": "Black Mini Diamond",
+   "page": 5,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o263",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Finest Mega Auto",
+   "subjects": 86,
+   "serial_limit": 5,
+   "parallel": "Red Mini Diamond",
+   "page": 5,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o264",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Finest Mega Auto",
+   "subjects": 86,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 5,
+   "serial_source": "SuperFractor = 1/1 (Topps standard)"
+  },
+  {
    "id": "o265",
    "kind": "estimate",
    "category": "Insert",
    "name": "Finest Phenoms",
    "subjects": 25,
-   "estimate": 461.5215647168999,
+   "estimate": 461.52,
    "serial_limit": null,
    "parallel": "",
    "page": 5
@@ -2205,376 +2879,16 @@
    "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_finest_baseba"
   },
   {
-   "id": "o31",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Common",
-   "subjects": 100,
-   "serial_limit": 150,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Blue Mini Diamond",
-   "page": 1
-  },
-  {
-   "id": "o32",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Common",
-   "subjects": 100,
-   "serial_limit": 99,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Green Mini Diamond",
-   "page": 1
-  },
-  {
-   "id": "o33",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Common",
-   "subjects": 100,
-   "serial_limit": 75,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Purple Mini Diamond",
-   "page": 1
-  },
-  {
-   "id": "o34",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Common",
-   "subjects": 100,
-   "serial_limit": 50,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Gold Mini Diamond",
-   "page": 1
-  },
-  {
-   "id": "o35",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Common",
-   "subjects": 100,
-   "serial_limit": 30,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "White Mini Diamond",
-   "page": 1
-  },
-  {
-   "id": "o36",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Common",
-   "subjects": 100,
-   "serial_limit": 25,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Orange Mini Diamond",
-   "page": 1
-  },
-  {
-   "id": "o37",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Common",
-   "subjects": 100,
-   "serial_limit": 10,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Black Mini Diamond",
-   "page": 1
-  },
-  {
-   "id": "o38",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Common",
-   "subjects": 100,
-   "serial_limit": 5,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Red Mini Diamond",
-   "page": 1
-  },
-  {
-   "id": "o39",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Common",
-   "subjects": 100,
-   "serial_limit": 250,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Pink Mini Diamond",
-   "page": 1
-  },
-  {
-   "id": "o40",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Common",
-   "subjects": 100,
-   "serial_limit": 199,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Aqua Mini Diamond",
-   "page": 1
-  },
-  {
-   "id": "o72",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Uncommon",
-   "subjects": 100,
-   "serial_limit": 150,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Blue Mini Diamond",
-   "page": 2
-  },
-  {
-   "id": "o73",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Uncommon",
-   "subjects": 100,
-   "serial_limit": 99,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Green Mini Diamond",
-   "page": 2
-  },
-  {
-   "id": "o74",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Uncommon",
-   "subjects": 100,
-   "serial_limit": 75,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Purple Mini Diamond",
-   "page": 2
-  },
-  {
-   "id": "o75",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Uncommon",
-   "subjects": 100,
-   "serial_limit": 50,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Gold Mini Diamond",
-   "page": 2
-  },
-  {
-   "id": "o76",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Uncommon",
-   "subjects": 100,
-   "serial_limit": 30,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "White Mini Diamond",
-   "page": 2
-  },
-  {
-   "id": "o77",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Uncommon",
-   "subjects": 100,
-   "serial_limit": 25,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Orange Mini Diamond",
-   "page": 2
-  },
-  {
-   "id": "o78",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Uncommon",
-   "subjects": 100,
-   "serial_limit": 10,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Black Mini Diamond",
-   "page": 2
-  },
-  {
-   "id": "o79",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Uncommon",
-   "subjects": 100,
-   "serial_limit": 5,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Red Mini Diamond",
-   "page": 2
-  },
-  {
-   "id": "o80",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Uncommon",
-   "subjects": 100,
-   "serial_limit": 250,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Pink Mini Diamond",
-   "page": 2
-  },
-  {
-   "id": "o81",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Uncommon",
-   "subjects": 100,
-   "serial_limit": 199,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Aqua Mini Diamond",
-   "page": 2
-  },
-  {
-   "id": "o112",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Rare",
-   "subjects": 100,
-   "serial_limit": 150,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Blue Mini Diamond",
-   "page": 2
-  },
-  {
-   "id": "o113",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Rare",
-   "subjects": 100,
-   "serial_limit": 99,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Green Mini Diamond",
-   "page": 2
-  },
-  {
-   "id": "o114",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Rare",
-   "subjects": 100,
-   "serial_limit": 75,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Purple Mini Diamond",
-   "page": 2
-  },
-  {
-   "id": "o115",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Rare",
-   "subjects": 100,
-   "serial_limit": 50,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Gold Mini Diamond",
-   "page": 2
-  },
-  {
-   "id": "o116",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Rare",
-   "subjects": 100,
-   "serial_limit": 30,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "White Mini Diamond",
-   "page": 2
-  },
-  {
-   "id": "o117",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Rare",
-   "subjects": 100,
-   "serial_limit": 25,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Orange Mini Diamond",
-   "page": 2
-  },
-  {
-   "id": "o118",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Rare",
-   "subjects": 100,
-   "serial_limit": 10,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Black Mini Diamond",
-   "page": 2
-  },
-  {
-   "id": "o119",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Rare",
-   "subjects": 100,
-   "serial_limit": 5,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Red Mini Diamond",
-   "page": 3
-  },
-  {
-   "id": "o120",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Rare",
-   "subjects": 100,
-   "serial_limit": 250,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Pink Mini Diamond",
-   "page": 3
-  },
-  {
-   "id": "o121",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Rare",
-   "subjects": 100,
-   "serial_limit": 199,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Aqua Mini Diamond",
-   "page": 3
-  },
-  {
-   "id": "o30",
-   "category": "Base",
-   "name": "Base Common",
-   "subjects": 100,
-   "parallel": "Mini Diamond",
-   "page": 1,
+   "id": "card-accounting-base",
    "kind": "estimate",
-   "estimate": 6410.365473401701,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 5.6,
-   "worst_anchor": "Base Cards Common Superfractor"
-  },
-  {
-   "id": "o71",
    "category": "Base",
-   "name": "Base Uncommon",
+   "name": "Base Common",
    "subjects": 100,
-   "parallel": "Mini Diamond",
-   "page": 2,
-   "kind": "estimate",
-   "estimate": 2136.7884911339006,
+   "estimate": 92448.28749428417,
    "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 5.6,
-   "worst_anchor": "Base Cards Common Superfractor"
-  },
-  {
-   "id": "o111",
-   "category": "Base",
-   "name": "Base Rare",
-   "subjects": 100,
-   "parallel": "Mini Diamond",
-   "page": 2,
-   "kind": "estimate",
-   "estimate": 712.2628303779668,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 5.6,
-   "worst_anchor": "Base Cards Common Superfractor"
+   "parallel": "",
+   "page": null,
+   "basis": "card_accounting"
   },
   {
    "id": "o140",
@@ -2584,7 +2898,7 @@
    "parallel": "",
    "page": 3,
    "kind": "estimate",
-   "estimate": 15065.853044396508,
+   "estimate": 15065.856666666665,
    "serial_limit": null
   },
   {
@@ -2595,7 +2909,7 @@
    "parallel": "Refractor",
    "page": 3,
    "kind": "estimate",
-   "estimate": 3886.4708409875952,
+   "estimate": 3886.4716666666664,
    "serial_limit": null
   },
   {
@@ -2683,7 +2997,7 @@
    "parallel": "",
    "page": 4,
    "kind": "estimate",
-   "estimate": 50.4632743624564,
+   "estimate": 50.46324869065116,
    "serial_limit": null
   },
   {
@@ -2726,9 +3040,9 @@
    "subjects": 13,
    "parallel": "Superfractor",
    "page": 4,
-   "kind": "listed",
-   "serial_limit": null,
-   "listed_reason": "the serial on this row is only assumed"
+   "kind": "serial",
+   "serial_limit": 1,
+   "serial_source": "SuperFractor = 1/1 (Topps standard)"
   },
   {
    "id": "o225",
@@ -2738,7 +3052,7 @@
    "parallel": "",
    "page": 4,
    "kind": "estimate",
-   "estimate": 15.404560117050654,
+   "estimate": 15.404550806411766,
    "serial_limit": null
   },
   {
@@ -2770,9 +3084,9 @@
    "subjects": 20,
    "parallel": "Superfractor",
    "page": 4,
-   "kind": "listed",
-   "serial_limit": null,
-   "listed_reason": "the serial on this row is only assumed"
+   "kind": "serial",
+   "serial_limit": 1,
+   "serial_source": "SuperFractor = 1/1 (Topps standard)"
   },
   {
    "id": "o237",
@@ -2784,315 +3098,6 @@
    "kind": "listed",
    "serial_limit": null,
    "listed_reason": "no print run can be determined from the odds"
-  },
-  {
-   "id": "o242",
-   "category": "Insert",
-   "name": "Finest Forces",
-   "subjects": 25,
-   "parallel": "",
-   "page": 5,
-   "kind": "estimate",
-   "estimate": 320.5182736700851,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 5.6,
-   "worst_anchor": "Base Cards Common Superfractor"
-  },
-  {
-   "id": "o243",
-   "category": "Insert",
-   "name": "Finest Forces",
-   "subjects": 25,
-   "parallel": "Gold Mini Diamond",
-   "page": 5,
-   "kind": "serial",
-   "serial_limit": 50,
-   "serial_source": "Print Run Lab: Manually entered numbering"
-  },
-  {
-   "id": "o244",
-   "category": "Insert",
-   "name": "Finest Forces",
-   "subjects": 25,
-   "parallel": "Orange Mini Diamond",
-   "page": 5,
-   "kind": "serial",
-   "serial_limit": 25,
-   "serial_source": "Print Run Lab: Manually entered numbering"
-  },
-  {
-   "id": "o245",
-   "category": "Insert",
-   "name": "Finest Forces",
-   "subjects": 25,
-   "parallel": "Black Mini Diamond",
-   "page": 5,
-   "kind": "serial",
-   "serial_limit": 10,
-   "serial_source": "Print Run Lab: Manually entered numbering"
-  },
-  {
-   "id": "o246",
-   "category": "Insert",
-   "name": "Finest Forces",
-   "subjects": 25,
-   "parallel": "Red Mini Diamond",
-   "page": 5,
-   "kind": "serial",
-   "serial_limit": 5,
-   "serial_source": "Print Run Lab: Manually entered numbering"
-  },
-  {
-   "id": "o247",
-   "category": "Insert",
-   "name": "Finest Forces",
-   "subjects": 25,
-   "parallel": "Superfractor",
-   "page": 5,
-   "kind": "serial",
-   "serial_limit": 1,
-   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_finest_baseba"
-  },
-  {
-   "id": "o248",
-   "category": "Insert",
-   "name": "Finest Futures",
-   "subjects": 25,
-   "parallel": "",
-   "page": 5,
-   "kind": "estimate",
-   "estimate": 320.5182736700851,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 5.6,
-   "worst_anchor": "Base Cards Common Superfractor"
-  },
-  {
-   "id": "o249",
-   "category": "Insert",
-   "name": "Finest Futures",
-   "subjects": 25,
-   "parallel": "Gold Mini Diamond",
-   "page": 5,
-   "kind": "serial",
-   "serial_limit": 50,
-   "serial_source": "Print Run Lab: Manually entered numbering"
-  },
-  {
-   "id": "o250",
-   "category": "Insert",
-   "name": "Finest Futures",
-   "subjects": 25,
-   "parallel": "Orange Mini Diamond",
-   "page": 5,
-   "kind": "serial",
-   "serial_limit": 25,
-   "serial_source": "Print Run Lab: Manually entered numbering"
-  },
-  {
-   "id": "o251",
-   "category": "Insert",
-   "name": "Finest Futures",
-   "subjects": 25,
-   "parallel": "Black Mini Diamond",
-   "page": 5,
-   "kind": "serial",
-   "serial_limit": 10,
-   "serial_source": "Print Run Lab: Manually entered numbering"
-  },
-  {
-   "id": "o252",
-   "category": "Insert",
-   "name": "Finest Futures",
-   "subjects": 25,
-   "parallel": "Red Mini Diamond",
-   "page": 5,
-   "kind": "serial",
-   "serial_limit": 5,
-   "serial_source": "Print Run Lab: Manually entered numbering"
-  },
-  {
-   "id": "o253",
-   "category": "Insert",
-   "name": "Finest Futures",
-   "subjects": 25,
-   "parallel": "Superfractor",
-   "page": 5,
-   "kind": "serial",
-   "serial_limit": 1,
-   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_finest_baseba"
-  },
-  {
-   "id": "o254",
-   "category": "Autograph",
-   "name": "Finest Mega Autographs",
-   "subjects": 86,
-   "parallel": "",
-   "page": 5,
-   "kind": "estimate",
-   "estimate": 333.7573137834971,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 5.6,
-   "worst_anchor": "Base Cards Common Superfractor"
-  },
-  {
-   "id": "o255",
-   "category": "Autograph",
-   "name": "Finest Mega Autographs",
-   "subjects": 86,
-   "parallel": "Mini Diamond Refractor",
-   "page": 5,
-   "kind": "estimate",
-   "estimate": 116.46739595569952,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 5.6,
-   "worst_anchor": "Base Cards Common Superfractor"
-  },
-  {
-   "id": "o256",
-   "category": "Autograph",
-   "name": "Finest Mega Autographs",
-   "subjects": 86,
-   "parallel": "Aqua Mini Diamond",
-   "page": 5,
-   "kind": "serial",
-   "serial_limit": 199,
-   "serial_source": "Print Run Lab: Manually entered numbering"
-  },
-  {
-   "id": "o257",
-   "category": "Autograph",
-   "name": "Finest Mega Autographs",
-   "subjects": 86,
-   "parallel": "Blue Mini Diamond",
-   "page": 5,
-   "kind": "serial",
-   "serial_limit": 150,
-   "serial_source": "Print Run Lab: Manually entered numbering"
-  },
-  {
-   "id": "o258",
-   "category": "Autograph",
-   "name": "Finest Mega Autographs",
-   "subjects": 86,
-   "parallel": "Green Mini Diamond",
-   "page": 5,
-   "kind": "serial",
-   "serial_limit": 99,
-   "serial_source": "Print Run Lab: Manually entered numbering"
-  },
-  {
-   "id": "o259",
-   "category": "Autograph",
-   "name": "Finest Mega Autographs",
-   "subjects": 86,
-   "parallel": "Purple Mini Diamond",
-   "page": 5,
-   "kind": "serial",
-   "serial_limit": 75,
-   "serial_source": "Print Run Lab: Manually entered numbering"
-  },
-  {
-   "id": "o260",
-   "category": "Autograph",
-   "name": "Finest Mega Autographs",
-   "subjects": 86,
-   "parallel": "Gold Mini Diamond",
-   "page": 5,
-   "kind": "serial",
-   "serial_limit": 50,
-   "serial_source": "Print Run Lab: Manually entered numbering"
-  },
-  {
-   "id": "o261",
-   "category": "Autograph",
-   "name": "Finest Mega Autographs",
-   "subjects": 86,
-   "parallel": "Orange Mini Diamond",
-   "page": 5,
-   "kind": "serial",
-   "serial_limit": 25,
-   "serial_source": "Print Run Lab: Manually entered numbering"
-  },
-  {
-   "id": "o262",
-   "category": "Autograph",
-   "name": "Finest Mega Autographs",
-   "subjects": 86,
-   "parallel": "Black Mini Diamond",
-   "page": 5,
-   "kind": "serial",
-   "serial_limit": 10,
-   "serial_source": "Print Run Lab: Manually entered numbering"
-  },
-  {
-   "id": "o263",
-   "category": "Autograph",
-   "name": "Finest Mega Autographs",
-   "subjects": 86,
-   "parallel": "Red Mini Diamond",
-   "page": 5,
-   "kind": "serial",
-   "serial_limit": 5,
-   "serial_source": "Print Run Lab: Manually entered numbering"
-  },
-  {
-   "id": "o264",
-   "category": "Autograph",
-   "name": "Finest Mega Autographs",
-   "subjects": 86,
-   "parallel": "Superfractor",
-   "page": 5,
-   "kind": "listed",
-   "serial_limit": null,
-   "listed_reason": "the serial on this row is only assumed"
-  },
-  {
-   "id": "o187",
-   "kind": "listed",
-   "category": "Autograph",
-   "name": "Finest Auto",
-   "subjects": 159,
-   "serial_limit": null,
-   "parallel": "Superfractor",
-   "page": 4,
-   "listed_reason": "the serial on this row is only assumed"
-  },
-  {
-   "id": "o205",
-   "kind": "listed",
-   "category": "Autograph",
-   "name": "Finest Moments Auto",
-   "subjects": 36,
-   "serial_limit": null,
-   "parallel": "Superfractor",
-   "page": 4,
-   "listed_reason": "the serial on this row is only assumed"
-  },
-  {
-   "id": "o215",
-   "kind": "listed",
-   "category": "Autograph",
-   "name": "Finest Personality Auto",
-   "subjects": 15,
-   "serial_limit": null,
-   "parallel": "Superfractor",
-   "page": 4,
-   "listed_reason": "the serial on this row is only assumed"
-  },
-  {
-   "id": "o236",
-   "kind": "listed",
-   "category": "Autograph",
-   "name": "Finest Rookie Patch Auto",
-   "subjects": 37,
-   "serial_limit": null,
-   "parallel": "Superfractor",
-   "page": 4,
-   "listed_reason": "the serial on this row is only assumed"
   }
  ],
  "replaces_source": {
