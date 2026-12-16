@@ -12,7 +12,7 @@
  },
  "sources": {
   "estimate_url": "https://sentinel.chasingmajors.com/print-run-lab/?project=prl_1b64717a",
-  "reviewed_date": "2026-12-13"
+  "reviewed_date": "2026-12-16"
  },
  "method": {
   "name": "print_run_lab_estimates_v1",
@@ -21,7 +21,7 @@
  "lab_provenance": {
   "status": "published",
   "project_id": "prl_1b64717a-f77d-4373-9f44-70a640ef91a9",
-  "revision_id": "53fca374-5241-4361-8581-069285daa86b",
+  "revision_id": "a1bc23cf-bee2-4fab-bc6d-921b0945706d",
   "note": "project_id and revision_id are filled after the owner publishes this project in Print Run Lab.",
   "model_version": "weighted-median-v1",
   "engine_sha256": "6cdac98700c0f07d479532729a9515fe4e59f157e237570bd628c731aece3709",
@@ -59,15 +59,15 @@
   "families_not_in_cv": [],
   "card_accounting": {
    "version": "card-accounting/1",
-   "baseRowId": null,
+   "baseRowId": "o1",
    "baseFamilyId": "f0",
    "baseFamilyName": "BASE CARDS",
    "baseSetSize": 300,
-   "perBaseCardOdds": null,
+   "perBaseCardOdds": 8869.653032866938,
    "status": "uncalibrated_packs",
    "methodUsed": "experimental-fit",
-   "validated": false,
-   "validatedAt": null,
+   "validated": true,
+   "validatedAt": "2026-12-14",
    "non_base_rows": 0
   },
   "source_documents": {
@@ -76,7 +76,8 @@
   },
   "excluded": {
    "serial assumed (color ladder / SuperFractor rule)": 5,
-   "published (was held): provisional estimate": 32,
+   "published (was held): provisional estimate": 14,
+   "published (was held): estimate (set name not in CV)": 18,
    "published (was held): serial": 80,
    "published (was held): listed without print run": 17
   },
@@ -103,7 +104,8 @@
    "estimate": 8869.653032866938,
    "serial_limit": null,
    "parallel": "X-Fractor",
-   "page": 1
+   "page": 1,
+   "bound": "at_least"
   },
   {
    "id": "o2",
@@ -2408,10 +2410,7 @@
    "page": 2,
    "kind": "estimate",
    "estimate": 179.6839135677715,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 0.4,
-   "worst_anchor": "NUMBERS LIVE FOREVER SUPERFRACTOR"
+   "serial_limit": null
   },
   {
    "id": "o69",
@@ -2450,10 +2449,7 @@
    "page": 2,
    "kind": "estimate",
    "estimate": 84838.08316105415,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 0.8,
-   "worst_anchor": "1991 TOPPS BASEBALL GEOMETRIC"
+   "serial_limit": null
   },
   {
    "id": "o72",
@@ -2635,10 +2631,7 @@
    "page": 2,
    "kind": "estimate",
    "estimate": 33655.96923465692,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 0.5,
-   "worst_anchor": "NUMBERS LIVE FOREVER SUPERFRACTOR"
+   "serial_limit": null
   },
   {
    "id": "o102",
@@ -2726,10 +2719,7 @@
    "page": 2,
    "kind": "estimate",
    "estimate": 4609.864689256141,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 4.1,
-   "worst_anchor": "1991 TOPPS BASEBALL GEOMETRIC"
+   "serial_limit": null
   },
   {
    "id": "o110",
@@ -2817,10 +2807,7 @@
    "page": 3,
    "kind": "estimate",
    "estimate": 90.95261580845099,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 0.4,
-   "worst_anchor": "NUMBERS LIVE FOREVER SUPERFRACTOR"
+   "serial_limit": null
   },
   {
    "id": "o118",
@@ -2881,10 +2868,7 @@
    "page": 3,
    "kind": "estimate",
    "estimate": 202.04650498853619,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 0.4,
-   "worst_anchor": "NUMBERS LIVE FOREVER SUPERFRACTOR"
+   "serial_limit": null
   },
   {
    "id": "o151",
@@ -2895,10 +2879,7 @@
    "page": 3,
    "kind": "estimate",
    "estimate": 151.88331420201837,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 0.5,
-   "worst_anchor": "NUMBERS LIVE FOREVER SUPERFRACTOR"
+   "serial_limit": null
   },
   {
    "id": "o152",
@@ -2909,10 +2890,7 @@
    "page": 3,
    "kind": "estimate",
    "estimate": 99.17705887451521,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 0.5,
-   "worst_anchor": "NUMBERS LIVE FOREVER SUPERFRACTOR"
+   "serial_limit": null
   },
   {
    "id": "o153",
@@ -2923,10 +2901,7 @@
    "page": 3,
    "kind": "estimate",
    "estimate": 52.14067155744017,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 0.4,
-   "worst_anchor": "NUMBERS LIVE FOREVER SUPERFRACTOR"
+   "serial_limit": null
   },
   {
    "id": "o169",
@@ -3020,10 +2995,7 @@
    "page": 4,
    "kind": "estimate",
    "estimate": 50.26216641857238,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 0.5,
-   "worst_anchor": "NUMBERS LIVE FOREVER SUPERFRACTOR"
+   "serial_limit": null
   },
   {
    "id": "o190",
@@ -3095,10 +3067,7 @@
    "page": 4,
    "kind": "estimate",
    "estimate": 20.39768126332249,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 3.9,
-   "worst_anchor": "1991 TOPPS BASEBALL GEOMETRIC"
+   "serial_limit": null
   },
   {
    "id": "o220",
@@ -3142,10 +3111,7 @@
    "page": 4,
    "kind": "estimate",
    "estimate": 103.66976793404568,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 0.4,
-   "worst_anchor": "NUMBERS LIVE FOREVER SUPERFRACTOR"
+   "serial_limit": null
   },
   {
    "id": "o225",
@@ -3178,10 +3144,7 @@
    "page": 4,
    "kind": "estimate",
    "estimate": 1771.6293682821035,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 2.6,
-   "worst_anchor": "1991 TOPPS BASEBALL GEOMETRIC"
+   "serial_limit": null
   },
   {
    "id": "o228",
@@ -3591,10 +3554,7 @@
    "page": 6,
    "kind": "estimate",
    "estimate": 25.103158059247196,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 3.1,
-   "worst_anchor": "1991 TOPPS BASEBALL GEOMETRIC"
+   "serial_limit": null
   },
   {
    "id": "o296",
@@ -3605,10 +3565,7 @@
    "page": 6,
    "kind": "estimate",
    "estimate": 40.76021096874282,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 2.7,
-   "worst_anchor": "1991 TOPPS BASEBALL GEOMETRIC"
+   "serial_limit": null
   },
   {
    "id": "o297",
@@ -3685,10 +3642,7 @@
    "page": 6,
    "kind": "estimate",
    "estimate": 24.691642231218708,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 2.5,
-   "worst_anchor": "1991 TOPPS BASEBALL GEOMETRIC"
+   "serial_limit": null
   },
   {
    "id": "o309",
@@ -3812,10 +3766,7 @@
    "page": 7,
    "kind": "estimate",
    "estimate": 3.9184765438751135,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 3.4,
-   "worst_anchor": "1991 TOPPS BASEBALL GEOMETRIC"
+   "serial_limit": null
   },
   {
    "id": "o347",
@@ -3826,10 +3777,7 @@
    "page": 7,
    "kind": "estimate",
    "estimate": 4.170132524688432,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 1.1,
-   "worst_anchor": "1991 TOPPS BASEBALL GEOMETRIC"
+   "serial_limit": null
   },
   {
    "id": "o100",
