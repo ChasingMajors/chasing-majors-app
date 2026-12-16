@@ -12,7 +12,7 @@
  },
  "sources": {
   "estimate_url": "https://sentinel.chasingmajors.com/print-run-lab/?project=prl_38ce868e",
-  "reviewed_date": "2026-12-13"
+  "reviewed_date": "2026-12-16"
  },
  "method": {
   "name": "print_run_lab_estimates_v1",
@@ -21,7 +21,7 @@
  "lab_provenance": {
   "status": "published",
   "project_id": "prl_38ce868e-db3c-4b44-9456-a0ae63a9438f",
-  "revision_id": "f0e89664-cd36-4380-8c08-1c61cd14f6db",
+  "revision_id": "c4186ce4-cb6b-4b8d-af66-79fabad23925",
   "note": "project_id and revision_id are filled after the owner publishes this project in Print Run Lab.",
   "model_version": "weighted-median-v1",
   "engine_sha256": "6cdac98700c0f07d479532729a9515fe4e59f157e237570bd628c731aece3709",
@@ -70,8 +70,8 @@
    "basePerPack": -0.6898743267504488,
    "status": "doesnt_fit",
    "oddsCoverPack": true,
-   "validated": false,
-   "validatedAt": null,
+   "validated": true,
+   "validatedAt": "2026-12-17",
    "non_base_rows": 92
   },
   "source_documents": {
