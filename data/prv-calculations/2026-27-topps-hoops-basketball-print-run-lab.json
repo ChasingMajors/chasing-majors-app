@@ -44,8 +44,8 @@
    "relic_handling": "hold"
   },
   "counts": {
-   "rows": 326,
-   "published": 325,
+   "rows": 327,
+   "published": 326,
    "held": 1,
    "held_by_reason": {
     "zero/undetermined base-fit per-card estimate": 1
@@ -55,17 +55,17 @@
   "families_not_in_cv": [],
   "card_accounting": {
    "version": "card-accounting/1",
-   "baseRowId": "o13",
+   "baseRowId": null,
    "baseFamilyId": "f0",
    "baseFamilyName": "BASE CARDS",
    "baseSetSize": 260,
-   "perBaseCardOdds": 132.80384615384617,
+   "perBaseCardOdds": null,
    "cardsPrinted": 102145516,
-   "nonBaseCards": 29754874.919245888,
-   "baseCards": 72390641.08075412,
+   "nonBaseCards": 29789403.919245888,
+   "baseCards": 72356112.08075412,
    "byKind": {
     "Base (numbered)": 878100,
-    "Base (pack odds)": 23229040.757551715,
+    "Base (pack odds)": 23263569.757551715,
     "Insert (pack odds)": 5132950.946982796,
     "Insert (numbered)": 257850,
     "Autograph / memorabilia (pack odds)": 158640.21471139876,
@@ -73,14 +73,15 @@
    },
    "notCounted": [],
    "otherOneToOne": [
+    "BASE CARDS ORANGE HOOPS",
     "BASE CARDS ALL STARS"
    ],
    "basePerPack": null,
    "status": "ok",
-   "perBaseCard": 278425.54261828505,
+   "perBaseCard": 278292.7387721312,
    "validated": true,
    "validatedAt": "2026-12-17",
-   "non_base_rows": 325
+   "non_base_rows": 326
   },
   "source_documents": {
    "odds_pdf": "2026-27-Topps-Hoops-Basketball_Odds.pdf",
@@ -241,12 +242,10 @@
    "category": "Base",
    "name": "BASE CARDS",
    "subjects": 260,
-   "estimate": 278425.54261828505,
+   "estimate": 132.80384615384617,
    "serial_limit": null,
    "parallel": "Orange Hoops",
-   "page": 1,
-   "basis": "card_accounting",
-   "estimate_from_odds": 132.80384615384617
+   "page": 1
   },
   {
    "id": "o14",
@@ -3668,6 +3667,18 @@
    "parallel": "Light Burst Magenta",
    "page": 7,
    "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-27"
+  },
+  {
+   "id": "card-accounting-base",
+   "kind": "estimate",
+   "category": "Base",
+   "name": "BASE CARDS",
+   "subjects": 260,
+   "estimate": 278292.7387721312,
+   "serial_limit": null,
+   "parallel": "",
+   "page": null,
+   "basis": "card_accounting"
   },
   {
    "id": "o325",
