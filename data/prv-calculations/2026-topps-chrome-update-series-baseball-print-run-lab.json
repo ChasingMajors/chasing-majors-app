@@ -12,7 +12,7 @@
  },
  "sources": {
   "estimate_url": "https://sentinel.chasingmajors.com/print-run-lab/?project=prl_b4a68be3",
-  "reviewed_date": "2026-12-12"
+  "reviewed_date": "2026-12-16"
  },
  "method": {
   "name": "print_run_lab_estimates_v1",
@@ -21,7 +21,7 @@
  "lab_provenance": {
   "status": "published",
   "project_id": "prl_b4a68be3-adca-44bd-b30b-1a975299ed0f",
-  "revision_id": "d50510d9-a359-4fbd-ad05-014b5943f93e",
+  "revision_id": "6ba2d159-0cd6-4f06-bcb8-686ee6843d58",
   "note": "project_id and revision_id are filled after the owner publishes this project in Print Run Lab.",
   "model_version": "weighted-median-v1",
   "engine_sha256": "6cdac98700c0f07d479532729a9515fe4e59f157e237570bd628c731aece3709",
@@ -45,25 +45,55 @@
    "relic_handling": "hold"
   },
   "counts": {
-   "rows": 440,
-   "published": 388,
-   "held": 52,
+   "rows": 441,
+   "published": 406,
+   "held": 35,
    "held_by_reason": {
-    "max change": 18,
-    "subset not in the CV checklist for this product": 9,
+    "subset not in the CV checklist for this product": 10,
     "zero/undetermined base-fit per-card estimate": 25
    },
    "relic_rows_held": 0
   },
   "families_not_in_cv": [],
+  "card_accounting": {
+   "version": "card-accounting/1",
+   "baseRowId": null,
+   "baseFamilyId": "0d894ab5-9258-4e05-85c5-dd83d8b5d710",
+   "baseFamilyName": "Base",
+   "baseSetSize": 200,
+   "perBaseCardOdds": null,
+   "cardsPrinted": 48331713,
+   "nonBaseCards": 18299576.26114029,
+   "baseCards": 30032136.73885971,
+   "byKind": {
+    "Base (pack odds)": 10097250.202511156,
+    "Base (numbered)": 759350,
+    "Insert (pack odds)": 6732948.020606743,
+    "Insert (numbered)": 84167,
+    "Autograph / memorabilia (pack odds)": 129299.03802238849,
+    "Autograph / memorabilia (numbered)": 496562
+   },
+   "notCounted": [],
+   "otherOneToOne": [
+    "BASE REFRACTOR",
+    "BASE X-FRACTOR",
+    "BASE GEOMETRIC REFRACTOR"
+   ],
+   "basePerPack": null,
+   "status": "ok",
+   "perBaseCard": 150160.68369429855,
+   "validated": true,
+   "validatedAt": "2026-12-17",
+   "non_base_rows": 440
+  },
   "source_documents": {
    "odds_pdf": "2026 Topps Chrome Update Series Baseball Odds.pdf",
    "checklist_pdf": "2026_Chrome_Updates_Checklist.pdf"
   },
   "excluded": {
    "serial assumed (color ladder / SuperFractor rule)": 1,
-   "published (was held): provisional estimate": 10,
-   "published (was held): serial": 33,
+   "published (was held): estimate (set name not in CV)": 4,
+   "published (was held): serial": 28,
    "published (was held): listed without print run": 4
   },
   "serial_policy": "Serials published only when entered by the owner in Print Run Lab or listed in CV; color-ladder and SuperFractor assumptions are not published."
@@ -75,7 +105,7 @@
    "category": "Base",
    "name": "Base Cards",
    "subjects": 200,
-   "estimate": 23332.904599632384,
+   "estimate": 23332.901666666665,
    "serial_limit": null,
    "parallel": "Refractor",
    "page": 1
@@ -86,7 +116,7 @@
    "category": "Base",
    "name": "Base Cards",
    "subjects": 200,
-   "estimate": 2334.7477154900425,
+   "estimate": 2334.748,
    "serial_limit": null,
    "parallel": "Prism Refractor",
    "page": 1
@@ -97,7 +127,7 @@
    "category": "Base",
    "name": "Base Cards",
    "subjects": 200,
-   "estimate": 5201.978775281887,
+   "estimate": 5201.97875,
    "serial_limit": null,
    "parallel": "Raywave Refractor",
    "page": 1
@@ -108,7 +138,7 @@
    "category": "Base",
    "name": "Base Cards",
    "subjects": 200,
-   "estimate": 11404.356548718146,
+   "estimate": 11404.355,
    "serial_limit": null,
    "parallel": "X-Fractor",
    "page": 1
@@ -119,7 +149,7 @@
    "category": "Base",
    "name": "Base Cards",
    "subjects": 200,
-   "estimate": 684.1838897989072,
+   "estimate": 684.18,
    "serial_limit": null,
    "parallel": "Geometric Refractor",
    "page": 1
@@ -130,7 +160,7 @@
    "category": "Base",
    "name": "Base Cards",
    "subjects": 200,
-   "estimate": 2972.5593001610778,
+   "estimate": 2972.5592857142856,
    "serial_limit": null,
    "parallel": "Red White And Blue Refractor",
    "page": 1
@@ -141,7 +171,7 @@
    "category": "Base",
    "name": "Base Cards",
    "subjects": 200,
-   "estimate": 2972.5593001610778,
+   "estimate": 2972.5592857142856,
    "serial_limit": null,
    "parallel": "Baseball Seams Refractor",
    "page": 1
@@ -152,10 +182,21 @@
    "category": "Base",
    "name": "Base Cards",
    "subjects": 200,
-   "estimate": 416.9192349089361,
+   "estimate": 416.9192857142857,
    "serial_limit": null,
    "parallel": "Negative Refractor",
    "page": 1
+  },
+  {
+   "id": "o8",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Cards",
+   "subjects": 200,
+   "serial_limit": 275,
+   "parallel": "Yellow Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
   },
   {
    "id": "o9",
@@ -631,6 +672,28 @@
    "serial_source": "Print Run Lab: Manually entered numbering"
   },
   {
+   "id": "o53",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base Cards",
+   "subjects": 200,
+   "serial_limit": 13,
+   "parallel": "Molten Mercury",
+   "page": 2,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o54",
+   "kind": "estimate",
+   "category": "Base",
+   "name": "Base Cards",
+   "subjects": 200,
+   "estimate": 857.7316666666666,
+   "serial_limit": null,
+   "parallel": "Wave Refractor",
+   "page": 2
+  },
+  {
    "id": "o55",
    "kind": "serial",
    "category": "Base",
@@ -724,7 +787,7 @@
    "category": "Insert",
    "name": "BASE CARD CUPFRACTOR VARIATION",
    "subjects": 12,
-   "estimate": 204.99283677392896,
+   "estimate": 204.99262382490699,
    "serial_limit": null,
    "parallel": "",
    "page": 2
@@ -785,12 +848,34 @@
    "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-to"
   },
   {
+   "id": "o71",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "ALTER EGO SUPER HEROES",
+   "subjects": 10,
+   "estimate": 101.95005552374458,
+   "serial_limit": null,
+   "parallel": "Refractor",
+   "page": 2
+  },
+  {
+   "id": "o72",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "ALTER EGO SUPER HEROES",
+   "subjects": 10,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 2,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-to"
+  },
+  {
    "id": "o73",
    "kind": "estimate",
    "category": "Insert",
    "name": "AUTUMN ASCENSIONS",
    "subjects": 30,
-   "estimate": 50527.10460522254,
+   "estimate": 50527.10555555555,
    "serial_limit": null,
    "parallel": "",
    "page": 2
@@ -878,7 +963,7 @@
    "category": "Insert",
    "name": "AUTUMN ASCENSIONS",
    "subjects": 30,
-   "estimate": 506.8028813325238,
+   "estimate": 506.8,
    "serial_limit": null,
    "parallel": "Geometric Refractor",
    "page": 2
@@ -889,7 +974,7 @@
    "category": "Insert",
    "name": "CELEBRACION",
    "subjects": 20,
-   "estimate": 510.12703443193925,
+   "estimate": 510.1269952624649,
    "serial_limit": null,
    "parallel": "Refractor",
    "page": 2
@@ -966,7 +1051,7 @@
    "category": "Insert",
    "name": "CHROMATIC CORNERSTONES",
    "subjects": 25,
-   "estimate": 2709.6045932268507,
+   "estimate": 2709.604380952381,
    "serial_limit": null,
    "parallel": "",
    "page": 2
@@ -1054,7 +1139,7 @@
    "category": "Insert",
    "name": "CLUTCH GENE",
    "subjects": 25,
-   "estimate": 11425.981032468304,
+   "estimate": 11425.983999999999,
    "serial_limit": null,
    "parallel": "",
    "page": 2
@@ -1142,7 +1227,7 @@
    "category": "Insert",
    "name": "DIAMOND IMPACT",
    "subjects": 30,
-   "estimate": 50527.10460522254,
+   "estimate": 50527.10555555555,
    "serial_limit": null,
    "parallel": "",
    "page": 3
@@ -1230,7 +1315,7 @@
    "category": "Insert",
    "name": "DIAMOND IMPACT",
    "subjects": 30,
-   "estimate": 506.8028813325238,
+   "estimate": 506.8,
    "serial_limit": null,
    "parallel": "Geometric Refractor",
    "page": 3
@@ -1241,7 +1326,7 @@
    "category": "Insert",
    "name": "DIAMOND MOMENTS",
    "subjects": 25,
-   "estimate": 1220.1390205678847,
+   "estimate": 1220.1393333333333,
    "serial_limit": null,
    "parallel": "",
    "page": 3
@@ -1329,9 +1414,97 @@
    "category": "Insert",
    "name": "GLASS CANVAS",
    "subjects": 20,
-   "estimate": 101.99788180577809,
+   "estimate": 101.99787397562113,
    "serial_limit": null,
    "parallel": "Refractor",
+   "page": 3
+  },
+  {
+   "id": "o123",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "HELIX",
+   "subjects": 10,
+   "estimate": 101.24604438257845,
+   "serial_limit": null,
+   "parallel": "Refractor",
+   "page": 3
+  },
+  {
+   "id": "o124",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "HELIX",
+   "subjects": 10,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 3,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-to"
+  },
+  {
+   "id": "o132",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "LOCKED IN",
+   "subjects": 20,
+   "estimate": 307.33086012377464,
+   "serial_limit": null,
+   "parallel": "",
+   "page": 3
+  },
+  {
+   "id": "o133",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "MAJOR LEAGUE MINIS",
+   "subjects": 10,
+   "estimate": 303.75951185337453,
+   "serial_limit": null,
+   "parallel": "Refractor",
+   "page": 3
+  },
+  {
+   "id": "o134",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "MAJOR LEAGUE MINIS",
+   "subjects": 10,
+   "serial_limit": 10,
+   "parallel": "Black Refractor",
+   "page": 3,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-to"
+  },
+  {
+   "id": "o135",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "MAJOR LEAGUE MINIS",
+   "subjects": 10,
+   "serial_limit": 5,
+   "parallel": "Red Refractor",
+   "page": 3,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-to"
+  },
+  {
+   "id": "o136",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "MAJOR LEAGUE MINIS",
+   "subjects": 10,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 3,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-to"
+  },
+  {
+   "id": "o137",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "MICKEY AND FRIENDS AWAY JERSEY",
+   "subjects": 30,
+   "estimate": 101.94663931326771,
+   "serial_limit": null,
+   "parallel": "",
    "page": 3
   },
   {
@@ -1346,12 +1519,34 @@
    "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-to"
   },
   {
+   "id": "o139",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "MICKEY AND FRIENDS AWAY JERSEY",
+   "subjects": 30,
+   "serial_limit": 5,
+   "parallel": "Red Refractor",
+   "page": 3,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-to"
+  },
+  {
+   "id": "o140",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "MICKEY AND FRIENDS AWAY JERSEY",
+   "subjects": 30,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 3,
+   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-to"
+  },
+  {
    "id": "o141",
    "kind": "estimate",
    "category": "Insert",
    "name": "PARADOX",
    "subjects": 30,
-   "estimate": 306.0979303195591,
+   "estimate": 306.0979068069459,
    "serial_limit": null,
    "parallel": "Refractor",
    "page": 3
@@ -1373,7 +1568,7 @@
    "category": "Insert",
    "name": "PAST TO PRESENT",
    "subjects": 25,
-   "estimate": 19493.14156645641,
+   "estimate": 19493.140476190474,
    "serial_limit": null,
    "parallel": "",
    "page": 3
@@ -1461,7 +1656,7 @@
    "category": "Insert",
    "name": "PERSPECTIVES",
    "subjects": 10,
-   "estimate": 48985.77820106763,
+   "estimate": 48985.77908223049,
    "serial_limit": null,
    "parallel": "",
    "page": 4
@@ -1549,7 +1744,7 @@
    "category": "Insert",
    "name": "PERSPECTIVES",
    "subjects": 10,
-   "estimate": 456.1225931992714,
+   "estimate": 456.12,
    "serial_limit": null,
    "parallel": "Geometric Refractor",
    "page": 4
@@ -1560,7 +1755,7 @@
    "category": "Insert",
    "name": "RADIATING ROOKIES",
    "subjects": 20,
-   "estimate": 571.3445244271604,
+   "estimate": 571.3435416666666,
    "serial_limit": null,
    "parallel": "Refractor",
    "page": 4
@@ -1582,7 +1777,7 @@
    "category": "Insert",
    "name": "RIVALRIES AWAY",
    "subjects": 25,
-   "estimate": 19493.14156645641,
+   "estimate": 19493.140476190474,
    "serial_limit": null,
    "parallel": "",
    "page": 4
@@ -1670,7 +1865,7 @@
    "category": "Insert",
    "name": "RIVALRIES HOME",
    "subjects": 25,
-   "estimate": 3218.5272796324507,
+   "estimate": 3218.528,
    "serial_limit": null,
    "parallel": "",
    "page": 4
@@ -1758,7 +1953,7 @@
    "category": "Insert",
    "name": "SHADOW ETCH",
    "subjects": 20,
-   "estimate": 571.3445244271604,
+   "estimate": 571.3435416666666,
    "serial_limit": null,
    "parallel": "Refractor",
    "page": 4
@@ -1824,7 +2019,7 @@
    "category": "Insert",
    "name": "TOPPS CHROME EXPOSE",
    "subjects": 30,
-   "estimate": 10.184759673381677,
+   "estimate": 10.18475107844295,
    "serial_limit": null,
    "parallel": "Refractor",
    "page": 4
@@ -1857,7 +2052,7 @@
    "category": "Insert",
    "name": "VIBIN",
    "subjects": 25,
-   "estimate": 2709.6045932268507,
+   "estimate": 2709.604380952381,
    "serial_limit": null,
    "parallel": "",
    "page": 4
@@ -1945,7 +2140,7 @@
    "category": "Insert",
    "name": "WILD STYLE",
    "subjects": 25,
-   "estimate": 3218.5272796324507,
+   "estimate": 3218.528,
    "serial_limit": null,
    "parallel": "",
    "page": 5
@@ -2033,7 +2228,7 @@
    "category": "Insert",
    "name": "WRECKING CREW",
    "subjects": 30,
-   "estimate": 50527.10460522254,
+   "estimate": 50527.10555555555,
    "serial_limit": null,
    "parallel": "",
    "page": 5
@@ -2121,7 +2316,7 @@
    "category": "Insert",
    "name": "WRECKING CREW",
    "subjects": 30,
-   "estimate": 506.8028813325238,
+   "estimate": 506.8,
    "serial_limit": null,
    "parallel": "Geometric Refractor",
    "page": 5
@@ -2132,7 +2327,7 @@
    "category": "Autograph",
    "name": "1991 TOPPS CHROME AUTOGRAPHS",
    "subjects": 40,
-   "estimate": 70.67017910021534,
+   "estimate": 70.67009500461599,
    "serial_limit": null,
    "parallel": "",
    "page": 5
@@ -2242,7 +2437,7 @@
    "category": "Autograph",
    "name": "AUTUMN ASCENSION AUTOGRAPHS",
    "subjects": 25,
-   "estimate": 20.54016023748896,
+   "estimate": 20.54013576913167,
    "serial_limit": null,
    "parallel": "",
    "page": 5
@@ -2451,7 +2646,7 @@
    "category": "Autograph",
    "name": "CHROME UPDATE RETAIL AUTOGRAPHS",
    "subjects": 23,
-   "estimate": 516.7389917782267,
+   "estimate": 516.7389561414627,
    "serial_limit": null,
    "parallel": "",
    "page": 5
@@ -2726,7 +2921,7 @@
    "category": "Autograph",
    "name": "CHROME UPDATE SERIES AUTOGRAPHS",
    "subjects": 70,
-   "estimate": 385.6721551926391,
+   "estimate": 385.6717035472054,
    "serial_limit": null,
    "parallel": "",
    "page": 6
@@ -3078,7 +3273,7 @@
    "category": "Autograph",
    "name": "CHROMEOGRAPHY",
    "subjects": 46,
-   "estimate": 74.08632181965191,
+   "estimate": 74.0862341568626,
    "serial_limit": null,
    "parallel": "",
    "page": 7
@@ -3216,6 +3411,17 @@
    "serial_source": "Print Run Lab: Manually entered numbering"
   },
   {
+   "id": "o312",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "CHROMEOGRAPHY",
+   "subjects": 46,
+   "serial_limit": 20,
+   "parallel": "Molten Mercury",
+   "page": 7,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
    "id": "o313",
    "kind": "serial",
    "category": "Autograph",
@@ -3320,7 +3526,7 @@
    "category": "Autograph",
    "name": "RADIATING ROOKIES AUTOGRAPHS",
    "subjects": 13,
-   "estimate": 24.913087643778763,
+   "estimate": 24.91305694195787,
    "serial_limit": null,
    "parallel": "",
    "page": 7
@@ -3342,7 +3548,7 @@
    "category": "Autograph",
    "name": "ROOKIE AUTOGRAPHS",
    "subjects": 17,
-   "estimate": 1021.4860304479099,
+   "estimate": 1021.4848493982674,
    "serial_limit": null,
    "parallel": "",
    "page": 8
@@ -3782,7 +3988,7 @@
    "category": "Autograph",
    "name": "ROOKIE DEBUT AUTOGRAPHS",
    "subjects": 39,
-   "estimate": 404.1604149691826,
+   "estimate": 404.1599421303365,
    "serial_limit": null,
    "parallel": "",
    "page": 9
@@ -4134,7 +4340,7 @@
    "category": "Autograph",
    "name": "SIGNATURE STYLE",
    "subjects": 43,
-   "estimate": 72.1720525844587,
+   "estimate": 72.17196650104137,
    "serial_limit": null,
    "parallel": "",
    "page": 9
@@ -4272,6 +4478,17 @@
    "serial_source": "Print Run Lab: Manually entered numbering"
   },
   {
+   "id": "o434",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "SIGNATURE STYLE",
+   "subjects": 43,
+   "serial_limit": 20,
+   "parallel": "Molten Mercury",
+   "page": 9,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
    "id": "o435",
    "kind": "serial",
    "category": "Autograph",
@@ -4327,84 +4544,16 @@
    "serial_source": "Print Run Lab: Manually entered numbering"
   },
   {
-   "id": "o8",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Cards",
-   "subjects": 200,
-   "serial_limit": 275,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Yellow Refractor",
-   "page": 1
-  },
-  {
-   "id": "o53",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base Cards",
-   "subjects": 200,
-   "serial_limit": 13,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Molten Mercury",
-   "page": 2
-  },
-  {
-   "id": "o139",
-   "kind": "serial",
-   "category": "Insert",
-   "name": "MICKEY AND FRIENDS AWAY JERSEY",
-   "subjects": 30,
-   "serial_limit": 5,
-   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-to",
-   "parallel": "Red Refractor",
-   "page": 3
-  },
-  {
-   "id": "o140",
-   "kind": "serial",
-   "category": "Insert",
-   "name": "MICKEY AND FRIENDS AWAY JERSEY",
-   "subjects": 30,
-   "serial_limit": 1,
-   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-to",
-   "parallel": "Superfractor",
-   "page": 3
-  },
-  {
-   "id": "o312",
-   "kind": "serial",
-   "category": "Autograph",
-   "name": "CHROMEOGRAPHY",
-   "subjects": 46,
-   "serial_limit": 20,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Molten Mercury",
-   "page": 7
-  },
-  {
-   "id": "o434",
-   "kind": "serial",
-   "category": "Autograph",
-   "name": "SIGNATURE STYLE",
-   "subjects": 43,
-   "serial_limit": 20,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Molten Mercury",
-   "page": 9
-  },
-  {
-   "id": "o54",
-   "category": "Base",
-   "name": "Base Cards",
-   "subjects": 200,
-   "parallel": "Wave Refractor",
-   "page": 2,
+   "id": "card-accounting-base",
    "kind": "estimate",
-   "estimate": 857.7304668520653,
+   "category": "Base",
+   "name": "Base Cards",
+   "subjects": 200,
+   "estimate": 150160.68369429855,
    "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 79.4,
-   "worst_anchor": "BASE MOLTEN MERCURY"
+   "parallel": "",
+   "page": null,
+   "basis": "card_accounting"
   },
   {
    "id": "o69",
@@ -4414,11 +4563,8 @@
    "parallel": "Base Card Lightboard Logo Variation",
    "page": 2,
    "kind": "estimate",
-   "estimate": 338.70057415335634,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 0.3,
-   "worst_anchor": "BASE MOLTEN MERCURY"
+   "estimate": 338.7005476190476,
+   "serial_limit": null
   },
   {
    "id": "o70",
@@ -4428,61 +4574,8 @@
    "parallel": "All Star Game Super Short Prints",
    "page": 2,
    "kind": "estimate",
-   "estimate": 102.48960101234427,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 1.4,
-   "worst_anchor": "BASE MOLTEN MERCURY"
-  },
-  {
-   "id": "o71",
-   "category": "Insert",
-   "name": "Alter Ego Super Heroes",
-   "subjects": 10,
-   "parallel": "Refractor",
-   "page": 2,
-   "kind": "estimate",
-   "estimate": 101.95015454580552,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 5.6,
-   "worst_anchor": "BASE MOLTEN MERCURY"
-  },
-  {
-   "id": "o72",
-   "category": "Insert",
-   "name": "Alter Ego Super Heroes",
-   "subjects": 10,
-   "parallel": "Superfractor",
-   "page": 2,
-   "kind": "serial",
-   "serial_limit": 1,
-   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-to"
-  },
-  {
-   "id": "o123",
-   "category": "Insert",
-   "name": "Helix",
-   "subjects": 10,
-   "parallel": "Refractor",
-   "page": 3,
-   "kind": "estimate",
-   "estimate": 101.24621735639924,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 9.7,
-   "worst_anchor": "BASE MOLTEN MERCURY"
-  },
-  {
-   "id": "o124",
-   "category": "Insert",
-   "name": "Helix",
-   "subjects": 10,
-   "parallel": "Superfractor",
-   "page": 3,
-   "kind": "serial",
-   "serial_limit": 1,
-   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-to"
+   "estimate": 102.4894946366206,
+   "serial_limit": null
   },
   {
    "id": "o125",
@@ -4492,11 +4585,8 @@
    "parallel": "Image Variation Refractor",
    "page": 3,
    "kind": "estimate",
-   "estimate": 1029.7520949459083,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 17.2,
-   "worst_anchor": "BASE MOLTEN MERCURY"
+   "estimate": 1029.7507904512279,
+   "serial_limit": null
   },
   {
    "id": "o126",
@@ -4565,81 +4655,6 @@
    "listed_reason": "the serial on this row is only assumed"
   },
   {
-   "id": "o132",
-   "category": "Insert",
-   "name": "Locked In",
-   "subjects": 20,
-   "parallel": "",
-   "page": 3,
-   "kind": "estimate",
-   "estimate": 307.3313798096776,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 7.5,
-   "worst_anchor": "BASE MOLTEN MERCURY"
-  },
-  {
-   "id": "o133",
-   "category": "Insert",
-   "name": "Major League Minis",
-   "subjects": 10,
-   "parallel": "Refractor",
-   "page": 3,
-   "kind": "estimate",
-   "estimate": 303.75997985356526,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 9.7,
-   "worst_anchor": "BASE MOLTEN MERCURY"
-  },
-  {
-   "id": "o134",
-   "category": "Insert",
-   "name": "Major League Minis",
-   "subjects": 10,
-   "parallel": "Black Refractor",
-   "page": 3,
-   "kind": "serial",
-   "serial_limit": 10,
-   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-to"
-  },
-  {
-   "id": "o135",
-   "category": "Insert",
-   "name": "Major League Minis",
-   "subjects": 10,
-   "parallel": "Red Refractor",
-   "page": 3,
-   "kind": "serial",
-   "serial_limit": 5,
-   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-to"
-  },
-  {
-   "id": "o136",
-   "category": "Insert",
-   "name": "Major League Minis",
-   "subjects": 10,
-   "parallel": "Superfractor",
-   "page": 3,
-   "kind": "serial",
-   "serial_limit": 1,
-   "serial_source": "Print Run Lab: checklistcenter.com (https://www.checklistcenter.com/2026-to"
-  },
-  {
-   "id": "o137",
-   "category": "Insert",
-   "name": "MICKEY AND FRIENDS AWAY JERSEY",
-   "subjects": 30,
-   "parallel": "",
-   "page": 3,
-   "kind": "estimate",
-   "estimate": 101.94673833555272,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 5.6,
-   "worst_anchor": "BASE MOLTEN MERCURY"
-  },
-  {
    "id": "o178",
    "category": "Base",
    "name": "Base Rookie Ssp Variation",
@@ -4647,11 +4662,8 @@
    "parallel": "Rookie Super Short Prints",
    "page": 4,
    "kind": "estimate",
-   "estimate": 102.48960101234427,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 1.4,
-   "worst_anchor": "BASE MOLTEN MERCURY"
+   "estimate": 102.4894946366206,
+   "serial_limit": null
   },
   {
    "id": "o324",
