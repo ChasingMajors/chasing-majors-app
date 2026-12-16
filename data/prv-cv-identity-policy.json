@@ -541,6 +541,16 @@
       "product": "Bowman Draft",
       "source_url": "https://library.chasingmajors.com/sha256/9e4642aba1133d005e41b152b0ec83878440b04b16ce8dad999c93a23787897d.pdf",
       "identity_only": true
+    },
+    {
+      "Code": "2025_26_topps_royalty_basketball",
+      "DisplayName": "2025-26 Topps Royalty Basketball",
+      "year": "2025-26",
+      "sport": "basketball",
+      "manufacturer": "Topps",
+      "product": "Royalty",
+      "source_url": "https://library.chasingmajors.com/sha256/7caec9eace00692f5716b413555d2943f0241155ae89e7063f12e9671785217f.pdf",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [
