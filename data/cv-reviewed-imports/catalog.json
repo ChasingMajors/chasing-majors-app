@@ -10693,6 +10693,46 @@
         "GEORGE CONDO ART CARDS": 5
       },
       "content_sha256": "239d67d4139e3519c91f4194e5438965ca6b344cf72c24d0c46e53e6dc2bbcb9"
+    },
+    {
+      "code": "2026_topps_finest_football",
+      "file": "2026_topps_finest_football.json",
+      "mode": "fill_empty",
+      "sport": "football",
+      "expected_rows": 998,
+      "expected_subset_counts": {
+        "BASE COMMON": 100,
+        "BASE RARE": 100,
+        "BASE SUPER RARE": 50,
+        "BASE UNCOMMON": 100,
+        "ARRIVALS": 30,
+        "AURA": 10,
+        "FINEST FORCES": 25,
+        "FINEST FUTURES": 25,
+        "FINEST IDOLS": 10,
+        "FINEST PHENOMS": 25,
+        "HEADLINERS": 15,
+        "LANDMARK METAL SERIES": 20,
+        "LIQUID SILVER": 10,
+        "MOTION SICKNESS": 25,
+        "PLAYMAKERS": 30,
+        "POWER KINGS": 10,
+        "SMASHING THROUGH": 20,
+        "STAR PROJECTION": 5,
+        "TEAM FINEST": 10,
+        "THE MAN": 25,
+        "TORCHERS": 20,
+        "AUTOGRAPHS": 46,
+        "FINEST FANS": 9,
+        "FINEST MOMENTS": 28,
+        "FRESHMAN AUTOGRAPHS": 40,
+        "FRONTLINE SIGNATURES": 40,
+        "GREATS AUTOGRAPHS": 40,
+        "GUSTOGRAPHS": 42,
+        "ROOKIE AUTOGRAPHS": 44,
+        "FINEST ROOKIE PATCH AUTOGRAPHS": 44
+      },
+      "content_sha256": "09025276ba510e0e3fb7ac62cb5ad0b19ede88c5e01fc781e8173290934f9535"
     }
   ],
   "patches": [

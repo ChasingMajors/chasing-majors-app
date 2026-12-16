@@ -551,6 +551,16 @@
       "product": "Royalty",
       "source_url": "https://library.chasingmajors.com/sha256/7caec9eace00692f5716b413555d2943f0241155ae89e7063f12e9671785217f.pdf",
       "identity_only": true
+    },
+    {
+      "Code": "2026_topps_finest_football",
+      "DisplayName": "2026 Topps Finest Football",
+      "year": "2026",
+      "sport": "football",
+      "manufacturer": "Topps",
+      "product": "Finest",
+      "source_url": "https://library.chasingmajors.com/sha256/9bf5418702658346bc9902ce751de77c70a9b9d271fc56b78ee04c5077e3c497.pdf",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [
