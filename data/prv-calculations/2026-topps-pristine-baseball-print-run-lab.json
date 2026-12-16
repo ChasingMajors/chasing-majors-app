@@ -12,7 +12,7 @@
  },
  "sources": {
   "estimate_url": "https://sentinel.chasingmajors.com/print-run-lab/?project=prl_675ce13c",
-  "reviewed_date": "2026-12-13"
+  "reviewed_date": "2026-12-16"
  },
  "method": {
   "name": "print_run_lab_estimates_v1",
@@ -21,7 +21,7 @@
  "lab_provenance": {
   "status": "published",
   "project_id": "prl_675ce13c-7e9e-41dd-91fb-331db76ac2d4",
-  "revision_id": "7461a5f7-9509-41a7-b5e6-ecc524329c0b",
+  "revision_id": "4068f05c-0417-4698-b675-40ab01665458",
   "note": "project_id and revision_id are filled after the owner publishes this project in Print Run Lab.",
   "model_version": "weighted-median-v1",
   "engine_sha256": "6cdac98700c0f07d479532729a9515fe4e59f157e237570bd628c731aece3709",
@@ -41,8 +41,8 @@
    "relic_handling": "hold"
   },
   "counts": {
-   "rows": 95,
-   "published": 88,
+   "rows": 96,
+   "published": 89,
    "held": 7,
    "held_by_reason": {
     "subset not in the CV checklist for this product": 7
@@ -75,8 +75,8 @@
    "basePerPack": null,
    "status": "ok",
    "perBaseCard": 7701.873763700619,
-   "validated": false,
-   "validatedAt": null,
+   "validated": true,
+   "validatedAt": "2026-12-17",
    "non_base_rows": 95
   },
   "source_documents": {
@@ -1048,6 +1048,18 @@
    "parallel": "Black Pristine Refractor",
    "page": 2,
    "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_pristine_base"
+  },
+  {
+   "id": "card-accounting-base",
+   "kind": "estimate",
+   "category": "Base",
+   "name": "Base",
+   "subjects": 200,
+   "estimate": 7701.873763700619,
+   "serial_limit": null,
+   "parallel": "",
+   "page": null,
+   "basis": "card_accounting"
   },
   {
    "id": "o68",
