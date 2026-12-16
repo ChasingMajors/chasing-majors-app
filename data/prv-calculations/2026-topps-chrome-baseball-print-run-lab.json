@@ -21,7 +21,7 @@
  "lab_provenance": {
   "status": "published",
   "project_id": "prl_1b64717a-f77d-4373-9f44-70a640ef91a9",
-  "revision_id": "a1bc23cf-bee2-4fab-bc6d-921b0945706d",
+  "revision_id": "8f1c12b6-4b3d-4fb3-8642-597f89485020",
   "note": "project_id and revision_id are filled after the owner publishes this project in Print Run Lab.",
   "model_version": "weighted-median-v1",
   "engine_sha256": "6cdac98700c0f07d479532729a9515fe4e59f157e237570bd628c731aece3709",
@@ -46,11 +46,10 @@
   },
   "counts": {
    "rows": 341,
-   "published": 204,
-   "held": 137,
+   "published": 238,
+   "held": 103,
    "held_by_reason": {
-    "max change": 56,
-    "subset not in the CV checklist for this product": 75,
+    "subset not in the CV checklist for this product": 97,
     "duplicate row label in family; PRV cannot distinguish the rows": 4,
     "no relic category in PRV estimate schema": 2
    },
@@ -63,22 +62,39 @@
    "baseFamilyId": "f0",
    "baseFamilyName": "BASE CARDS",
    "baseSetSize": 300,
-   "perBaseCardOdds": 8869.653032866938,
-   "status": "uncalibrated_packs",
-   "methodUsed": "experimental-fit",
+   "perBaseCardOdds": 8869.653333333334,
+   "cardsPrinted": 76209782,
+   "nonBaseCards": 22403498.02640078,
+   "baseCards": 53806283.973599225,
+   "byKind": {
+    "Base (pack odds)": 9945030.933103431,
+    "Base (numbered)": 907200,
+    "Insert (pack odds)": 10842330.702909887,
+    "Insert (numbered)": 97716,
+    "Autograph / memorabilia (pack odds)": 252578.39038746423,
+    "Autograph / memorabilia (numbered)": 358642
+   },
+   "notCounted": [],
+   "otherOneToOne": [
+    "BASE CARDS REFRACTOR",
+    "BASE CARDS TOPPS REFRACTOR",
+    "BASE CARDS GEOMETRIC REFRACTOR"
+   ],
+   "basePerPack": null,
+   "status": "ok",
+   "perBaseCard": 179354.2799119974,
    "validated": true,
-   "validatedAt": "2026-12-14",
-   "non_base_rows": 0
+   "validatedAt": "2026-12-17",
+   "non_base_rows": 340
   },
   "source_documents": {
    "odds_pdf": "2026_Topps_Chrome_Baseball_Odds.pdf",
    "checklist_pdf": "2026_Topps_Chrome_Baseball_Checklist_Final_7.22.pdf"
   },
   "excluded": {
-   "serial assumed (color ladder / SuperFractor rule)": 5,
-   "published (was held): provisional estimate": 14,
-   "published (was held): estimate (set name not in CV)": 18,
-   "published (was held): serial": 80,
+   "serial assumed (color ladder / SuperFractor rule)": 8,
+   "published (was held): estimate (set name not in CV)": 22,
+   "published (was held): serial": 68,
    "published (was held): listed without print run": 17
   },
   "serial_policy": "Serials published only when entered by the owner in Print Run Lab or listed in CV; color-ladder and SuperFractor assumptions are not published."
@@ -90,7 +106,7 @@
    "category": "Base",
    "name": "Base",
    "subjects": 300,
-   "estimate": 17840.67891399569,
+   "estimate": 17840.68222222222,
    "serial_limit": null,
    "parallel": "Refractor",
    "page": 1
@@ -101,11 +117,12 @@
    "category": "Base",
    "name": "Base",
    "subjects": 300,
-   "estimate": 8869.653032866938,
+   "estimate": 179354.2799119974,
    "serial_limit": null,
    "parallel": "X-Fractor",
    "page": 1,
-   "bound": "at_least"
+   "basis": "card_accounting",
+   "estimate_from_odds": 8869.653333333334
   },
   {
    "id": "o2",
@@ -113,9 +130,20 @@
    "category": "Base",
    "name": "Base",
    "subjects": 300,
-   "estimate": 1375.3381480061612,
+   "estimate": 1375.3383333333334,
    "serial_limit": null,
    "parallel": "Wave Refractor",
+   "page": 1
+  },
+  {
+   "id": "o3",
+   "kind": "estimate",
+   "category": "Base",
+   "name": "Base",
+   "subjects": 300,
+   "estimate": 2156.3513333333335,
+   "serial_limit": null,
+   "parallel": "Prism Refractor",
    "page": 1
   },
   {
@@ -124,7 +152,7 @@
    "category": "Base",
    "name": "Base",
    "subjects": 300,
-   "estimate": 3491.9691944707365,
+   "estimate": 3491.97,
    "serial_limit": null,
    "parallel": "Red White And Blue Refractor",
    "page": 1
@@ -135,7 +163,7 @@
    "category": "Base",
    "name": "Base",
    "subjects": 300,
-   "estimate": 3491.9691944707365,
+   "estimate": 3491.97,
    "serial_limit": null,
    "parallel": "Baseball Seams Refractor",
    "page": 1
@@ -146,7 +174,7 @@
    "category": "Base",
    "name": "Base",
    "subjects": 300,
-   "estimate": 841.3845825620847,
+   "estimate": 841.3833333333333,
    "serial_limit": null,
    "parallel": "Topps Refractor",
    "page": 1
@@ -157,9 +185,20 @@
    "category": "Base",
    "name": "Base",
    "subjects": 300,
-   "estimate": 3491.9691944707365,
+   "estimate": 3491.97,
    "serial_limit": null,
    "parallel": "Raywave Refractor",
+   "page": 1
+  },
+  {
+   "id": "o8",
+   "kind": "estimate",
+   "category": "Base",
+   "name": "Base",
+   "subjects": 300,
+   "estimate": 77.32,
+   "serial_limit": null,
+   "parallel": "Geometric Refractor",
    "page": 1
   },
   {
@@ -168,7 +207,7 @@
    "category": "Base",
    "name": "Base",
    "subjects": 300,
-   "estimate": 383.11783017381924,
+   "estimate": 383.11788812255014,
    "serial_limit": null,
    "parallel": "Negative Refractor",
    "page": 1
@@ -317,6 +356,17 @@
    "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
   },
   {
+   "id": "o23",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base",
+   "subjects": 300,
+   "serial_limit": 99,
+   "parallel": "Green Geometric Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
+  },
+  {
    "id": "o24",
    "kind": "serial",
    "category": "Base",
@@ -361,6 +411,17 @@
    "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
   },
   {
+   "id": "o28",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base",
+   "subjects": 300,
+   "serial_limit": 75,
+   "parallel": "Purple Geometric Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
+  },
+  {
    "id": "o29",
    "kind": "serial",
    "category": "Base",
@@ -401,6 +462,17 @@
    "subjects": 300,
    "serial_limit": 50,
    "parallel": "Gold Raywave Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
+  },
+  {
+   "id": "o33",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base",
+   "subjects": 300,
+   "serial_limit": 50,
+   "parallel": "Gold Geometric Refractor",
    "page": 1,
    "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
   },
@@ -460,6 +532,17 @@
    "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
   },
   {
+   "id": "o39",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base",
+   "subjects": 300,
+   "serial_limit": 25,
+   "parallel": "Orange Geometric Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
+  },
+  {
    "id": "o40",
    "kind": "serial",
    "category": "Base",
@@ -504,6 +587,17 @@
    "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
   },
   {
+   "id": "o44",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base",
+   "subjects": 300,
+   "serial_limit": 10,
+   "parallel": "Black Geometric Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
+  },
+  {
    "id": "o45",
    "kind": "serial",
    "category": "Base",
@@ -537,6 +631,39 @@
    "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
   },
   {
+   "id": "o48",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base",
+   "subjects": 300,
+   "serial_limit": 5,
+   "parallel": "Red Geometric Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
+  },
+  {
+   "id": "o49",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base",
+   "subjects": 300,
+   "serial_limit": 5,
+   "parallel": "Frozenfractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o50",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Base",
+   "subjects": 300,
+   "serial_limit": 2,
+   "parallel": "Tie-Dye Geometric Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
+  },
+  {
    "id": "o51",
    "kind": "serial",
    "category": "Base",
@@ -564,7 +691,7 @@
    "category": "Insert",
    "name": "Base Image Variation",
    "subjects": 50,
-   "estimate": 1003.0292717783891,
+   "estimate": 1003.0298163879154,
    "serial_limit": null,
    "parallel": "",
    "page": 1
@@ -652,9 +779,20 @@
    "category": "Insert",
    "name": "Big Ticket Players",
    "subjects": 25,
-   "estimate": 88502.07352235074,
+   "estimate": 88502.0856190476,
    "serial_limit": null,
    "parallel": "",
+   "page": 2
+  },
+  {
+   "id": "o86",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "Big Ticket Players",
+   "subjects": 25,
+   "estimate": 231.96,
+   "serial_limit": null,
+   "parallel": "Geometric",
    "page": 2
   },
   {
@@ -790,12 +928,23 @@
    "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
   },
   {
+   "id": "o99",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "Radiating Rookies",
+   "subjects": 20,
+   "estimate": 648.4765104166667,
+   "serial_limit": null,
+   "parallel": "Chrome Radiating Rookies",
+   "page": 2
+  },
+  {
    "id": "o119",
    "kind": "estimate",
    "category": "Insert",
    "name": "Diamond Moments",
    "subjects": 50,
-   "estimate": 882.9222938765369,
+   "estimate": 882.9224166666667,
    "serial_limit": null,
    "parallel": "",
    "page": 3
@@ -872,7 +1021,7 @@
    "category": "Insert",
    "name": "Fanatical",
    "subjects": 10,
-   "estimate": 420.69229128104234,
+   "estimate": 420.6916666666667,
    "serial_limit": null,
    "parallel": "",
    "page": 3
@@ -938,9 +1087,20 @@
    "category": "Insert",
    "name": "Future Stars",
    "subjects": 10,
-   "estimate": 87171.79954350475,
+   "estimate": 87171.81133333333,
    "serial_limit": null,
    "parallel": "",
+   "page": 3
+  },
+  {
+   "id": "o133",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "Future Stars",
+   "subjects": 10,
+   "estimate": 210.8727272727273,
+   "serial_limit": null,
+   "parallel": "Geometric",
    "page": 3
   },
   {
@@ -1081,7 +1241,7 @@
    "category": "Insert",
    "name": "Helix",
    "subjects": 15,
-   "estimate": 101.07656862485243,
+   "estimate": 101.07662558742518,
    "serial_limit": null,
    "parallel": "",
    "page": 3
@@ -1098,12 +1258,34 @@
    "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
   },
   {
+   "id": "o148",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "Hobby Masters",
+   "subjects": 19,
+   "estimate": 273.8808729631455,
+   "serial_limit": null,
+   "parallel": "",
+   "page": 3
+  },
+  {
+   "id": "o149",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Hobby Masters",
+   "subjects": 19,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 3,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
+  },
+  {
    "id": "o154",
    "kind": "estimate",
    "category": "Insert",
    "name": "Numbers Live Forever",
    "subjects": 2,
-   "estimate": 99.17705887451521,
+   "estimate": 99.17711506151304,
    "serial_limit": null,
    "parallel": "",
    "page": 3
@@ -1153,12 +1335,23 @@
    "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
   },
   {
+   "id": "o159",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Numbers Live Forever",
+   "subjects": 2,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 3,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
+  },
+  {
    "id": "o160",
    "kind": "estimate",
    "category": "Insert",
    "name": "Past to Present",
    "subjects": 25,
-   "estimate": 33655.96923465692,
+   "estimate": 33655.97380952381,
    "serial_limit": null,
    "parallel": "",
    "page": 3
@@ -1246,9 +1439,20 @@
    "category": "Insert",
    "name": "Perspectives",
    "subjects": 10,
-   "estimate": 87171.79954350475,
+   "estimate": 87171.81133333333,
    "serial_limit": null,
    "parallel": "",
+   "page": 3
+  },
+  {
+   "id": "o169",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "Perspectives",
+   "subjects": 10,
+   "estimate": 210.8727272727273,
+   "serial_limit": null,
+   "parallel": "Geometric",
    "page": 3
   },
   {
@@ -1384,12 +1588,78 @@
    "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
   },
   {
+   "id": "o182",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "Shadow Etch",
+   "subjects": 20,
+   "estimate": 648.4765104166667,
+   "serial_limit": null,
+   "parallel": "",
+   "page": 4
+  },
+  {
+   "id": "o183",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Shadow Etch",
+   "subjects": 20,
+   "serial_limit": 50,
+   "parallel": "Gold",
+   "page": 4,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
+  },
+  {
+   "id": "o184",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Shadow Etch",
+   "subjects": 20,
+   "serial_limit": 25,
+   "parallel": "Orange",
+   "page": 4,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
+  },
+  {
+   "id": "o185",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Shadow Etch",
+   "subjects": 20,
+   "serial_limit": 10,
+   "parallel": "Black",
+   "page": 4,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
+  },
+  {
+   "id": "o186",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Shadow Etch",
+   "subjects": 20,
+   "serial_limit": 5,
+   "parallel": "Red",
+   "page": 4,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
+  },
+  {
+   "id": "o187",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Shadow Etch",
+   "subjects": 20,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 4,
+   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
+  },
+  {
    "id": "o188",
    "kind": "estimate",
    "category": "Insert",
    "name": "Static Noise",
    "subjects": 15,
-   "estimate": 293.35688259481117,
+   "estimate": 293.35692055436266,
    "serial_limit": null,
    "parallel": "",
    "page": 4
@@ -1400,7 +1670,7 @@
    "category": "Insert",
    "name": "Wild Style",
    "subjects": 25,
-   "estimate": 4609.864689256141,
+   "estimate": 4609.865333333333,
    "serial_limit": null,
    "parallel": "",
    "page": 4
@@ -1488,7 +1758,7 @@
    "category": "Insert",
    "name": "World Series at Night",
    "subjects": 10,
-   "estimate": 302.180446253368,
+   "estimate": 302.18061808284693,
    "serial_limit": null,
    "parallel": "",
    "page": 4
@@ -1499,9 +1769,20 @@
    "category": "Insert",
    "name": "Wrecking Crew",
    "subjects": 25,
-   "estimate": 88502.07352235074,
+   "estimate": 88502.0856190476,
    "serial_limit": null,
    "parallel": "",
+   "page": 4
+  },
+  {
+   "id": "o204",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "Wrecking Crew",
+   "subjects": 25,
+   "estimate": 231.96,
+   "serial_limit": null,
+   "parallel": "Geometric",
    "page": 4
   },
   {
@@ -1642,7 +1923,7 @@
    "category": "Insert",
    "name": "Ultraviolet",
    "subjects": 15,
-   "estimate": 227.20711163971137,
+   "estimate": 227.2072396197458,
    "serial_limit": null,
    "parallel": "",
    "page": 4
@@ -1664,7 +1945,7 @@
    "category": "Insert",
    "name": "Fanatics Authentics Redemption",
    "subjects": 30,
-   "estimate": 5.245539791534195,
+   "estimate": 5.245532003325021,
    "serial_limit": null,
    "parallel": "Cards",
    "page": 4
@@ -1675,7 +1956,7 @@
    "category": "Autograph",
    "name": "Retail Rookie Auto",
    "subjects": 30,
-   "estimate": 1892.8056045701458,
+   "estimate": 1892.8058950021107,
    "serial_limit": null,
    "parallel": "Topps Chrome Retail Rookie Autographs",
    "page": 5
@@ -1879,12 +2160,67 @@
    "serial_source": "Print Run Lab: Manually entered numbering"
   },
   {
+   "id": "o278",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Chrome Legend Auto",
+   "subjects": 47,
+   "serial_limit": 50,
+   "parallel": "Topps Chrome Legends Autographs Gold Refractor",
+   "page": 6,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o279",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Chrome Legend Auto",
+   "subjects": 47,
+   "serial_limit": 25,
+   "parallel": "Topps Chrome Legends Autographs Orange Refractor",
+   "page": 6,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o280",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Chrome Legend Auto",
+   "subjects": 47,
+   "serial_limit": 10,
+   "parallel": "Topps Chrome Legends Autographs Black Refractor",
+   "page": 6,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o281",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Chrome Legend Auto",
+   "subjects": 47,
+   "serial_limit": 5,
+   "parallel": "Topps Chrome Legends Autographs Red Refractor",
+   "page": 6,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o283",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Chrome Legend Auto",
+   "subjects": 47,
+   "serial_limit": 4,
+   "parallel": "Topps Chrome Legends Autographs Printing Plate",
+   "page": 6,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
    "id": "o287",
    "kind": "estimate",
    "category": "Autograph",
    "name": "75th Diamond Auto",
    "subjects": 69,
-   "estimate": 115.25900698400031,
+   "estimate": 115.25908986844583,
    "serial_limit": null,
    "parallel": "",
    "page": 6
@@ -1972,7 +2308,7 @@
    "category": "Insert",
    "name": "Chromographs",
    "subjects": 32,
-   "estimate": 42.906986712205764,
+   "estimate": 42.90701918623218,
    "serial_limit": null,
    "parallel": "",
    "page": 6
@@ -2027,7 +2363,7 @@
    "category": "Autograph",
    "name": "Dual Auto",
    "subjects": 11,
-   "estimate": 14.112317569834092,
+   "estimate": 14.112327629002124,
    "serial_limit": null,
    "parallel": "",
    "page": 6
@@ -2060,7 +2396,7 @@
    "category": "Autograph",
    "name": "Future Stars Auto",
    "subjects": 8,
-   "estimate": 95.60247579127393,
+   "estimate": 95.60254561801003,
    "serial_limit": null,
    "parallel": "",
    "page": 6
@@ -2115,7 +2451,7 @@
    "category": "Autograph",
    "name": "Ink Strokes",
    "subjects": 71,
-   "estimate": 215.88412803803124,
+   "estimate": 215.88428495784305,
    "serial_limit": null,
    "parallel": "",
    "page": 7
@@ -2214,7 +2550,7 @@
    "category": "Autograph",
    "name": "Perspectives Auto",
    "subjects": 6,
-   "estimate": 70.16207163057474,
+   "estimate": 70.16212256602246,
    "serial_limit": null,
    "parallel": "",
    "page": 7
@@ -2264,6 +2600,28 @@
    "serial_source": "Print Run Lab: Manually entered numbering"
   },
   {
+   "id": "o342",
+   "kind": "estimate",
+   "category": "Autograph",
+   "name": "World Series Champions Auto",
+   "subjects": 33,
+   "estimate": 71.99605312081096,
+   "serial_limit": null,
+   "parallel": "",
+   "page": 7
+  },
+  {
+   "id": "o344",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Gold Logoman Auto Relics",
+   "subjects": 6,
+   "serial_limit": 1,
+   "parallel": "Redemption Card",
+   "page": 7,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
    "id": "o345",
    "kind": "serial",
    "category": "Autograph",
@@ -2275,133 +2633,6 @@
    "serial_source": "Print Run Lab: Manually entered numbering"
   },
   {
-   "id": "o23",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base",
-   "subjects": 300,
-   "serial_limit": 99,
-   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba",
-   "parallel": "Green Geometric Refractor",
-   "page": 1
-  },
-  {
-   "id": "o28",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base",
-   "subjects": 300,
-   "serial_limit": 75,
-   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba",
-   "parallel": "Purple Geometric Refractor",
-   "page": 1
-  },
-  {
-   "id": "o33",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base",
-   "subjects": 300,
-   "serial_limit": 50,
-   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba",
-   "parallel": "Gold Geometric Refractor",
-   "page": 1
-  },
-  {
-   "id": "o39",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base",
-   "subjects": 300,
-   "serial_limit": 25,
-   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba",
-   "parallel": "Orange Geometric Refractor",
-   "page": 1
-  },
-  {
-   "id": "o44",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base",
-   "subjects": 300,
-   "serial_limit": 10,
-   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba",
-   "parallel": "Black Geometric Refractor",
-   "page": 1
-  },
-  {
-   "id": "o48",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base",
-   "subjects": 300,
-   "serial_limit": 5,
-   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba",
-   "parallel": "Red Geometric Refractor",
-   "page": 1
-  },
-  {
-   "id": "o49",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base",
-   "subjects": 300,
-   "serial_limit": 5,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Frozenfractor",
-   "page": 1
-  },
-  {
-   "id": "o50",
-   "kind": "serial",
-   "category": "Base",
-   "name": "Base",
-   "subjects": 300,
-   "serial_limit": 2,
-   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba",
-   "parallel": "Tie-Dye Geometric Refractor",
-   "page": 1
-  },
-  {
-   "id": "o159",
-   "kind": "serial",
-   "category": "Insert",
-   "name": "Numbers Live Forever",
-   "subjects": 2,
-   "serial_limit": 1,
-   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba",
-   "parallel": "Superfractor",
-   "page": 3
-  },
-  {
-   "id": "o3",
-   "category": "Base",
-   "name": "Base",
-   "subjects": 300,
-   "parallel": "Prism Refractor",
-   "page": 1,
-   "kind": "estimate",
-   "estimate": 2156.3510274999862,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 5.7,
-   "worst_anchor": "1991 TOPPS BASEBALL GEOMETRIC"
-  },
-  {
-   "id": "o8",
-   "category": "Base",
-   "name": "Base",
-   "subjects": 300,
-   "parallel": "Geometric Refractor",
-   "page": 1,
-   "kind": "estimate",
-   "estimate": 77.31933344178184,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 73.2,
-   "worst_anchor": "1991 TOPPS BASEBALL GEOMETRIC"
-  },
-  {
    "id": "o68",
    "category": "Base",
    "name": "Base Cards Lightboard Logo Variation",
@@ -2409,7 +2640,7 @@
    "parallel": "",
    "page": 2,
    "kind": "estimate",
-   "estimate": 179.6839135677715,
+   "estimate": 179.68392863046205,
    "serial_limit": null
   },
   {
@@ -2420,11 +2651,8 @@
    "parallel": "",
    "page": 2,
    "kind": "estimate",
-   "estimate": 24.36679465826897,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 5.5,
-   "worst_anchor": "1991 TOPPS BASEBALL GEOMETRIC"
+   "estimate": 24.366824450280706,
+   "serial_limit": null
   },
   {
    "id": "o70",
@@ -2434,11 +2662,8 @@
    "parallel": "2025 Mlb Commissioner \u2019 S Trophy",
    "page": 2,
    "kind": "estimate",
-   "estimate": 1.1353996564342808,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 5.7,
-   "worst_anchor": "1991 TOPPS BASEBALL GEOMETRIC"
+   "estimate": 1.1353998174670037,
+   "serial_limit": null
   },
   {
    "id": "o71",
@@ -2448,7 +2673,7 @@
    "parallel": "",
    "page": 2,
    "kind": "estimate",
-   "estimate": 84838.08316105415,
+   "estimate": 84838.09462962965,
    "serial_limit": null
   },
   {
@@ -2595,34 +2820,6 @@
    "listed_reason": "the serial on this row is only assumed"
   },
   {
-   "id": "o86",
-   "category": "Insert",
-   "name": "Big Ticket Players",
-   "subjects": 25,
-   "parallel": "Geometric",
-   "page": 2,
-   "kind": "estimate",
-   "estimate": 231.9580003253455,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 73.2,
-   "worst_anchor": "1991 TOPPS BASEBALL GEOMETRIC"
-  },
-  {
-   "id": "o99",
-   "category": "Insert",
-   "name": "Radiating Rookies",
-   "subjects": 20,
-   "parallel": "Chrome Radiating Rookies",
-   "page": 2,
-   "kind": "estimate",
-   "estimate": 648.4756004750628,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 7.8,
-   "worst_anchor": "1991 TOPPS BASEBALL GEOMETRIC"
-  },
-  {
    "id": "o101",
    "category": "Insert",
    "name": "Chrome Rivals Away",
@@ -2630,7 +2827,7 @@
    "parallel": "",
    "page": 2,
    "kind": "estimate",
-   "estimate": 33655.96923465692,
+   "estimate": 33655.97380952381,
    "serial_limit": null
   },
   {
@@ -2718,7 +2915,7 @@
    "parallel": "",
    "page": 2,
    "kind": "estimate",
-   "estimate": 4609.864689256141,
+   "estimate": 4609.865333333333,
    "serial_limit": null
   },
   {
@@ -2806,7 +3003,7 @@
    "parallel": "",
    "page": 3,
    "kind": "estimate",
-   "estimate": 90.95261580845099,
+   "estimate": 90.9526680728088,
    "serial_limit": null
   },
   {
@@ -2821,45 +3018,6 @@
    "serial_source": "Print Run Lab: Manually entered numbering"
   },
   {
-   "id": "o133",
-   "category": "Insert",
-   "name": "Future Stars",
-   "subjects": 10,
-   "parallel": "Geometric",
-   "page": 3,
-   "kind": "estimate",
-   "estimate": 210.8709093866777,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 73.2,
-   "worst_anchor": "1991 TOPPS BASEBALL GEOMETRIC"
-  },
-  {
-   "id": "o148",
-   "category": "Insert",
-   "name": "Hobby Masters",
-   "subjects": 19,
-   "parallel": "",
-   "page": 3,
-   "kind": "estimate",
-   "estimate": 273.8803643338199,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 12.3,
-   "worst_anchor": "1991 TOPPS BASEBALL GEOMETRIC"
-  },
-  {
-   "id": "o149",
-   "category": "Insert",
-   "name": "Hobby Masters",
-   "subjects": 19,
-   "parallel": "Superfractor",
-   "page": 3,
-   "kind": "serial",
-   "serial_limit": 1,
-   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
-  },
-  {
    "id": "o150",
    "category": "Insert",
    "name": "2025 Chrome Mvp Buybacks",
@@ -2867,7 +3025,7 @@
    "parallel": "Mvp Buybacks Refractor",
    "page": 3,
    "kind": "estimate",
-   "estimate": 202.04650498853619,
+   "estimate": 202.04662076095786,
    "serial_limit": null
   },
   {
@@ -2878,7 +3036,7 @@
    "parallel": "Mvp Buybacks Prism",
    "page": 3,
    "kind": "estimate",
-   "estimate": 151.88331420201837,
+   "estimate": 151.88340009947498,
    "serial_limit": null
   },
   {
@@ -2889,7 +3047,7 @@
    "parallel": "Mvp Buybacks X-Fractor",
    "page": 3,
    "kind": "estimate",
-   "estimate": 99.17705887451521,
+   "estimate": 99.17711506151304,
    "serial_limit": null
   },
   {
@@ -2900,91 +3058,8 @@
    "parallel": "Mvp Buybacks Negative Refractor",
    "page": 3,
    "kind": "estimate",
-   "estimate": 52.14067155744017,
+   "estimate": 52.14070121049008,
    "serial_limit": null
-  },
-  {
-   "id": "o169",
-   "category": "Insert",
-   "name": "Perspectives",
-   "subjects": 10,
-   "parallel": "Geometric",
-   "page": 3,
-   "kind": "estimate",
-   "estimate": 210.8709093866777,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 73.2,
-   "worst_anchor": "1991 TOPPS BASEBALL GEOMETRIC"
-  },
-  {
-   "id": "o182",
-   "category": "Insert",
-   "name": "Shadow Etch",
-   "subjects": 20,
-   "parallel": "",
-   "page": 4,
-   "kind": "estimate",
-   "estimate": 648.4756004750628,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 7.8,
-   "worst_anchor": "1991 TOPPS BASEBALL GEOMETRIC"
-  },
-  {
-   "id": "o183",
-   "category": "Insert",
-   "name": "Shadow Etch",
-   "subjects": 20,
-   "parallel": "Gold",
-   "page": 4,
-   "kind": "serial",
-   "serial_limit": 50,
-   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
-  },
-  {
-   "id": "o184",
-   "category": "Insert",
-   "name": "Shadow Etch",
-   "subjects": 20,
-   "parallel": "Orange",
-   "page": 4,
-   "kind": "serial",
-   "serial_limit": 25,
-   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
-  },
-  {
-   "id": "o185",
-   "category": "Insert",
-   "name": "Shadow Etch",
-   "subjects": 20,
-   "parallel": "Black",
-   "page": 4,
-   "kind": "serial",
-   "serial_limit": 10,
-   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
-  },
-  {
-   "id": "o186",
-   "category": "Insert",
-   "name": "Shadow Etch",
-   "subjects": 20,
-   "parallel": "Red",
-   "page": 4,
-   "kind": "serial",
-   "serial_limit": 5,
-   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
-  },
-  {
-   "id": "o187",
-   "category": "Insert",
-   "name": "Shadow Etch",
-   "subjects": 20,
-   "parallel": "Superfractor",
-   "page": 4,
-   "kind": "serial",
-   "serial_limit": 1,
-   "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
   },
   {
    "id": "o189",
@@ -2994,7 +3069,7 @@
    "parallel": "Topps Chrome Champion Gold",
    "page": 4,
    "kind": "estimate",
-   "estimate": 50.26216641857238,
+   "estimate": 50.26219496158153,
    "serial_limit": null
   },
   {
@@ -3016,11 +3091,8 @@
    "parallel": "",
    "page": 4,
    "kind": "estimate",
-   "estimate": 9.13828128444688,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 12.3,
-   "worst_anchor": "1991 TOPPS BASEBALL GEOMETRIC"
+   "estimate": 9.138298202543568,
+   "serial_limit": null
   },
   {
    "id": "o192",
@@ -3045,20 +3117,6 @@
    "serial_source": "Print Run Lab: CV checklist parallels (serial_no), 2026_topps_chrome_baseba"
   },
   {
-   "id": "o204",
-   "category": "Insert",
-   "name": "Wrecking Crew",
-   "subjects": 25,
-   "parallel": "Geometric",
-   "page": 4,
-   "kind": "estimate",
-   "estimate": 231.9580003253455,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 73.2,
-   "worst_anchor": "1991 TOPPS BASEBALL GEOMETRIC"
-  },
-  {
    "id": "o219",
    "category": "Autograph",
    "name": "Topps Autograph Card Jerry Seinfeld",
@@ -3066,7 +3124,7 @@
    "parallel": "",
    "page": 4,
    "kind": "estimate",
-   "estimate": 20.39768126332249,
+   "estimate": 20.397700476808172,
    "serial_limit": null
   },
   {
@@ -3110,7 +3168,7 @@
    "parallel": "",
    "page": 4,
    "kind": "estimate",
-   "estimate": 103.66976793404568,
+   "estimate": 103.66982235622447,
    "serial_limit": null
   },
   {
@@ -3143,7 +3201,7 @@
    "parallel": "Topps Chrome Rookie Autographs",
    "page": 4,
    "kind": "estimate",
-   "estimate": 1771.6293682821035,
+   "estimate": 1771.6306197189501,
    "serial_limit": null
   },
   {
@@ -3455,72 +3513,6 @@
    "serial_source": "Print Run Lab: Manually entered numbering"
   },
   {
-   "id": "o278",
-   "category": "Autograph",
-   "name": "Chrome Legend Autographs",
-   "subjects": 47,
-   "parallel": "Topps Chrome Legends Autographs Gold Refractor",
-   "page": 6,
-   "kind": "serial",
-   "serial_limit": 50,
-   "serial_source": "Print Run Lab: Manually entered numbering"
-  },
-  {
-   "id": "o279",
-   "category": "Autograph",
-   "name": "Chrome Legend Autographs",
-   "subjects": 47,
-   "parallel": "Topps Chrome Legends Autographs Orange Refractor",
-   "page": 6,
-   "kind": "serial",
-   "serial_limit": 25,
-   "serial_source": "Print Run Lab: Manually entered numbering"
-  },
-  {
-   "id": "o280",
-   "category": "Autograph",
-   "name": "Chrome Legend Autographs",
-   "subjects": 47,
-   "parallel": "Topps Chrome Legends Autographs Black Refractor",
-   "page": 6,
-   "kind": "serial",
-   "serial_limit": 10,
-   "serial_source": "Print Run Lab: Manually entered numbering"
-  },
-  {
-   "id": "o281",
-   "category": "Autograph",
-   "name": "Chrome Legend Autographs",
-   "subjects": 47,
-   "parallel": "Topps Chrome Legends Autographs Red Refractor",
-   "page": 6,
-   "kind": "serial",
-   "serial_limit": 5,
-   "serial_source": "Print Run Lab: Manually entered numbering"
-  },
-  {
-   "id": "o282",
-   "category": "Autograph",
-   "name": "Chrome Legend Autographs",
-   "subjects": 47,
-   "parallel": "Topps Chrome Legends Autographs Superfractor",
-   "page": 6,
-   "kind": "listed",
-   "serial_limit": null,
-   "listed_reason": "the serial on this row is only assumed"
-  },
-  {
-   "id": "o283",
-   "category": "Autograph",
-   "name": "Chrome Legend Autographs",
-   "subjects": 47,
-   "parallel": "Topps Chrome Legends Autographs Printing Plate",
-   "page": 6,
-   "kind": "serial",
-   "serial_limit": 4,
-   "serial_source": "Print Run Lab: Manually entered numbering"
-  },
-  {
    "id": "o284",
    "category": "Autograph",
    "name": "Topps Chrome Radiating Rookies Autographs",
@@ -3528,11 +3520,8 @@
    "parallel": "",
    "page": 6,
    "kind": "estimate",
-   "estimate": 24.90003783763204,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 7.0,
-   "worst_anchor": "1991 TOPPS BASEBALL GEOMETRIC"
+   "estimate": 24.900069679737605,
+   "serial_limit": null
   },
   {
    "id": "o285",
@@ -3553,7 +3542,7 @@
    "parallel": "Topps Chrome Mvp Buybacks Autographs",
    "page": 6,
    "kind": "estimate",
-   "estimate": 25.103158059247196,
+   "estimate": 25.103177846053033,
    "serial_limit": null
   },
   {
@@ -3564,7 +3553,7 @@
    "parallel": "1991 Topps Chrome Autographs",
    "page": 6,
    "kind": "estimate",
-   "estimate": 40.76021096874282,
+   "estimate": 40.7602402353739,
    "serial_limit": null
   },
   {
@@ -3641,7 +3630,7 @@
    "parallel": "Autograph Variation",
    "page": 6,
    "kind": "estimate",
-   "estimate": 24.691642231218708,
+   "estimate": 24.691660191338144,
    "serial_limit": null
   },
   {
@@ -3711,53 +3700,6 @@
    "serial_source": "Print Run Lab: Manually entered numbering"
   },
   {
-   "id": "o341",
-   "category": "Autograph",
-   "name": "Perspectives Auto",
-   "subjects": 6,
-   "parallel": "Superfractor",
-   "page": 7,
-   "kind": "listed",
-   "serial_limit": null,
-   "listed_reason": "the serial on this row is only assumed"
-  },
-  {
-   "id": "o342",
-   "category": "Autograph",
-   "name": "World Series Champions Autographs",
-   "subjects": 33,
-   "parallel": "",
-   "page": 7,
-   "kind": "estimate",
-   "estimate": 71.99572936504437,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 36.3,
-   "worst_anchor": "1991 TOPPS BASEBALL GEOMETRIC"
-  },
-  {
-   "id": "o343",
-   "category": "Autograph",
-   "name": "World Series Champions Autographs",
-   "subjects": 33,
-   "parallel": "Superfractor",
-   "page": 7,
-   "kind": "listed",
-   "serial_limit": null,
-   "listed_reason": "the serial on this row is only assumed"
-  },
-  {
-   "id": "o344",
-   "category": "Autograph",
-   "name": "Gold Logoman Autograph Relics",
-   "subjects": 6,
-   "parallel": "Redemption Card",
-   "page": 7,
-   "kind": "serial",
-   "serial_limit": 1,
-   "serial_source": "Print Run Lab: Manually entered numbering"
-  },
-  {
    "id": "o346",
    "category": "Insert",
    "name": "Gold Logoman Relics",
@@ -3765,7 +3707,7 @@
    "parallel": "Redemption Card",
    "page": 7,
    "kind": "estimate",
-   "estimate": 3.9184765438751135,
+   "estimate": 3.9184797971043728,
    "serial_limit": null
   },
   {
@@ -3776,7 +3718,7 @@
    "parallel": "Redemption Card",
    "page": 7,
    "kind": "estimate",
-   "estimate": 4.170132524688432,
+   "estimate": 4.170134918753139,
    "serial_limit": null
   },
   {
@@ -3798,6 +3740,17 @@
    "subjects": 30,
    "serial_limit": null,
    "parallel": "Topps Chrome Retail Rookie Autographs Superfractor",
+   "page": 6,
+   "listed_reason": "the serial on this row is only assumed"
+  },
+  {
+   "id": "o282",
+   "kind": "listed",
+   "category": "Autograph",
+   "name": "Chrome Legend Auto",
+   "subjects": 47,
+   "serial_limit": null,
+   "parallel": "Topps Chrome Legends Autographs Superfractor",
    "page": 6,
    "listed_reason": "the serial on this row is only assumed"
   },
@@ -3832,6 +3785,28 @@
    "serial_limit": null,
    "parallel": "Superfractor",
    "page": 6,
+   "listed_reason": "the serial on this row is only assumed"
+  },
+  {
+   "id": "o341",
+   "kind": "listed",
+   "category": "Autograph",
+   "name": "Perspectives Auto",
+   "subjects": 6,
+   "serial_limit": null,
+   "parallel": "Superfractor",
+   "page": 7,
+   "listed_reason": "the serial on this row is only assumed"
+  },
+  {
+   "id": "o343",
+   "kind": "listed",
+   "category": "Autograph",
+   "name": "World Series Champions Auto",
+   "subjects": 33,
+   "serial_limit": null,
+   "parallel": "Superfractor",
+   "page": 7,
    "listed_reason": "the serial on this row is only assumed"
   }
  ],
