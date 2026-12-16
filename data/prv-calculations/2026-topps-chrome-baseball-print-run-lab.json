@@ -45,8 +45,8 @@
    "relic_handling": "hold"
   },
   "counts": {
-   "rows": 341,
-   "published": 238,
+   "rows": 342,
+   "published": 239,
    "held": 103,
    "held_by_reason": {
     "subset not in the CV checklist for this product": 97,
@@ -58,16 +58,16 @@
   "families_not_in_cv": [],
   "card_accounting": {
    "version": "card-accounting/1",
-   "baseRowId": "o1",
+   "baseRowId": null,
    "baseFamilyId": "f0",
    "baseFamilyName": "BASE CARDS",
    "baseSetSize": 300,
-   "perBaseCardOdds": 8869.653333333334,
+   "perBaseCardOdds": null,
    "cardsPrinted": 76209782,
-   "nonBaseCards": 22403498.02640078,
-   "baseCards": 53806283.973599225,
+   "nonBaseCards": 25064394.026400786,
+   "baseCards": 51145387.97359921,
    "byKind": {
-    "Base (pack odds)": 9945030.933103431,
+    "Base (pack odds)": 12605926.933103431,
     "Base (numbered)": 907200,
     "Insert (pack odds)": 10842330.702909887,
     "Insert (numbered)": 97716,
@@ -77,25 +77,24 @@
    "notCounted": [],
    "otherOneToOne": [
     "BASE CARDS REFRACTOR",
+    "BASE CARDS X-FRACTOR",
     "BASE CARDS TOPPS REFRACTOR",
     "BASE CARDS GEOMETRIC REFRACTOR"
    ],
    "basePerPack": null,
    "status": "ok",
-   "perBaseCard": 179354.2799119974,
+   "perBaseCard": 170484.62657866403,
    "validated": true,
    "validatedAt": "2026-12-17",
-   "non_base_rows": 340
+   "non_base_rows": 341
   },
   "source_documents": {
    "odds_pdf": "2026_Topps_Chrome_Baseball_Odds.pdf",
    "checklist_pdf": "2026_Topps_Chrome_Baseball_Checklist_Final_7.22.pdf"
   },
   "excluded": {
-   "serial assumed (color ladder / SuperFractor rule)": 8,
    "published (was held): estimate (set name not in CV)": 22,
-   "published (was held): serial": 68,
-   "published (was held): listed without print run": 17
+   "published (was held): serial": 77
   },
   "serial_policy": "Serials published only when entered by the owner in Print Run Lab or listed in CV; color-ladder and SuperFractor assumptions are not published."
  },
@@ -117,12 +116,10 @@
    "category": "Base",
    "name": "Base",
    "subjects": 300,
-   "estimate": 179354.2799119974,
+   "estimate": 8869.653333333334,
    "serial_limit": null,
    "parallel": "X-Fractor",
-   "page": 1,
-   "basis": "card_accounting",
-   "estimate_from_odds": 8869.653333333334
+   "page": 1
   },
   {
    "id": "o2",
@@ -937,6 +934,17 @@
    "serial_limit": null,
    "parallel": "Chrome Radiating Rookies",
    "page": 2
+  },
+  {
+   "id": "o100",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "Radiating Rookies",
+   "subjects": 20,
+   "serial_limit": 1,
+   "parallel": "Chrome Radiating Rookies Superfractor",
+   "page": 2,
+   "serial_source": "SuperFractor = 1/1 (Topps standard)"
   },
   {
    "id": "o119",
@@ -2149,6 +2157,17 @@
    "serial_source": "Print Run Lab: Manually entered numbering"
   },
   {
+   "id": "o276",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Retail Rookie Auto",
+   "subjects": 30,
+   "serial_limit": 1,
+   "parallel": "Topps Chrome Retail Rookie Autographs Superfractor",
+   "page": 6,
+   "serial_source": "SuperFractor = 1/1 (Topps standard)"
+  },
+  {
    "id": "o277",
    "kind": "serial",
    "category": "Autograph",
@@ -2202,6 +2221,17 @@
    "parallel": "Topps Chrome Legends Autographs Red Refractor",
    "page": 6,
    "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o282",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Chrome Legend Auto",
+   "subjects": 47,
+   "serial_limit": 1,
+   "parallel": "Topps Chrome Legends Autographs Superfractor",
+   "page": 6,
+   "serial_source": "SuperFractor = 1/1 (Topps standard)"
   },
   {
    "id": "o283",
@@ -2290,6 +2320,17 @@
    "parallel": "Red",
    "page": 6,
    "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o294",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "75th Diamond Auto",
+   "subjects": 69,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 6,
+   "serial_source": "SuperFractor = 1/1 (Topps standard)"
   },
   {
    "id": "o295",
@@ -2391,6 +2432,17 @@
    "serial_source": "Print Run Lab: Manually entered numbering"
   },
   {
+   "id": "o315",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Dual Auto",
+   "subjects": 11,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 6,
+   "serial_source": "SuperFractor = 1/1 (Topps standard)"
+  },
+  {
    "id": "o316",
    "kind": "estimate",
    "category": "Autograph",
@@ -2444,6 +2496,17 @@
    "parallel": "Red",
    "page": 6,
    "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o321",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Future Stars Auto",
+   "subjects": 8,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 6,
+   "serial_source": "SuperFractor = 1/1 (Topps standard)"
   },
   {
    "id": "o322",
@@ -2600,6 +2663,17 @@
    "serial_source": "Print Run Lab: Manually entered numbering"
   },
   {
+   "id": "o341",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "Perspectives Auto",
+   "subjects": 6,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 7,
+   "serial_source": "SuperFractor = 1/1 (Topps standard)"
+  },
+  {
    "id": "o342",
    "kind": "estimate",
    "category": "Autograph",
@@ -2609,6 +2683,17 @@
    "serial_limit": null,
    "parallel": "",
    "page": 7
+  },
+  {
+   "id": "o343",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "World Series Champions Auto",
+   "subjects": 33,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 7,
+   "serial_source": "SuperFractor = 1/1 (Topps standard)"
   },
   {
    "id": "o344",
@@ -2631,6 +2716,18 @@
    "parallel": "Redemption Card",
    "page": 7,
    "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "card-accounting-base",
+   "kind": "estimate",
+   "category": "Base",
+   "name": "Base",
+   "subjects": 300,
+   "estimate": 170484.62657866403,
+   "serial_limit": null,
+   "parallel": "",
+   "page": null,
+   "basis": "card_accounting"
   },
   {
    "id": "o68",
@@ -2815,9 +2912,9 @@
    "subjects": 30,
    "parallel": "Superfractor",
    "page": 2,
-   "kind": "listed",
-   "serial_limit": null,
-   "listed_reason": "the serial on this row is only assumed"
+   "kind": "serial",
+   "serial_limit": 1,
+   "serial_source": "SuperFractor = 1/1 (Topps standard)"
   },
   {
    "id": "o101",
@@ -2903,9 +3000,9 @@
    "subjects": 25,
    "parallel": "Superfractor",
    "page": 2,
-   "kind": "listed",
-   "serial_limit": null,
-   "listed_reason": "the serial on this row is only assumed"
+   "kind": "serial",
+   "serial_limit": 1,
+   "serial_source": "SuperFractor = 1/1 (Topps standard)"
   },
   {
    "id": "o109",
@@ -2991,9 +3088,9 @@
    "subjects": 25,
    "parallel": "Superfractor",
    "page": 2,
-   "kind": "listed",
-   "serial_limit": null,
-   "listed_reason": "the serial on this row is only assumed"
+   "kind": "serial",
+   "serial_limit": 1,
+   "serial_source": "SuperFractor = 1/1 (Topps standard)"
   },
   {
    "id": "o117",
@@ -3079,9 +3176,9 @@
    "subjects": 16,
    "parallel": "Topps Chrome Champion Gold Superfractor",
    "page": 4,
-   "kind": "listed",
-   "serial_limit": null,
-   "listed_reason": "the serial on this row is only assumed"
+   "kind": "serial",
+   "serial_limit": 1,
+   "serial_source": "SuperFractor = 1/1 (Topps standard)"
   },
   {
    "id": "o191",
@@ -3156,9 +3253,9 @@
    "subjects": 1,
    "parallel": "Superfractor",
    "page": 4,
-   "kind": "listed",
-   "serial_limit": null,
-   "listed_reason": "the serial on this row is only assumed"
+   "kind": "serial",
+   "serial_limit": 1,
+   "serial_source": "SuperFractor = 1/1 (Topps standard)"
   },
   {
    "id": "o224",
@@ -3189,9 +3286,9 @@
    "subjects": 4,
    "parallel": "Superfractor",
    "page": 4,
-   "kind": "listed",
-   "serial_limit": null,
-   "listed_reason": "the serial on this row is only assumed"
+   "kind": "serial",
+   "serial_limit": 1,
+   "serial_source": "SuperFractor = 1/1 (Topps standard)"
   },
   {
    "id": "o227",
@@ -3497,9 +3594,9 @@
    "subjects": 94,
    "parallel": "Topps Chrome Rookie Autographs Superfractor",
    "page": 5,
-   "kind": "listed",
-   "serial_limit": null,
-   "listed_reason": "the serial on this row is only assumed"
+   "kind": "serial",
+   "serial_limit": 1,
+   "serial_source": "SuperFractor = 1/1 (Topps standard)"
   },
   {
    "id": "o255",
@@ -3607,9 +3704,9 @@
    "subjects": 6,
    "parallel": "1991 Topps Chrome Autographs Superfractor",
    "page": 6,
-   "kind": "listed",
-   "serial_limit": null,
-   "listed_reason": "the serial on this row is only assumed"
+   "kind": "serial",
+   "serial_limit": 1,
+   "serial_source": "SuperFractor = 1/1 (Topps standard)"
   },
   {
    "id": "o302",
@@ -3618,9 +3715,9 @@
    "subjects": 17,
    "parallel": "2025 World Series Champions Autographs Superfractor",
    "page": 6,
-   "kind": "listed",
-   "serial_limit": null,
-   "listed_reason": "the serial on this row is only assumed"
+   "kind": "serial",
+   "serial_limit": 1,
+   "serial_source": "SuperFractor = 1/1 (Topps standard)"
   },
   {
    "id": "o308",
@@ -3720,94 +3817,6 @@
    "kind": "estimate",
    "estimate": 4.170134918753139,
    "serial_limit": null
-  },
-  {
-   "id": "o100",
-   "kind": "listed",
-   "category": "Insert",
-   "name": "Radiating Rookies",
-   "subjects": 20,
-   "serial_limit": null,
-   "parallel": "Chrome Radiating Rookies Superfractor",
-   "page": 2,
-   "listed_reason": "the serial on this row is only assumed"
-  },
-  {
-   "id": "o276",
-   "kind": "listed",
-   "category": "Autograph",
-   "name": "Retail Rookie Auto",
-   "subjects": 30,
-   "serial_limit": null,
-   "parallel": "Topps Chrome Retail Rookie Autographs Superfractor",
-   "page": 6,
-   "listed_reason": "the serial on this row is only assumed"
-  },
-  {
-   "id": "o282",
-   "kind": "listed",
-   "category": "Autograph",
-   "name": "Chrome Legend Auto",
-   "subjects": 47,
-   "serial_limit": null,
-   "parallel": "Topps Chrome Legends Autographs Superfractor",
-   "page": 6,
-   "listed_reason": "the serial on this row is only assumed"
-  },
-  {
-   "id": "o294",
-   "kind": "listed",
-   "category": "Autograph",
-   "name": "75th Diamond Auto",
-   "subjects": 69,
-   "serial_limit": null,
-   "parallel": "Superfractor",
-   "page": 6,
-   "listed_reason": "the serial on this row is only assumed"
-  },
-  {
-   "id": "o315",
-   "kind": "listed",
-   "category": "Autograph",
-   "name": "Dual Auto",
-   "subjects": 11,
-   "serial_limit": null,
-   "parallel": "Superfractor",
-   "page": 6,
-   "listed_reason": "the serial on this row is only assumed"
-  },
-  {
-   "id": "o321",
-   "kind": "listed",
-   "category": "Autograph",
-   "name": "Future Stars Auto",
-   "subjects": 8,
-   "serial_limit": null,
-   "parallel": "Superfractor",
-   "page": 6,
-   "listed_reason": "the serial on this row is only assumed"
-  },
-  {
-   "id": "o341",
-   "kind": "listed",
-   "category": "Autograph",
-   "name": "Perspectives Auto",
-   "subjects": 6,
-   "serial_limit": null,
-   "parallel": "Superfractor",
-   "page": 7,
-   "listed_reason": "the serial on this row is only assumed"
-  },
-  {
-   "id": "o343",
-   "kind": "listed",
-   "category": "Autograph",
-   "name": "World Series Champions Auto",
-   "subjects": 33,
-   "serial_limit": null,
-   "parallel": "Superfractor",
-   "page": 7,
-   "listed_reason": "the serial on this row is only assumed"
   }
  ],
  "replaces_source": {
