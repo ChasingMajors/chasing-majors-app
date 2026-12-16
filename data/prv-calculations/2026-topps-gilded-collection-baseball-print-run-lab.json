@@ -12,7 +12,7 @@
  },
  "sources": {
   "estimate_url": "https://sentinel.chasingmajors.com/print-run-lab/?project=prl_72d1724a",
-  "reviewed_date": "2026-12-13"
+  "reviewed_date": "2026-12-16"
  },
  "method": {
   "name": "print_run_lab_estimates_v1",
@@ -21,7 +21,7 @@
  "lab_provenance": {
   "status": "published",
   "project_id": "prl_72d1724a-908d-4c88-b255-f08667f82eaa",
-  "revision_id": "50387a14-ee19-4c4a-866f-72cab0ad344d",
+  "revision_id": "8e5a7450-4b4f-4fa3-96fa-e88c875280dc",
   "note": "project_id and revision_id are filled after the owner publishes this project in Print Run Lab.",
   "model_version": "weighted-median-v1",
   "engine_sha256": "6cdac98700c0f07d479532729a9515fe4e59f157e237570bd628c731aece3709",
