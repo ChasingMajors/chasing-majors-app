@@ -12,7 +12,7 @@
  },
  "sources": {
   "estimate_url": "https://sentinel.chasingmajors.com/print-run-lab/?project=prl_ec7374b2",
-  "reviewed_date": "2026-12-12"
+  "reviewed_date": "2026-12-16"
  },
  "method": {
   "name": "print_run_lab_estimates_v1",
@@ -21,7 +21,7 @@
  "lab_provenance": {
   "status": "published",
   "project_id": "prl_ec7374b2-9fc1-4018-9f9c-5414f2bcd73d",
-  "revision_id": "67405953-0bf4-4ab9-96e7-3a0151a4f392",
+  "revision_id": "7b3093ef-51d7-4a48-ba14-dfedbbfb2cd9",
   "note": "project_id and revision_id are filled after the owner publishes this project in Print Run Lab.",
   "model_version": "weighted-median-v1",
   "engine_sha256": "6cdac98700c0f07d479532729a9515fe4e59f157e237570bd628c731aece3709",
@@ -50,11 +50,10 @@
   },
   "counts": {
    "rows": 457,
-   "published": 338,
-   "held": 119,
+   "published": 341,
+   "held": 116,
    "held_by_reason": {
     "zero/undetermined base-fit per-card estimate": 40,
-    "max change": 3,
     "no relic category in PRV estimate schema": 60,
     "duplicate row label in family; PRV cannot distinguish the rows": 4,
     "subset not in the CV checklist for this product": 12
@@ -62,14 +61,51 @@
    "relic_rows_held": 60
   },
   "families_not_in_cv": [],
+  "card_accounting": {
+   "version": "card-accounting/1",
+   "baseRowId": "o0",
+   "baseFamilyId": "f0",
+   "baseFamilyName": "BASE CARDS",
+   "baseSetSize": 300,
+   "perBaseCardOdds": 95477.98666666666,
+   "cardsPrinted": 436515126,
+   "nonBaseCards": 87082202.77103427,
+   "baseCards": 349432923.22896576,
+   "byKind": {
+    "Base (numbered)": 1536200,
+    "Base (pack odds)": 18986779.87661505,
+    "Insert (pack odds)": 63600680.00552037,
+    "Insert (numbered)": 256466,
+    "Autograph / memorabilia (pack odds)": 2570755.888898831,
+    "Autograph / memorabilia (numbered)": 131321
+   },
+   "notCounted": [],
+   "otherOneToOne": [
+    "BASE DIAMANTE",
+    "BASE TOPPS FOIL PATTERN",
+    "STARS OF NBA",
+    "DRIVERS",
+    "NO LIMIT",
+    "ROOKIE CODE",
+    "1981 82 TOPPS BASKETBALL",
+    "1981 82 TOPPS CHROME BASKETBALL",
+    "THE FLAGSHIP COLLECTION BASE CARDS",
+    "THE FLAGSHIP COLLECTION CHROME BASE CARDS"
+   ],
+   "basePerPack": null,
+   "status": "ok",
+   "perBaseCard": 1164776.4107632192,
+   "validated": true,
+   "validatedAt": "2026-12-17",
+   "non_base_rows": 456
+  },
   "source_documents": {
    "odds_pdf": "2026-11-04_2026-27-Topps-Flagship-Basketball_Odds_11.pdf",
    "checklist_pdf": "26TBSK_-_Topps_Flagship_Basketball_Checklist.xls.pdf"
   },
   "excluded": {
-   "serial assumed (color ladder / SuperFractor rule)": 3,
-   "published (was held): listed without print run": 14,
-   "published (was held): provisional estimate": 19,
+   "published (was held): listed without print run": 11,
+   "published (was held): estimate (set name not in CV)": 17,
    "published (was held): serial": 67
   },
   "serial_policy": "Serials published only when entered by the owner in Print Run Lab or listed in CV; color-ladder and SuperFractor assumptions are not published."
@@ -81,10 +117,12 @@
    "category": "Base",
    "name": "Base",
    "subjects": 300,
-   "estimate": 95477.98454146674,
+   "estimate": 1164776.4107632192,
    "serial_limit": null,
    "parallel": "",
-   "page": 1
+   "page": 1,
+   "basis": "card_accounting",
+   "estimate_from_odds": 95477.98666666666
   },
   {
    "id": "o1",
@@ -114,7 +152,7 @@
    "category": "Base",
    "name": "Base",
    "subjects": 300,
-   "estimate": 9314.588465186891,
+   "estimate": 9314.589166666667,
    "serial_limit": null,
    "parallel": "Rainbow Foilboard",
    "page": 1
@@ -136,7 +174,7 @@
    "category": "Base",
    "name": "Base",
    "subjects": 300,
-   "estimate": 64.3472256117014,
+   "estimate": 64.34724222222222,
    "serial_limit": null,
    "parallel": "Aqua Rainbow",
    "page": 1
@@ -246,7 +284,7 @@
    "category": "Base",
    "name": "Base",
    "subjects": 300,
-   "estimate": 1342.4492650085872,
+   "estimate": 1342.4492592592592,
    "serial_limit": null,
    "parallel": "Victory",
    "page": 1
@@ -257,7 +295,7 @@
    "category": "Base",
    "name": "Base",
    "subjects": 300,
-   "estimate": 1506.8677065580064,
+   "estimate": 1506.8683333333333,
    "serial_limit": null,
    "parallel": "Sandglitter",
    "page": 1
@@ -268,7 +306,7 @@
    "category": "Base",
    "name": "Base",
    "subjects": 300,
-   "estimate": 502.2892355193355,
+   "estimate": 502.28944444444437,
    "serial_limit": null,
    "parallel": "Blue Sandglitter",
    "page": 1
@@ -323,7 +361,7 @@
    "category": "Base",
    "name": "Base",
    "subjects": 300,
-   "estimate": 7542.201711621961,
+   "estimate": 7542.201833333333,
    "serial_limit": null,
    "parallel": "Holo Foil",
    "page": 1
@@ -433,7 +471,7 @@
    "category": "Base",
    "name": "Base",
    "subjects": 300,
-   "estimate": 3651.4737895741137,
+   "estimate": 3651.4733333333334,
    "serial_limit": null,
    "parallel": "Diamante",
    "page": 1
@@ -444,7 +482,7 @@
    "category": "Base",
    "name": "Base",
    "subjects": 300,
-   "estimate": 365.1473789574114,
+   "estimate": 365.1473333333334,
    "serial_limit": null,
    "parallel": "Pink Diamante",
    "page": 1
@@ -505,12 +543,23 @@
    "serial_source": "Print Run Lab: Manually entered numbering"
   },
   {
+   "id": "o47",
+   "kind": "estimate",
+   "category": "Base",
+   "name": "Base",
+   "subjects": 300,
+   "estimate": 7947.6466666666665,
+   "serial_limit": null,
+   "parallel": "Topps Foil Pattern",
+   "page": 1
+  },
+  {
    "id": "o48",
    "kind": "estimate",
    "category": "Base",
    "name": "Base",
    "subjects": 300,
-   "estimate": 160.7644114865469,
+   "estimate": 160.76441333333332,
    "serial_limit": null,
    "parallel": "Aqua Holo Foil",
    "page": 1
@@ -521,7 +570,7 @@
    "category": "Base",
    "name": "Base",
    "subjects": 300,
-   "estimate": 660.2916783020928,
+   "estimate": 660.2916810245213,
    "serial_limit": null,
    "parallel": "Pink Holo Foil",
    "page": 2
@@ -532,7 +581,7 @@
    "category": "Base",
    "name": "Base",
    "subjects": 300,
-   "estimate": 22447.118291791645,
+   "estimate": 22447.118326210828,
    "serial_limit": null,
    "parallel": "Storm",
    "page": 2
@@ -543,7 +592,7 @@
    "category": "Insert",
    "name": "Base Cards Golden Mirror Image Variation I",
    "subjects": 100,
-   "estimate": 134.87167118143927,
+   "estimate": 134.871671185827,
    "serial_limit": null,
    "parallel": "",
    "page": 2
@@ -554,7 +603,7 @@
    "category": "Insert",
    "name": "Base Cards Golden Mirror Image Variation II",
    "subjects": 100,
-   "estimate": 89.94099631511223,
+   "estimate": 89.94099631815328,
    "serial_limit": null,
    "parallel": "",
    "page": 2
@@ -565,7 +614,7 @@
    "category": "Insert",
    "name": "Base Cards Golden Mirror Image Variation III",
    "subjects": 100,
-   "estimate": 22.467233587749917,
+   "estimate": 22.467233588456452,
    "serial_limit": null,
    "parallel": "",
    "page": 2
@@ -587,7 +636,7 @@
    "category": "Insert",
    "name": "Base Cards Player Number Variation",
    "subjects": 100,
-   "estimate": 20.058732792048616,
+   "estimate": 20.058732706142777,
    "serial_limit": null,
    "parallel": "",
    "page": 2
@@ -598,7 +647,7 @@
    "category": "Insert",
    "name": "Base Cards Team Color Border Variation",
    "subjects": 100,
-   "estimate": 973.7661532261288,
+   "estimate": 973.7662604166668,
    "serial_limit": null,
    "parallel": "",
    "page": 2
@@ -609,7 +658,7 @@
    "category": "Insert",
    "name": "The Daily Dribble",
    "subjects": 20,
-   "estimate": 4994.057832064613,
+   "estimate": 4994.058866057839,
    "serial_limit": null,
    "parallel": "",
    "page": 2
@@ -620,7 +669,7 @@
    "category": "Insert",
    "name": "Levitation",
    "subjects": 10,
-   "estimate": 5011.179291750598,
+   "estimate": 5011.180325670498,
    "serial_limit": null,
    "parallel": "",
    "page": 2
@@ -631,7 +680,7 @@
    "category": "Insert",
    "name": "From The Vault",
    "subjects": 40,
-   "estimate": 5028.538549487779,
+   "estimate": 5028.539583333333,
    "serial_limit": null,
    "parallel": "",
    "page": 2
@@ -840,7 +889,7 @@
    "category": "Insert",
    "name": "New School",
    "subjects": 40,
-   "estimate": 5028.538549487779,
+   "estimate": 5028.539583333333,
    "serial_limit": null,
    "parallel": "",
    "page": 2
@@ -851,7 +900,7 @@
    "category": "Insert",
    "name": "The Daily Dribble Rookie",
    "subjects": 20,
-   "estimate": 4994.057832064613,
+   "estimate": 4994.058866057839,
    "serial_limit": null,
    "parallel": "",
    "page": 2
@@ -862,7 +911,7 @@
    "category": "Insert",
    "name": "Levitation Rookie",
    "subjects": 10,
-   "estimate": 5011.179291750598,
+   "estimate": 5011.180325670498,
    "serial_limit": null,
    "parallel": "",
    "page": 2
@@ -1071,7 +1120,7 @@
    "category": "Insert",
    "name": "Stars Of NBA",
    "subjects": 40,
-   "estimate": 266529.1256234374,
+   "estimate": 266529.1264285714,
    "serial_limit": null,
    "parallel": "",
    "page": 3
@@ -1082,7 +1131,7 @@
    "category": "Insert",
    "name": "Drivers",
    "subjects": 40,
-   "estimate": 266529.1256234374,
+   "estimate": 266529.1264285714,
    "serial_limit": null,
    "parallel": "",
    "page": 3
@@ -1093,7 +1142,7 @@
    "category": "Insert",
    "name": "Poster Factory",
    "subjects": 20,
-   "estimate": 223761.74051275477,
+   "estimate": 223761.74291735087,
    "serial_limit": null,
    "parallel": "",
    "page": 3
@@ -1104,7 +1153,7 @@
    "category": "Insert",
    "name": "Stars Of NBA",
    "subjects": 40,
-   "estimate": 990.4240294784737,
+   "estimate": 990.4240392782037,
    "serial_limit": null,
    "parallel": "Rainbow Foilboard",
    "page": 3
@@ -1115,7 +1164,7 @@
    "category": "Insert",
    "name": "Drivers",
    "subjects": 40,
-   "estimate": 990.4240294784737,
+   "estimate": 990.4240392782037,
    "serial_limit": null,
    "parallel": "Rainbow Foilboard",
    "page": 3
@@ -1126,7 +1175,7 @@
    "category": "Insert",
    "name": "Poster Factory",
    "subjects": 20,
-   "estimate": 987.5788819404418,
+   "estimate": 987.5788917201351,
    "serial_limit": null,
    "parallel": "Rainbow Foilboard",
    "page": 3
@@ -1401,7 +1450,7 @@
    "category": "Insert",
    "name": "No Limit",
    "subjects": 40,
-   "estimate": 266529.1256234374,
+   "estimate": 266529.1264285714,
    "serial_limit": null,
    "parallel": "",
    "page": 3
@@ -1412,7 +1461,7 @@
    "category": "Insert",
    "name": "Rookie Code",
    "subjects": 40,
-   "estimate": 266529.1256234374,
+   "estimate": 266529.1264285714,
    "serial_limit": null,
    "parallel": "",
    "page": 3
@@ -1423,7 +1472,7 @@
    "category": "Insert",
    "name": "Generation Now",
    "subjects": 20,
-   "estimate": 223761.74051275477,
+   "estimate": 223761.74291735087,
    "serial_limit": null,
    "parallel": "",
    "page": 3
@@ -1434,7 +1483,7 @@
    "category": "Insert",
    "name": "No Limit",
    "subjects": 40,
-   "estimate": 990.4240294784737,
+   "estimate": 990.4240392782037,
    "serial_limit": null,
    "parallel": "Rainbow Foilboard",
    "page": 3
@@ -1445,7 +1494,7 @@
    "category": "Insert",
    "name": "Rookie Code",
    "subjects": 40,
-   "estimate": 990.4240294784737,
+   "estimate": 990.4240392782037,
    "serial_limit": null,
    "parallel": "Rainbow Foilboard",
    "page": 3
@@ -1456,7 +1505,7 @@
    "category": "Insert",
    "name": "Generation Now",
    "subjects": 20,
-   "estimate": 987.5788819404418,
+   "estimate": 987.5788917201351,
    "serial_limit": null,
    "parallel": "Rainbow Foilboard",
    "page": 3
@@ -1731,7 +1780,7 @@
    "category": "Insert",
    "name": "1981-82 Topps Basketball",
    "subjects": 100,
-   "estimate": 89953.91577754861,
+   "estimate": 89953.92028571428,
    "serial_limit": null,
    "parallel": "",
    "page": 4
@@ -1742,7 +1791,7 @@
    "category": "Insert",
    "name": "1981-82 Topps Basketball",
    "subjects": 100,
-   "estimate": 1111.6529368042545,
+   "estimate": 1111.6529840689427,
    "serial_limit": null,
    "parallel": "Pink",
    "page": 4
@@ -1819,7 +1868,7 @@
    "category": "Insert",
    "name": "Comic Court",
    "subjects": 20,
-   "estimate": 225.94758373147027,
+   "estimate": 225.94764694239694,
    "serial_limit": null,
    "parallel": "",
    "page": 4
@@ -1830,7 +1879,7 @@
    "category": "Insert",
    "name": "Quest For The Crown",
    "subjects": 10,
-   "estimate": 451.89516746294055,
+   "estimate": 451.8952938847939,
    "serial_limit": null,
    "parallel": "",
    "page": 4
@@ -1841,7 +1890,7 @@
    "category": "Insert",
    "name": "Soundcheck",
    "subjects": 20,
-   "estimate": 391.9270842284523,
+   "estimate": 391.9270808779762,
    "serial_limit": null,
    "parallel": "",
    "page": 4
@@ -1852,7 +1901,7 @@
    "category": "Insert",
    "name": "Certified Cold",
    "subjects": 10,
-   "estimate": 579.6675162647391,
+   "estimate": 579.6675152777777,
    "serial_limit": null,
    "parallel": "",
    "page": 4
@@ -1863,7 +1912,7 @@
    "category": "Insert",
    "name": "Class Of 26",
    "subjects": 20,
-   "estimate": 239.2377946423037,
+   "estimate": 239.2378314884881,
    "serial_limit": null,
    "parallel": "",
    "page": 4
@@ -1896,10 +1945,21 @@
    "category": "Insert",
    "name": "All Kings",
    "subjects": 24,
-   "estimate": 239.33024862170598,
+   "estimate": 239.33028548145464,
    "serial_limit": null,
    "parallel": "",
    "page": 4
+  },
+  {
+   "id": "o175",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "All Kings",
+   "subjects": 24,
+   "serial_limit": 1,
+   "parallel": "Gold",
+   "page": 4,
+   "serial_source": "Print Run Lab: Manually entered numbering"
   },
   {
    "id": "o176",
@@ -1907,7 +1967,7 @@
    "category": "Insert",
    "name": "Hardwood Stars",
    "subjects": 25,
-   "estimate": 478.86724671368967,
+   "estimate": 478.867320543871,
    "serial_limit": null,
    "parallel": "",
    "page": 4
@@ -1918,7 +1978,7 @@
    "category": "Insert",
    "name": "Bounce",
    "subjects": 25,
-   "estimate": 95.61726786627588,
+   "estimate": 95.61728259050261,
    "serial_limit": null,
    "parallel": "",
    "page": 4
@@ -1929,7 +1989,7 @@
    "category": "Autograph",
    "name": "Game Script",
    "subjects": 46,
-   "estimate": 652.1058610304761,
+   "estimate": 652.1059438632677,
    "serial_limit": null,
    "parallel": "",
    "page": 4
@@ -1940,7 +2000,7 @@
    "category": "Autograph",
    "name": "Contemporary Marks",
    "subjects": 45,
-   "estimate": 1078.561345203091,
+   "estimate": 1078.5614816009604,
    "serial_limit": null,
    "parallel": "",
    "page": 4
@@ -1951,7 +2011,7 @@
    "category": "Autograph",
    "name": "Game Script",
    "subjects": 46,
-   "estimate": 130.34225647195004,
+   "estimate": 130.34227301782173,
    "serial_limit": null,
    "parallel": "Rainbow Foilboard",
    "page": 4
@@ -1962,7 +2022,7 @@
    "category": "Autograph",
    "name": "Contemporary Marks",
    "subjects": 45,
-   "estimate": 259.2827314683143,
+   "estimate": 259.2827644034114,
    "serial_limit": null,
    "parallel": "Rainbow Foilboard",
    "page": 4
@@ -2105,7 +2165,7 @@
    "category": "Autograph",
    "name": "Level Up Signatures",
    "subjects": 39,
-   "estimate": 1120.8739576703065,
+   "estimate": 1120.8740996446834,
    "serial_limit": null,
    "parallel": "",
    "page": 4
@@ -2116,7 +2176,7 @@
    "category": "Autograph",
    "name": "New Applicants Autographs",
    "subjects": 39,
-   "estimate": 1075.7673180705701,
+   "estimate": 1075.767454840691,
    "serial_limit": null,
    "parallel": "",
    "page": 4
@@ -2127,7 +2187,7 @@
    "category": "Autograph",
    "name": "Signed",
    "subjects": 19,
-   "estimate": 1017.5192153125423,
+   "estimate": 1017.5193443872805,
    "serial_limit": null,
    "parallel": "",
    "page": 5
@@ -2138,7 +2198,7 @@
    "category": "Autograph",
    "name": "Level Up Signatures",
    "subjects": 39,
-   "estimate": 475.64500133155076,
+   "estimate": 475.64506162144386,
    "serial_limit": null,
    "parallel": "Rainbow Foilboard",
    "page": 5
@@ -2149,7 +2209,7 @@
    "category": "Autograph",
    "name": "New Applicants Autographs",
    "subjects": 39,
-   "estimate": 471.95989539961477,
+   "estimate": 471.9599553514611,
    "serial_limit": null,
    "parallel": "Rainbow Foilboard",
    "page": 5
@@ -2160,7 +2220,7 @@
    "category": "Autograph",
    "name": "Signed",
    "subjects": 19,
-   "estimate": 450.9624392295177,
+   "estimate": 450.96249647826164,
    "serial_limit": null,
    "parallel": "Rainbow Foilboard",
    "page": 5
@@ -2369,7 +2429,7 @@
    "category": "Autograph",
    "name": "Flagship Real One Autograph",
    "subjects": 48,
-   "estimate": 115.58276595949916,
+   "estimate": 115.58278063261764,
    "serial_limit": null,
    "parallel": "",
    "page": 5
@@ -2380,7 +2440,7 @@
    "category": "Autograph",
    "name": "1981-82 Topps Basketball Autographs",
    "subjects": 47,
-   "estimate": 175.51436267137788,
+   "estimate": 175.51438495735493,
    "serial_limit": null,
    "parallel": "",
    "page": 5
@@ -2501,7 +2561,7 @@
    "category": "Autograph",
    "name": "Flagship Real One Rookie Autograph",
    "subjects": 40,
-   "estimate": 233.73775200239533,
+   "estimate": 233.73778168440904,
    "serial_limit": null,
    "parallel": "",
    "page": 5
@@ -2512,7 +2572,7 @@
    "category": "Autograph",
    "name": "1981-82 Topps Basketball Rookie Autographs",
    "subjects": 38,
-   "estimate": 916.3663094407491,
+   "estimate": 916.3664254449138,
    "serial_limit": null,
    "parallel": "",
    "page": 5
@@ -2523,7 +2583,7 @@
    "category": "Autograph",
    "name": "Rookie Pathway Signatures",
    "subjects": 20,
-   "estimate": 469.3824765793969,
+   "estimate": 469.3825361187093,
    "serial_limit": null,
    "parallel": "",
    "page": 5
@@ -2534,7 +2594,7 @@
    "category": "Autograph",
    "name": "Flagship Real One Rookie Autograph",
    "subjects": 40,
-   "estimate": 46.38795734188185,
+   "estimate": 46.387963229983015,
    "serial_limit": null,
    "parallel": "Gold Rainbow",
    "page": 5
@@ -2699,7 +2759,7 @@
    "category": "Autograph",
    "name": "Rookie Photo Shoot Autographs",
    "subjects": 39,
-   "estimate": 140.87378286737015,
+   "estimate": 140.87380073730526,
    "serial_limit": null,
    "parallel": "",
    "page": 6
@@ -2754,7 +2814,7 @@
    "category": "Insert",
    "name": "1981-82 Topps Chrome Basketball",
    "subjects": 100,
-   "estimate": 3601.7477410721367,
+   "estimate": 3601.75,
    "serial_limit": null,
    "parallel": "",
    "page": 7
@@ -2835,6 +2895,17 @@
    "parallel": "Red Refractor",
    "page": 7,
    "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o321",
+   "kind": "serial",
+   "category": "Insert",
+   "name": "1981-82 Topps Chrome Basketball",
+   "subjects": 100,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 7,
+   "serial_source": "SuperFractor = 1/1 (Topps standard)"
   },
   {
    "id": "o323",
@@ -2930,7 +3001,7 @@
    "category": "Base",
    "name": "The Flagship Collection Base Cards",
    "subjects": 90,
-   "estimate": 10663.122322673378,
+   "estimate": 10663.122222222222,
    "serial_limit": null,
    "parallel": "",
    "page": 8
@@ -2941,7 +3012,7 @@
    "category": "Base",
    "name": "Project Rookie",
    "subjects": 10,
-   "estimate": 31989.366968020135,
+   "estimate": 31989.36666666666,
    "serial_limit": null,
    "parallel": "",
    "page": 8
@@ -3128,7 +3199,7 @@
    "category": "Base",
    "name": "The Flagship Collection Chrome Base Cards",
    "subjects": 90,
-   "estimate": 10663.122322673378,
+   "estimate": 10663.122222222222,
    "serial_limit": null,
    "parallel": "",
    "page": 8
@@ -3139,7 +3210,7 @@
    "category": "Base",
    "name": "Break Point",
    "subjects": 10,
-   "estimate": 9596.810090406041,
+   "estimate": 9596.810000000001,
    "serial_limit": null,
    "parallel": "",
    "page": 8
@@ -3299,12 +3370,34 @@
    "serial_source": "Print Run Lab: Manually entered numbering"
   },
   {
+   "id": "o386",
+   "kind": "serial",
+   "category": "Base",
+   "name": "The Flagship Collection Chrome Base Cards",
+   "subjects": 90,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 9,
+   "serial_source": "SuperFractor = 1/1 (Topps standard)"
+  },
+  {
+   "id": "o387",
+   "kind": "serial",
+   "category": "Base",
+   "name": "Break Point",
+   "subjects": 10,
+   "serial_limit": 1,
+   "parallel": "Superfractor",
+   "page": 9,
+   "serial_source": "SuperFractor = 1/1 (Topps standard)"
+  },
+  {
    "id": "o388",
    "kind": "estimate",
    "category": "Base",
    "name": "The Flagship Collection Chrome Base Cards",
    "subjects": 90,
-   "estimate": 17.92121398768635,
+   "estimate": 17.921213818860878,
    "serial_limit": null,
    "parallel": "Autograph",
    "page": 9
@@ -3315,7 +3408,7 @@
    "category": "Base",
    "name": "Break Point",
    "subjects": 10,
-   "estimate": 22.93692660230889,
+   "estimate": 22.93692638623327,
    "serial_limit": null,
    "parallel": "Autograph",
    "page": 9
@@ -3326,7 +3419,7 @@
    "category": "Insert",
    "name": "Oversized Topps Basketball Card",
    "subjects": 16,
-   "estimate": 19993.354355012583,
+   "estimate": 19993.354166666664,
    "serial_limit": null,
    "parallel": "",
    "page": 9
@@ -3381,7 +3474,7 @@
    "category": "Base",
    "name": "Base Facsimile Autographs",
    "subjects": 100,
-   "estimate": 6469.973840037739,
+   "estimate": 6469.975,
    "serial_limit": null,
    "parallel": "Lightning",
    "page": 9
@@ -3392,7 +3485,7 @@
    "category": "Base",
    "name": "Base Facsimile Autographs",
    "subjects": 100,
-   "estimate": 1293.994768007548,
+   "estimate": 1293.995,
    "serial_limit": null,
    "parallel": "Fame",
    "page": 9
@@ -3403,7 +3496,7 @@
    "category": "Base",
    "name": "Base Facsimile Autographs",
    "subjects": 100,
-   "estimate": 8410.59204112375,
+   "estimate": 8410.59,
    "serial_limit": null,
    "parallel": "Swirl",
    "page": 9
@@ -3414,7 +3507,7 @@
    "category": "Base",
    "name": "Base Facsimile Autographs",
    "subjects": 100,
-   "estimate": 1682.11840822475,
+   "estimate": 1682.1180000000002,
    "serial_limit": null,
    "parallel": "Explosion",
    "page": 9
@@ -3502,7 +3595,7 @@
    "category": "Insert",
    "name": "Crafted Excellence",
    "subjects": 25,
-   "estimate": 8626.631786716986,
+   "estimate": 8626.633333333333,
    "serial_limit": null,
    "parallel": "",
    "page": 9
@@ -3513,7 +3606,7 @@
    "category": "Insert",
    "name": "Stars Of Destiny",
    "subjects": 25,
-   "estimate": 19840.754508215316,
+   "estimate": 19840.753333333334,
    "serial_limit": null,
    "parallel": "",
    "page": 9
@@ -3524,7 +3617,7 @@
    "category": "Insert",
    "name": "The Journey",
    "subjects": 25,
-   "estimate": 11214.122721498332,
+   "estimate": 11214.12,
    "serial_limit": null,
    "parallel": "",
    "page": 9
@@ -3761,6 +3854,17 @@
    "serial_source": "Print Run Lab: Topps 2026-27 Flagship Basketball Education Sheet (Wave 2, 1"
   },
   {
+   "id": "o456",
+   "kind": "estimate",
+   "category": "Insert",
+   "name": "Fanatics Authentic Redemption",
+   "subjects": 60,
+   "estimate": 94.39010292953286,
+   "serial_limit": null,
+   "parallel": "",
+   "page": 10
+  },
+  {
    "id": "o41",
    "kind": "serial",
    "category": "Base",
@@ -3825,17 +3929,6 @@
    "serial_source": "Print Run Lab: Manually entered numbering",
    "parallel": "Season Tip Off Rose Gold Foil Board",
    "page": 1
-  },
-  {
-   "id": "o175",
-   "kind": "serial",
-   "category": "Insert",
-   "name": "All Kings",
-   "subjects": 24,
-   "serial_limit": 1,
-   "serial_source": "Print Run Lab: Manually entered numbering",
-   "parallel": "Gold",
-   "page": 4
   },
   {
    "id": "o396",
@@ -3981,20 +4074,6 @@
    "listed_reason": "no print run can be determined from the odds"
   },
   {
-   "id": "o47",
-   "category": "Base",
-   "name": "Base",
-   "subjects": 300,
-   "parallel": "Topps Foil Pattern",
-   "page": 1,
-   "kind": "estimate",
-   "estimate": 7947.645558431816,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 45.3,
-   "worst_anchor": "ALL KINGS GOLD"
-  },
-  {
    "id": "o253",
    "category": "Insert",
    "name": "Own The Game",
@@ -4002,11 +4081,8 @@
    "parallel": "",
    "page": 6,
    "kind": "estimate",
-   "estimate": 1184.7936634168434,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 1.2,
-   "worst_anchor": "1981 82 TOPPS BASKETBALL FOILFRACTOR"
+   "estimate": 1184.793787985232,
+   "serial_limit": null
   },
   {
    "id": "o254",
@@ -4016,11 +4092,8 @@
    "parallel": "",
    "page": 6,
    "kind": "estimate",
-   "estimate": 1627.089492224562,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 1.2,
-   "worst_anchor": "1981 82 TOPPS BASKETBALL FOILFRACTOR"
+   "estimate": 1627.0896640213211,
+   "serial_limit": null
   },
   {
    "id": "o255",
@@ -4030,11 +4103,8 @@
    "parallel": "",
    "page": 6,
    "kind": "estimate",
-   "estimate": 1383.9312780590362,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 1.2,
-   "worst_anchor": "1981 82 TOPPS BASKETBALL FOILFRACTOR"
+   "estimate": 1383.931424295768,
+   "serial_limit": null
   },
   {
    "id": "o256",
@@ -4044,11 +4114,8 @@
    "parallel": "Rainbow Foilboard",
    "page": 6,
    "kind": "estimate",
-   "estimate": 621.0403280082106,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 1.2,
-   "worst_anchor": "1981 82 TOPPS BASKETBALL FOILFRACTOR"
+   "estimate": 621.0403934077829,
+   "serial_limit": null
   },
   {
    "id": "o257",
@@ -4058,11 +4125,8 @@
    "parallel": "Rainbow Foilboard",
    "page": 6,
    "kind": "estimate",
-   "estimate": 696.5353972619754,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 1.2,
-   "worst_anchor": "1981 82 TOPPS BASKETBALL FOILFRACTOR"
+   "estimate": 696.5354706675155,
+   "serial_limit": null
   },
   {
    "id": "o258",
@@ -4072,11 +4136,8 @@
    "parallel": "Rainbow Foilboard",
    "page": 6,
    "kind": "estimate",
-   "estimate": 697.0935350784234,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 1.2,
-   "worst_anchor": "1981 82 TOPPS BASKETBALL FOILFRACTOR"
+   "estimate": 697.0936087094271,
+   "serial_limit": null
   },
   {
    "id": "o259",
@@ -4284,11 +4345,8 @@
    "parallel": "",
    "page": 6,
    "kind": "estimate",
-   "estimate": 1634.4149339219362,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 1.2,
-   "worst_anchor": "1981 82 TOPPS BASKETBALL FOILFRACTOR"
+   "estimate": 1634.4151058216733,
+   "serial_limit": null
   },
   {
    "id": "o278",
@@ -4298,11 +4356,8 @@
    "parallel": "",
    "page": 6,
    "kind": "estimate",
-   "estimate": 1634.4149339219362,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 1.2,
-   "worst_anchor": "1981 82 TOPPS BASKETBALL FOILFRACTOR"
+   "estimate": 1634.4151058216733,
+   "serial_limit": null
   },
   {
    "id": "o279",
@@ -4312,11 +4367,8 @@
    "parallel": "",
    "page": 6,
    "kind": "estimate",
-   "estimate": 1628.6081293749853,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 1.2,
-   "worst_anchor": "1981 82 TOPPS BASKETBALL FOILFRACTOR"
+   "estimate": 1628.6083012073818,
+   "serial_limit": null
   },
   {
    "id": "o280",
@@ -4326,11 +4378,8 @@
    "parallel": "Rainbow Foilboard",
    "page": 6,
    "kind": "estimate",
-   "estimate": 697.0935350784234,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 1.2,
-   "worst_anchor": "1981 82 TOPPS BASKETBALL FOILFRACTOR"
+   "estimate": 697.0936087094271,
+   "serial_limit": null
   },
   {
    "id": "o281",
@@ -4340,11 +4389,8 @@
    "parallel": "Rainbow Foilboard",
    "page": 6,
    "kind": "estimate",
-   "estimate": 697.0935350784234,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 1.2,
-   "worst_anchor": "1981 82 TOPPS BASKETBALL FOILFRACTOR"
+   "estimate": 697.0936087094271,
+   "serial_limit": null
   },
   {
    "id": "o282",
@@ -4354,11 +4400,8 @@
    "parallel": "Rainbow Foilboard",
    "page": 6,
    "kind": "estimate",
-   "estimate": 696.5353972619754,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 1.2,
-   "worst_anchor": "1981 82 TOPPS BASKETBALL FOILFRACTOR"
+   "estimate": 696.5354706675155,
+   "serial_limit": null
   },
   {
    "id": "o283",
@@ -4566,11 +4609,8 @@
    "parallel": "",
    "page": 7,
    "kind": "estimate",
-   "estimate": 232.1464362254906,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 1.2,
-   "worst_anchor": "1981 82 TOPPS BASKETBALL FOILFRACTOR"
+   "estimate": 232.14646069319562,
+   "serial_limit": null
   },
   {
    "id": "o302",
@@ -4635,11 +4675,8 @@
    "parallel": "",
    "page": 7,
    "kind": "estimate",
-   "estimate": 220.01526375716452,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 1.2,
-   "worst_anchor": "1981 82 TOPPS BASKETBALL FOILFRACTOR"
+   "estimate": 220.01528696524588,
+   "serial_limit": null
   },
   {
    "id": "o308",
@@ -4935,11 +4972,8 @@
    "parallel": "",
    "page": 10,
    "kind": "estimate",
-   "estimate": 2.0973313433631415,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 0.4,
-   "worst_anchor": "STARS OF DESTINY FOILFRACTOR"
+   "estimate": 2.0973312191684284,
+   "serial_limit": null
   },
   {
    "id": "o445",
@@ -4949,11 +4983,8 @@
    "parallel": "",
    "page": 10,
    "kind": "estimate",
-   "estimate": 502.8034186313731,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 0.4,
-   "worst_anchor": "STARS OF DESTINY FOILFRACTOR"
+   "estimate": 502.80336254571165,
+   "serial_limit": null
   },
   {
    "id": "o446",
@@ -4963,11 +4994,8 @@
    "parallel": "",
    "page": 10,
    "kind": "estimate",
-   "estimate": 148805.6588116149,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 0.4,
-   "worst_anchor": "STARS OF DESTINY FOILFRACTOR"
+   "estimate": 148805.65000000002,
+   "serial_limit": null
   },
   {
    "id": "o447",
@@ -5067,53 +5095,6 @@
    "kind": "serial",
    "serial_limit": 1,
    "serial_source": "Print Run Lab: Topps 2026-27 Flagship Basketball Education Sheet (Wave 2, 1"
-  },
-  {
-   "id": "o456",
-   "category": "Insert",
-   "name": "Fanatics Authentic Redemption",
-   "subjects": 60,
-   "parallel": "",
-   "page": 10,
-   "kind": "estimate",
-   "estimate": 94.39008976759877,
-   "serial_limit": null,
-   "stable": false,
-   "max_change_pct": 45.3,
-   "worst_anchor": "ALL KINGS GOLD"
-  },
-  {
-   "id": "o321",
-   "kind": "listed",
-   "category": "Insert",
-   "name": "1981-82 Topps Chrome Basketball",
-   "subjects": 100,
-   "serial_limit": null,
-   "parallel": "Superfractor",
-   "page": 7,
-   "listed_reason": "the serial on this row is only assumed"
-  },
-  {
-   "id": "o386",
-   "kind": "listed",
-   "category": "Base",
-   "name": "The Flagship Collection Chrome Base Cards",
-   "subjects": 90,
-   "serial_limit": null,
-   "parallel": "Superfractor",
-   "page": 9,
-   "listed_reason": "the serial on this row is only assumed"
-  },
-  {
-   "id": "o387",
-   "kind": "listed",
-   "category": "Base",
-   "name": "Break Point",
-   "subjects": 10,
-   "serial_limit": null,
-   "parallel": "Superfractor",
-   "page": 9,
-   "listed_reason": "the serial on this row is only assumed"
   }
  ]
 }
