@@ -2,7 +2,7 @@
   "ok": true,
   "kind": "vault_products",
   "source": "Print Run Vault spreadsheet",
-  "generated_at": "2026-12-17T17:00:26.675Z",
+  "generated_at": "2026-12-17T19:20:14.743Z",
   "sharded": true,
   "shards": [
     "all-001.json"
