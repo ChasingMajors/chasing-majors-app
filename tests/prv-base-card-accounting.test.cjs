@@ -1,7 +1,9 @@
 'use strict';
 const {test}=require('node:test'),assert=require('node:assert/strict');
 const {calculate}=require('../scripts/calculate-prv-reviewed-estimates.cjs');
-const source=require('../data/prv-calculations/2026-27-topps-flagship-basketball-print-run-lab.json');
+// Frozen copy of Flagship Basketball's pre-validation PRV input (base o0 from pack odds). The live file changes when the
+// owner validates the Lab project, so tests must not read it.
+const source=require('./fixtures/prv-base-card-accounting-source.json');
 const baseOf=p=>p.rows.find(r=>r.id.endsWith(':print-run-lab:o0'));
 function withBase(change){const d=structuredClone(source),r=d.records.find(x=>x.id==='o0');change(r);return calculate(d);}
 test('card-accounted base: published as an estimate with its basis and the odds value for comparison',()=>{
