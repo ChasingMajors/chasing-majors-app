@@ -561,6 +561,16 @@
       "product": "Finest",
       "source_url": "https://library.chasingmajors.com/sha256/9bf5418702658346bc9902ce751de77c70a9b9d271fc56b78ee04c5077e3c497.pdf",
       "identity_only": true
+    },
+    {
+      "Code": "2026_27_topps_chrome_basketball",
+      "DisplayName": "2026-27 Topps Chrome Basketball",
+      "year": "2026-27",
+      "sport": "basketball",
+      "manufacturer": "Topps",
+      "product": "Chrome",
+      "source_url": "https://library.chasingmajors.com/sha256/14b22784a6a1323e677a59a37c47a0c1e3430575a38ea9be8cab4d97f8aa00c6.pdf",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [
