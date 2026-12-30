@@ -571,6 +571,16 @@
       "product": "Chrome",
       "source_url": "https://library.chasingmajors.com/sha256/14b22784a6a1323e677a59a37c47a0c1e3430575a38ea9be8cab4d97f8aa00c6.pdf",
       "identity_only": true
+    },
+    {
+      "Code": "2026_topps_chrome_baseball_update_series_sapphire_edition_baseball",
+      "DisplayName": "2026 Topps Chrome Baseball Update Series Sapphire Edition Baseball",
+      "year": "2026",
+      "sport": "baseball",
+      "manufacturer": "Topps",
+      "product": "Chrome Baseball Update Series Sapphire Edition",
+      "source_url": "https://library.chasingmajors.com/sha256/f3ef1a55baabee8e61d220a16d4de8ef449951d2574577f99432b1b62e464506.pdf",
+      "identity_only": true
     }
   ],
   "reviewed_mappings": [

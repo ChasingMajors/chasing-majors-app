@@ -10797,6 +10797,22 @@
         "GOLD LOGOMAN II": 3
       },
       "content_sha256": "9d83829cb79edf45b3e78d2a234f2ddb4f83afc6b216a6bd3a5552095884ae00"
+    },
+    {
+      "code": "2026_topps_chrome_baseball_update_series_sapphire_edition_baseball",
+      "file": "2026_topps_chrome_baseball_update_series_sapphire_edition_baseball.json",
+      "mode": "fill_empty",
+      "sport": "baseball",
+      "expected_rows": 326,
+      "expected_subset_counts": {
+        "BASE SET": 200,
+        "IMAGE VARIATION": 25,
+        "MICKEY AND FRIENDS AWAY JERSEY": 30,
+        "SAPPHIRE SELECTIONS AUTOGRAPHS": 13,
+        "TOPPS CHROME SAPPHIRE AUTOGRAPHS": 20,
+        "TOPPS CHROME SAPPHIRE ROOKIE AUTOGRAPHS": 38
+      },
+      "content_sha256": "0e00fa56b81a6dd96a102bf401773131b13d5ebeae6e3fa931dc1562263e9a95"
     }
   ],
   "patches": [
