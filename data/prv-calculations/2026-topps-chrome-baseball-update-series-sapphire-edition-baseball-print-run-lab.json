@@ -11,7 +11,7 @@
   "sport": "baseball"
  },
  "sources": {
-  "estimate_url": "https://sentinel.chasingmajors.com/print-run-lab/?project=prl_553f0ec6",
+  "estimate_url": "https://sentinel.chasingmajors.com/print-run-lab/?project=prl_f500daa9",
   "reviewed_date": "2026-12-30"
  },
  "method": {
@@ -20,8 +20,8 @@
  },
  "lab_provenance": {
   "status": "published",
-  "project_id": "prl_553f0ec6-5cd8-4289-82e2-d3a3e492f395",
-  "revision_id": "8d060fa8-aa42-485d-9fd1-e2255a9a8e4d",
+  "project_id": "prl_f500daa9-df2a-48ea-a55a-c52341b49975",
+  "revision_id": "cddaed4e-79e5-492c-9dc1-7b932dae03da",
   "note": "project_id and revision_id are filled after the owner publishes this project in Print Run Lab.",
   "model_version": "weighted-median-v1",
   "engine_sha256": "6cdac98700c0f07d479532729a9515fe4e59f157e237570bd628c731aece3709",
@@ -69,8 +69,8 @@
    "basePerPack": 3.4359529071575245,
    "status": "ok",
    "perBaseCard": 1803.8752762577005,
-   "validated": false,
-   "validatedAt": null,
+   "validated": true,
+   "validatedAt": "2026-12-31",
    "non_base_rows": 31
   },
   "source_documents": {
@@ -87,11 +87,12 @@
    "category": "Base",
    "name": "BASE SET",
    "subjects": 200,
-   "estimate": 1575,
+   "estimate": 1803.8752762577005,
    "serial_limit": null,
    "parallel": "",
    "page": 1,
-   "bound": "at_least"
+   "basis": "card_accounting",
+   "estimate_from_odds": 1575
   },
   {
    "id": "o1",
