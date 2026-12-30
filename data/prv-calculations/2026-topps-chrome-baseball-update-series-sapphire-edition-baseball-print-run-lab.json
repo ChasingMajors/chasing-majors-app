@@ -11,7 +11,7 @@
   "sport": "baseball"
  },
  "sources": {
-  "estimate_url": "https://sentinel.chasingmajors.com/print-run-lab/?project=prl_9e08b05c",
+  "estimate_url": "https://sentinel.chasingmajors.com/print-run-lab/?project=prl_553f0ec6",
   "reviewed_date": "2026-12-30"
  },
  "method": {
@@ -20,8 +20,8 @@
  },
  "lab_provenance": {
   "status": "published",
-  "project_id": "prl_9e08b05c-82af-4697-b537-52c4dce7e0c5",
-  "revision_id": "98fe168c-2411-4e97-926f-2a822eb76492",
+  "project_id": "prl_553f0ec6-5cd8-4289-82e2-d3a3e492f395",
+  "revision_id": "8d060fa8-aa42-485d-9fd1-e2255a9a8e4d",
   "note": "project_id and revision_id are filled after the owner publishes this project in Print Run Lab.",
   "model_version": "weighted-median-v1",
   "engine_sha256": "6cdac98700c0f07d479532729a9515fe4e59f157e237570bd628c731aece3709",
@@ -69,18 +69,15 @@
    "basePerPack": 3.4359529071575245,
    "status": "ok",
    "perBaseCard": 1803.8752762577005,
-   "validated": true,
-   "validatedAt": "2026-12-31",
+   "validated": false,
+   "validatedAt": null,
    "non_base_rows": 31
   },
   "source_documents": {
    "odds_pdf": "2026 Topps Chrome Baseball Update Series Sapphire Edition Baseball Odds.pdf",
    "checklist_pdf": "2026 Topps Chrome Baseball Update Series Sapphire Edition Baseball Checklist.pdf"
   },
-  "excluded": {
-   "serial assumed (color ladder / SuperFractor rule)": 11,
-   "published (was held): listed without print run": 11
-  },
+  "excluded": {},
   "serial_policy": "Serials published only when entered by the owner in Print Run Lab or listed in CV; color-ladder and SuperFractor assumptions are not published."
  },
  "records": [
@@ -90,12 +87,11 @@
    "category": "Base",
    "name": "BASE SET",
    "subjects": 200,
-   "estimate": 1803.8752762577005,
+   "estimate": 1575,
    "serial_limit": null,
    "parallel": "",
    "page": 1,
-   "basis": "card_accounting",
-   "estimate_from_odds": 1575
+   "bound": "at_least"
   },
   {
    "id": "o1",
@@ -252,6 +248,39 @@
    "page": 1
   },
   {
+   "id": "o15",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "SAPPHIRE SELECTIONS AUTOGRAPHS",
+   "subjects": 13,
+   "serial_limit": 25,
+   "parallel": "Orange Sapphire Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o16",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "SAPPHIRE SELECTIONS AUTOGRAPHS",
+   "subjects": 13,
+   "serial_limit": 10,
+   "parallel": "Black Sapphire Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o17",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "SAPPHIRE SELECTIONS AUTOGRAPHS",
+   "subjects": 13,
+   "serial_limit": 5,
+   "parallel": "Red Sapphire Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
    "id": "o18",
    "kind": "serial",
    "category": "Autograph",
@@ -272,6 +301,39 @@
    "serial_limit": null,
    "parallel": "",
    "page": 1
+  },
+  {
+   "id": "o20",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "TOPPS CHROME SAPPHIRE AUTOGRAPHS",
+   "subjects": 20,
+   "serial_limit": 25,
+   "parallel": "Orange Sapphire",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o21",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "TOPPS CHROME SAPPHIRE AUTOGRAPHS",
+   "subjects": 20,
+   "serial_limit": 10,
+   "parallel": "Black Sapphire Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o22",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "TOPPS CHROME SAPPHIRE AUTOGRAPHS",
+   "subjects": 20,
+   "serial_limit": 5,
+   "parallel": "Red Sapphire Refractor",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
   },
   {
    "id": "o23",
@@ -296,6 +358,28 @@
    "page": 1
   },
   {
+   "id": "o25",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "TOPPS CHROME SAPPHIRE ROOKIE AUTOGRAPHS",
+   "subjects": 38,
+   "serial_limit": 99,
+   "parallel": "Green Sapphire",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o26",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "TOPPS CHROME SAPPHIRE ROOKIE AUTOGRAPHS",
+   "subjects": 38,
+   "serial_limit": 50,
+   "parallel": "Gold Sapphire",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
    "id": "o27",
    "kind": "serial",
    "category": "Autograph",
@@ -303,6 +387,39 @@
    "subjects": 38,
    "serial_limit": 30,
    "parallel": "White Sapphire",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o28",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "TOPPS CHROME SAPPHIRE ROOKIE AUTOGRAPHS",
+   "subjects": 38,
+   "serial_limit": 25,
+   "parallel": "Orange Sapphire",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o29",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "TOPPS CHROME SAPPHIRE ROOKIE AUTOGRAPHS",
+   "subjects": 38,
+   "serial_limit": 10,
+   "parallel": "Black Sapphire",
+   "page": 1,
+   "serial_source": "Print Run Lab: Manually entered numbering"
+  },
+  {
+   "id": "o30",
+   "kind": "serial",
+   "category": "Autograph",
+   "name": "TOPPS CHROME SAPPHIRE ROOKIE AUTOGRAPHS",
+   "subjects": 38,
+   "serial_limit": 5,
+   "parallel": "Red Sapphire",
    "page": 1,
    "serial_source": "Print Run Lab: Manually entered numbering"
   },
@@ -316,127 +433,6 @@
    "parallel": "Padpardascha",
    "page": 1,
    "serial_source": "Print Run Lab: Manually entered numbering"
-  },
-  {
-   "id": "o15",
-   "kind": "listed",
-   "category": "Autograph",
-   "name": "SAPPHIRE SELECTIONS AUTOGRAPHS",
-   "subjects": 13,
-   "serial_limit": null,
-   "parallel": "Orange Sapphire Refractor",
-   "page": 1,
-   "listed_reason": "the serial on this row is only assumed"
-  },
-  {
-   "id": "o16",
-   "kind": "listed",
-   "category": "Autograph",
-   "name": "SAPPHIRE SELECTIONS AUTOGRAPHS",
-   "subjects": 13,
-   "serial_limit": null,
-   "parallel": "Black Sapphire Refractor",
-   "page": 1,
-   "listed_reason": "the serial on this row is only assumed"
-  },
-  {
-   "id": "o17",
-   "kind": "listed",
-   "category": "Autograph",
-   "name": "SAPPHIRE SELECTIONS AUTOGRAPHS",
-   "subjects": 13,
-   "serial_limit": null,
-   "parallel": "Red Sapphire Refractor",
-   "page": 1,
-   "listed_reason": "the serial on this row is only assumed"
-  },
-  {
-   "id": "o20",
-   "kind": "listed",
-   "category": "Autograph",
-   "name": "TOPPS CHROME SAPPHIRE AUTOGRAPHS",
-   "subjects": 20,
-   "serial_limit": null,
-   "parallel": "Orange Sapphire",
-   "page": 1,
-   "listed_reason": "the serial on this row is only assumed"
-  },
-  {
-   "id": "o21",
-   "kind": "listed",
-   "category": "Autograph",
-   "name": "TOPPS CHROME SAPPHIRE AUTOGRAPHS",
-   "subjects": 20,
-   "serial_limit": null,
-   "parallel": "Black Sapphire Refractor",
-   "page": 1,
-   "listed_reason": "the serial on this row is only assumed"
-  },
-  {
-   "id": "o22",
-   "kind": "listed",
-   "category": "Autograph",
-   "name": "TOPPS CHROME SAPPHIRE AUTOGRAPHS",
-   "subjects": 20,
-   "serial_limit": null,
-   "parallel": "Red Sapphire Refractor",
-   "page": 1,
-   "listed_reason": "the serial on this row is only assumed"
-  },
-  {
-   "id": "o25",
-   "kind": "listed",
-   "category": "Autograph",
-   "name": "TOPPS CHROME SAPPHIRE ROOKIE AUTOGRAPHS",
-   "subjects": 38,
-   "serial_limit": null,
-   "parallel": "Green Sapphire",
-   "page": 1,
-   "listed_reason": "the serial on this row is only assumed"
-  },
-  {
-   "id": "o26",
-   "kind": "listed",
-   "category": "Autograph",
-   "name": "TOPPS CHROME SAPPHIRE ROOKIE AUTOGRAPHS",
-   "subjects": 38,
-   "serial_limit": null,
-   "parallel": "Gold Sapphire",
-   "page": 1,
-   "listed_reason": "the serial on this row is only assumed"
-  },
-  {
-   "id": "o28",
-   "kind": "listed",
-   "category": "Autograph",
-   "name": "TOPPS CHROME SAPPHIRE ROOKIE AUTOGRAPHS",
-   "subjects": 38,
-   "serial_limit": null,
-   "parallel": "Orange Sapphire",
-   "page": 1,
-   "listed_reason": "the serial on this row is only assumed"
-  },
-  {
-   "id": "o29",
-   "kind": "listed",
-   "category": "Autograph",
-   "name": "TOPPS CHROME SAPPHIRE ROOKIE AUTOGRAPHS",
-   "subjects": 38,
-   "serial_limit": null,
-   "parallel": "Black Sapphire",
-   "page": 1,
-   "listed_reason": "the serial on this row is only assumed"
-  },
-  {
-   "id": "o30",
-   "kind": "listed",
-   "category": "Autograph",
-   "name": "TOPPS CHROME SAPPHIRE ROOKIE AUTOGRAPHS",
-   "subjects": 38,
-   "serial_limit": null,
-   "parallel": "Red Sapphire",
-   "page": 1,
-   "listed_reason": "the serial on this row is only assumed"
   }
  ]
 }
