@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "version": "2027-01-01T22:25:34.300Z",
+  "version": "2027-01-02T06:07:41.333Z",
   "checklists_version": "2026-11-25T13:30:43.804Z",
-  "vault_version": "2027-01-01T22:25:34.300Z",
+  "vault_version": "2027-01-02T06:07:41.333Z",
   "players_version": "2026-04-27T16:40:48Z",
-  "generated_at": "2027-01-01T22:25:34.300Z",
+  "generated_at": "2027-01-02T06:07:41.333Z",
   "schema": "2026-10-15-exporter-pipeline-v2"
 }
